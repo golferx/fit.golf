@@ -1,8 +1,8 @@
 # fit.golf
 
-Open-source golf club fitting. Upload a launch-monitor report or answer a guided questionnaire to receive personalized head, shaft, loft, and top-of-bag recommendations with educational rationale.
+Free driver, shaft and top-of-bag fitting from your launch-monitor numbers, at [fit.golf](https://fit.golf). This is the code that runs the site. Every rule that ranks a club is here, so you can check how a fit was made, run your own copy, or send a fix.
 
-**fit.golf** is the free fitting app — driver, shaft, and top-of-bag flows, all driven by an open, auditable algorithm.
+Ranking is agnostic to brand, price and influence. The site is free, needs no account, and is paid for by affiliate links. A purchase never changes what is recommended or in what order.
 
 ## License & data charter
 
@@ -19,7 +19,7 @@ Copyright © 2026 GolferX, Inc. The names "fit.golf" and "GolferX" are trademark
 
 ## How it works
 
-Your recommendation is produced by an algorithm — no brand pays for placement, and you can read exactly how it's done. The method, with the code, is at **[fit.golf/method](https://fit.golf/method)**; the code lives here:
+Your numbers set a launch, spin and descent window. Every driver and shaft is scored against it, and ties are shown as ties. **[fit.golf/method](https://fit.golf/method)** walks through each step with the code. The code lives here:
 
 - **`src/lib/fittingEngine.ts`** — how driver heads and lofts are scored
 - **`src/lib/shaftFitEngine.ts`** — how shafts are matched to a swing (one engine for the driver fit and the shaft tool)

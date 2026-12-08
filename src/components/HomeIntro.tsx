@@ -1,3 +1,5 @@
+import { REPO_URL } from '@/lib/siteMeta';
+
 interface Props {
   heads: number;
   weights: number;
@@ -44,7 +46,10 @@ export default function HomeIntro({ heads, weights, lines }: Props) {
         <li>Ranking is agnostic to brand, price and influence.</li>
         <li>Ties are shown as ties (3=). Within a tie the order is a shuffle seeded from your numbers, never brand or catalog position.</li>
         <li>No predicted yardage gains. You get the window, the scores and the reasons.</li>
-        <li>The code is licensed AGPL-3.0 and the equipment data CC BY-SA 4.0. Every rule on this site is in the code.</li>
+        <li>
+          Every rule on this site is in the code, public on <a href={REPO_URL}>GitHub</a> under AGPL-3.0. The equipment data is
+          CC BY-SA 4.0.
+        </li>
       </ul>
       <p className="fit-text">
         This site is provided open-sourced and completely free to use. If you like any of our
