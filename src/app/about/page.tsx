@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { REPO_URL } from '@/lib/siteMeta';
 
 export const metadata: Metadata = {
   title: 'About',
@@ -23,9 +24,9 @@ export default function AboutPage() {
         small, capped nudge from how golfers with numbers like yours rated their fittings.
       </p>
       <p>
-        The code is licensed AGPL-3.0 and the equipment data CC BY-SA 4.0. The pooled fitting data the engine learns from stays
-        private and carries no name, email or account. The <a href="/method">method page</a> shows each step and the code
-        behind it.
+        The code is public on <a href={REPO_URL}>GitHub</a> under AGPL-3.0, and the equipment data under CC BY-SA 4.0. The
+        pooled fitting data the engine learns from stays private and carries no name, email or account. The{' '}
+        <a href="/method">method page</a> shows each step and the code behind it.
       </p>
       <p>A website is not an in-person fitting. Use it to arrive with better questions and better numbers.</p>
       <p>

@@ -181,9 +181,16 @@ export default function MethodPage() {
             {FEATURES.publicRepo ? <a href={REPO_URL}>Source code</a> : 'The repository is being prepared for its public release.'}
           </li>
           <li>
-            <b>Data.</b> The equipment catalogs (driver heads, shafts, stock shafts, fairway woods and hybrids, balls) are licensed
-            CC BY-SA 4.0. Use them: credit &ldquo;fit.golf equipment data, CC BY-SA 4.0&rdquo; and share alike.
-            Product photos belong to their makers and are not included.
+            <b>Data.</b> The <a href={`${REPO_URL}/tree/main/src/lib`}>equipment catalogs</a> (driver heads, shafts, stock shafts,
+            fairway woods and hybrids, balls) and the{' '}
+            <a href={`${REPO_URL}/tree/main/data/shaft-performance`}>measured shaft-performance data</a> are licensed CC BY-SA
+            4.0. Use them: credit &ldquo;fit.golf equipment data, CC BY-SA 4.0&rdquo; and share alike. The shaft-performance
+            data is not used for recommendations. Product photos belong to their makers and are not included.
+          </li>
+          <li>
+            <b>Fixes.</b> Found a wrong spec or a bug? <a href={`${REPO_URL}/issues`}>Open an issue</a> or{' '}
+            <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}>send a pull request</a> on GitHub. Say where each number comes
+            from.
           </li>
           <li>
             <b>Learning.</b> Launch-monitor sessions you import and agree to share are stored without your name, email, account
