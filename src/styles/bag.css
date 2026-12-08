@@ -1,0 +1,25 @@
+/* fit.golf — the bag (top-of-bag) fitting. The intake reuses forms.css and
+   the result is built from the blocks in globals.css; these are the few
+   pieces the bag pages need on top of them. */
+
+/* Intake: a short field (driver carry) that should not stretch the row. */
+.fit-bag-narrow { max-width: 220px; }
+
+/* Result: a heading inside a step (the two-club option). */
+.fit-bag-step-sub { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3; }
+.fit-bag-option { border-top: 1px solid var(--rule); padding-top: var(--space-14); }
+
+/* Result: the shop link under a club name in a pick table. */
+.fit-bag-shop { display: block; font-size: 14px; line-height: 1.5; }
+
+/* Result: the closing section ("What would change the answer"). */
+.fit-bag-rule { border-top: 1px solid var(--ink); padding-top: var(--space-18); }
+
+/* Result: adjust-your-carries re-fit panel. */
+.fit-bag-adjust { display: flex; flex-direction: column; gap: var(--space-14); margin-top: var(--space-8); }
+.fit-bag-adjust-body { display: flex; flex-direction: column; gap: var(--space-14); border-top: 1px solid var(--rule); padding-top: var(--space-14); }
+
+/* Result: email this fit (an address field and its button on one row). */
+.fit-bag-share { display: flex; flex-wrap: wrap; gap: var(--space-12); align-items: flex-end; }
+.fit-bag-share .fit-field { flex: 1 1 260px; }
+.fit-bag-share .fit-button { flex: none; }

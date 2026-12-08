@@ -1,0 +1,41 @@
+{
+  "name": "fit.golf",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "GolferX, Inc.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "for f in $(git ls-files '*.test.ts'); do echo \"# $f\"; npx tsx \"$f\" || exit 1; done && echo '# scripts/shaft-performance/test_parse_tags.py' && python3 -I scripts/shaft-performance/test_parse_tags.py",
+    "grint:test-mapping": "npx tsx src/lib/grintMapping.test.ts",
+    "grint:test-engine": "npx tsx src/lib/grintEngine.test.ts",
+    "bag:test-gapping": "npx tsx src/lib/bagGapping.test.ts",
+    "bag:test-catalog": "npx tsx src/lib/clubs.test.ts",
+    "bag:test-fitter": "npx tsx src/lib/bagFitter.test.ts",
+    "shafts:test-engine": "npx tsx src/lib/shaftFitEngine.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.88.0",
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/kv": "^3.0.0",
+    "next": "14.2.35",
+    "posthog-js": "^1.372.9",
+    "react": "^18",
+    "react-dom": "^18",
+    "resend": "^6.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "sharp": "^0.34.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}

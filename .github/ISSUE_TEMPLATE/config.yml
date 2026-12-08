@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Correct equipment data (spec fix)
+    url: https://github.com/golferx/fit.golf/blob/main/CONTRIBUTING.md#2-equipment-data-contributions-cc-by-sa-40
+    about: Wrong loft, weight or spec? Send a pull request against the catalog file, with the source for each number.
+  - name: Report a security vulnerability
+    url: https://github.com/golferx/fit.golf/blob/main/SECURITY.md
+    about: Do NOT open a public issue for security problems — report privately per SECURITY.md.

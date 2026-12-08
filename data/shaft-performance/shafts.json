@@ -1,0 +1,629 @@
+[
+  {
+    "shaftId": "matrix-red-tie-6q4-60-regular",
+    "brand": "Matrix",
+    "model": "Red Tie 6Q4",
+    "weightClassG": 60,
+    "flex": {
+      "label": "regular",
+      "letter": "R"
+    },
+    "catalogId": null,
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "Cobra King F6 10.5\u00b0, weight: rear | Matrix Red Tie 6Q4 60g R (stock)",
+        "kept": 3,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 164.7,
+          "smash": 1.455,
+          "launchDeg": 14.0,
+          "spinRpm": 3746.0,
+          "carryYd": 257.9,
+          "apexFt": 144.3,
+          "descentDeg": 49.1,
+          "carrySideSdYd": 21.0
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "Cobra King F6 10.5\u00b0, weight: rear | Matrix Red Tie 6Q4 60g R (stock)",
+        "kept": 3,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 146.4,
+          "smash": 1.49,
+          "launchDeg": 10.1,
+          "spinRpm": 2211.0,
+          "carryYd": 222.9,
+          "apexFt": 57.0,
+          "descentDeg": 27.1,
+          "carrySideSdYd": 27.7
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "Cobra King F6 10.5\u00b0, weight: rear | Matrix Red Tie 6Q4 60g R (stock)",
+        "kept": 3,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 139.0,
+          "smash": 1.49,
+          "launchDeg": 13.1,
+          "spinRpm": 2526.0,
+          "carryYd": 218.0,
+          "apexFt": 74.7,
+          "descentDeg": 33.8,
+          "carrySideSdYd": 29.7
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "mitsubishi-chemical-diamana-ahina-70-x",
+    "brand": "Mitsubishi Chemical",
+    "model": "Diamana 'ahina",
+    "weightClassG": 70,
+    "flex": {
+      "label": "x",
+      "letter": "X"
+    },
+    "catalogId": null,
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "Ping G25 9.5\u00b0 | Mitsubishi Chemical Diamana 'ahina 70g X",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 146.8,
+          "smash": 1.491,
+          "launchDeg": 8.8,
+          "spinRpm": 2627.0,
+          "carryYd": 213.4,
+          "apexFt": 42.5,
+          "descentDeg": 22.4,
+          "carrySideSdYd": 5.6
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "ping-tour-2-0-chrome-x",
+    "brand": "Ping",
+    "model": "Tour 2.0 Chrome",
+    "weightClassG": null,
+    "flex": {
+      "label": "x",
+      "letter": "X"
+    },
+    "catalogId": null,
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "7-wood: Ping G440 Max | Ping Tour 2.0 Chrome X",
+        "kept": 1,
+        "enoughShots": false,
+        "result": {
+          "ballMph": 137.4,
+          "smash": 1.499,
+          "launchDeg": 6.2,
+          "spinRpm": 3451.0,
+          "carryYd": 180.6,
+          "apexFt": 33.0,
+          "descentDeg": 21.4,
+          "carrySideSdYd": null
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "7-wood: Ping G440 Max | Ping Tour 2.0 Chrome X",
+        "kept": 2,
+        "enoughShots": false,
+        "result": {
+          "ballMph": 122.2,
+          "smash": 1.46,
+          "launchDeg": 11.4,
+          "spinRpm": 3135.0,
+          "carryYd": 171.6,
+          "apexFt": 47.0,
+          "descentDeg": 27.5,
+          "carrySideSdYd": 37.5
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "project-x-evenflow-riptide-60-regular",
+    "brand": "Project X",
+    "model": "EvenFlow Riptide",
+    "weightClassG": 60,
+    "flex": {
+      "label": "regular",
+      "letter": "R"
+    },
+    "catalogId": null,
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "Kirkland Signature Adjustable Driver 10.5\u00b0 set to 9.5\u00b0 | Project X EvenFlow Riptide 60g R",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 169.7,
+          "smash": 1.425,
+          "launchDeg": 11.8,
+          "spinRpm": 3299.0,
+          "carryYd": 247.9,
+          "apexFt": 124.2,
+          "descentDeg": 41.1,
+          "carrySideSdYd": 34.0
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "Kirkland Signature Adjustable Driver 10.5\u00b0 set to 9.5\u00b0 | Project X EvenFlow Riptide 60g R",
+        "kept": 2,
+        "enoughShots": false,
+        "result": {
+          "ballMph": 143.0,
+          "smash": 1.493,
+          "launchDeg": 11.6,
+          "spinRpm": 1700.0,
+          "carryYd": 217.6,
+          "apexFt": 57.0,
+          "descentDeg": 25.9,
+          "carrySideSdYd": 25.4
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "project-x-hzrdus-black-gen-4-60-6-5",
+    "brand": "Project X",
+    "model": "HZRDUS Black Gen 4",
+    "weightClassG": 60,
+    "flex": {
+      "label": "6.5",
+      "letter": "X"
+    },
+    "catalogId": "hzrdus-black-gen4-60",
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 4 60g 6.5 (X)",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 152.2,
+          "smash": 1.484,
+          "launchDeg": 12.2,
+          "spinRpm": 2074.0,
+          "carryYd": 240.2,
+          "apexFt": 76.8,
+          "descentDeg": 31.5,
+          "carrySideSdYd": 44.7
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 4 60g 6.5 (X)",
+        "kept": 6,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 138.6,
+          "smash": 1.441,
+          "launchDeg": 12.6,
+          "spinRpm": 2510.0,
+          "carryYd": 214.9,
+          "apexFt": 66.5,
+          "descentDeg": 31.1,
+          "carrySideSdYd": 24.5
+        }
+      },
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 4 60g 6.5 (X)",
+        "kept": 6,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 168.2,
+          "smash": 1.432,
+          "launchDeg": 14.9,
+          "spinRpm": 4312.0,
+          "carryYd": 255.6,
+          "apexFt": 165.2,
+          "descentDeg": 53.5,
+          "carrySideSdYd": 32.5
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "project-x-hzrdus-black-gen-5-70-6-5",
+    "brand": "Project X",
+    "model": "HZRDUS Black Gen 5",
+    "weightClassG": 70,
+    "flex": {
+      "label": "6.5",
+      "letter": "X"
+    },
+    "catalogId": "hzrdus-black-gen5-70",
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 9\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 5,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 169.4,
+          "smash": 1.456,
+          "launchDeg": 12.7,
+          "spinRpm": 3211.0,
+          "carryYd": 274.8,
+          "apexFt": 133.0,
+          "descentDeg": 45.9,
+          "carrySideSdYd": 45.1
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 146.8,
+          "smash": 1.465,
+          "launchDeg": 11.4,
+          "spinRpm": 2034.0,
+          "carryYd": 230.1,
+          "apexFt": 65.2,
+          "descentDeg": 29.1,
+          "carrySideSdYd": 23.6
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 9\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 5,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 151.3,
+          "smash": 1.48,
+          "launchDeg": 10.5,
+          "spinRpm": 2100.0,
+          "carryYd": 228.6,
+          "apexFt": 62.6,
+          "descentDeg": 27.8,
+          "carrySideSdYd": 25.9
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "TaylorMade Qi10 LS 9\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 5,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 139.7,
+          "smash": 1.464,
+          "launchDeg": 11.3,
+          "spinRpm": 2767.0,
+          "carryYd": 211.2,
+          "apexFt": 63.0,
+          "descentDeg": 30.8,
+          "carrySideSdYd": 50.9
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 3,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 137.3,
+          "smash": 1.474,
+          "launchDeg": 12.1,
+          "spinRpm": 2424.0,
+          "carryYd": 192.6,
+          "apexFt": 57.7,
+          "descentDeg": 28.1,
+          "carrySideSdYd": 45.1
+        }
+      },
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Black Gen 5 70g 6.5 (X)",
+        "kept": 5,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 163.7,
+          "smash": 1.419,
+          "launchDeg": 11.5,
+          "spinRpm": 2967.0,
+          "carryYd": 255.4,
+          "apexFt": 107.0,
+          "descentDeg": 39.1,
+          "carrySideSdYd": 23.6
+        }
+      }
+    ]
+  },
+  {
+    "shaftId": "project-x-hzrdus-smoke-black-60-6-5",
+    "brand": "Project X",
+    "model": "HZRDUS Smoke Black",
+    "weightClassG": 60,
+    "flex": {
+      "label": "6.5",
+      "letter": "X"
+    },
+    "catalogId": "hzrdus-smoke-black-60",
+    "confirm": null,
+    "uses": [
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 162.4,
+          "smash": 1.408,
+          "launchDeg": 15.0,
+          "spinRpm": 3539.0,
+          "carryYd": 259.4,
+          "apexFt": 149.5,
+          "descentDeg": 50.3,
+          "carrySideSdYd": 21.5
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 7,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 139.4,
+          "smash": 1.447,
+          "launchDeg": 10.6,
+          "spinRpm": 2261.0,
+          "carryYd": 203.6,
+          "apexFt": 54.9,
+          "descentDeg": 26.3,
+          "carrySideSdYd": 27.1
+        }
+      },
+      {
+        "golfer": "R1-G1",
+        "golferProfile": {
+          "clubMph": 95.5,
+          "speedBand": "90\u201399",
+          "attackDeg": 4.2,
+          "faceToPathDeg": 2.0,
+          "shape": "fade/slice tendency"
+        },
+        "setup": "TaylorMade Qi10 LS (9-10.5) | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 137.4,
+          "smash": 1.456,
+          "launchDeg": 15.6,
+          "spinRpm": 2254.0,
+          "carryYd": 224.0,
+          "apexFt": 86.0,
+          "descentDeg": 36.2,
+          "carrySideSdYd": 28.2
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 10.5\u00b0 | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 5,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 150.7,
+          "smash": 1.462,
+          "launchDeg": 14.9,
+          "spinRpm": 2454.0,
+          "carryYd": 245.6,
+          "apexFt": 103.0,
+          "descentDeg": 39.0,
+          "carrySideSdYd": 28.8
+        }
+      },
+      {
+        "golfer": "R1-G3",
+        "golferProfile": {
+          "clubMph": 116.9,
+          "speedBand": "110+",
+          "attackDeg": 3.2,
+          "faceToPathDeg": 0.6,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 9\u00b0 | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 6,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 171.7,
+          "smash": 1.445,
+          "launchDeg": 12.2,
+          "spinRpm": 3536.0,
+          "carryYd": 275.3,
+          "apexFt": 141.5,
+          "descentDeg": 48.0,
+          "carrySideSdYd": 32.9
+        }
+      },
+      {
+        "golfer": "R1-G2",
+        "golferProfile": {
+          "clubMph": 100.7,
+          "speedBand": "100\u2013109",
+          "attackDeg": 4.8,
+          "faceToPathDeg": -0.8,
+          "shape": "neutral"
+        },
+        "setup": "TaylorMade Qi10 LS 9\u00b0 | Project X HZRDUS Smoke Black 60g 6.5 (X)",
+        "kept": 4,
+        "enoughShots": true,
+        "result": {
+          "ballMph": 150.4,
+          "smash": 1.487,
+          "launchDeg": 9.5,
+          "spinRpm": 1697.0,
+          "carryYd": 189.2,
+          "apexFt": 37.2,
+          "descentDeg": 18.9,
+          "carrySideSdYd": 18.3
+        }
+      }
+    ]
+  }
+]

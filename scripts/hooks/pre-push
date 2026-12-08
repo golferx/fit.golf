@@ -1,0 +1,30 @@
+#!/bin/sh
+# Refuse direct pushes to main and release.
+#
+# fit.golf deploys production from `release`; `main` builds previews and
+# changes only by merging a pull request. A deploy fast-forwards release to a
+# reviewed main commit.
+#
+# Enable once per clone:  git config core.hooksPath scripts/hooks
+# Deliberate deploy:      ALLOW_RELEASE_PUSH=1 git push origin release
+# Override for main:      ALLOW_MAIN_PUSH=1 git push origin main
+remote="$1"
+while read -r local_ref local_sha remote_ref remote_sha; do
+  case "$remote_ref" in
+    refs/heads/main)
+      if [ -z "$ALLOW_MAIN_PUSH" ]; then
+        echo "pre-push: refusing direct push to main on '$remote'. Open a pull request instead." >&2
+        echo "  (Override: ALLOW_MAIN_PUSH=1 git push ...)" >&2
+        exit 1
+      fi
+      ;;
+    refs/heads/release)
+      if [ -z "$ALLOW_RELEASE_PUSH" ]; then
+        echo "pre-push: refusing push to release (release = production)." >&2
+        echo "  Deploy deliberately: ALLOW_RELEASE_PUSH=1 git push origin release" >&2
+        exit 1
+      fi
+      ;;
+  esac
+done
+exit 0

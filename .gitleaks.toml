@@ -1,0 +1,8 @@
+# gitleaks: the default rules, plus the few non-secrets its generic-api-key
+# rule mistakes for keys. Keep this list to exact, explained values.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Browser-storage names in src/lib/analytics.ts (not secrets)"
+regexes = ['''^fitgolf_(attribution|seen_before)_v1$''']

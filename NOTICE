@@ -1,0 +1,24 @@
+fit.golf
+Copyright (C) 2026 GolferX, Inc.
+
+This product is dual-licensed:
+
+  • Source code — GNU Affero General Public License v3.0 or later
+    (AGPL-3.0-or-later). See LICENSE for the full text.
+
+  • Equipment data — the equipment catalogs (heads.json, shafts.json,
+    stockShafts.json, clubs.json and golfBalls.json in src/lib/) are licensed
+    under the Creative Commons Attribution-ShareAlike 4.0 International
+    License (CC BY-SA 4.0). See LICENSE-DATA.md. Product photos are not
+    covered; they belong to their manufacturers.
+
+The anonymized launch-monitor learning corpus is NOT part of this repository
+and is NOT open-licensed. It is a private, proprietary asset of GolferX, Inc.,
+retained and used as described in the Privacy Policy and Terms of Service.
+
+"fit.golf" and "GolferX" are trademarks of GolferX, Inc. The licenses above
+cover copyright, not trademark: they do not grant permission to use these
+names. See TRADEMARKS.md and https://fit.golf/trademarks.
+
+The Grint logos in public/logos/grint/ belong to The Grint and are used only
+to identify its service. Neither license above covers them.

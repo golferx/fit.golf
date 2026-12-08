@@ -1,0 +1,303 @@
+{
+  "_note": "2nd Swing category-filter values for each catalog shaft line (shafts key: '<brand>|<line, or model when there is no line>') and bag-fit club (clubs key: the club id in clubs.json). Each was confirmed by a live product count on 2nd Swing's category page on the date below. g2_model is case-sensitive. A shaft or club missing here has no exact 2nd Swing filter, so it gets no shop link rather than a generic page. Re-check when the catalog adds shafts or clubs. Club entries may carry a category (2nd Swing lists utility irons only as a category on /golf-clubs; mini drivers are under drivers).",
+  "checked": "2026-12-01",
+  "shafts": {
+    "Accra|TZ5": {
+      "brand": "Accra",
+      "model": "TZ5"
+    },
+    "Accra|TZ6": {
+      "brand": "Accra",
+      "model": "TZ6"
+    },
+    "Aldila|Ascent PL 50": {
+      "brand": "Aldila",
+      "model": "Ascent PL"
+    },
+    "Aldila|Ascent Red 50": {
+      "brand": "Aldila",
+      "model": "Ascent Red"
+    },
+    "Aldila|Rogue Silver 130 MSI 70": {
+      "brand": "Aldila",
+      "model": "Rogue Silver 130 M.S.I."
+    },
+    "Aldila|Rogue White 130 MSI 70": {
+      "brand": "Aldila",
+      "model": "Rogue White 130 MSI"
+    },
+    "Fujikura|Motore X F3": {
+      "brand": "Fujikura",
+      "model": "Motore X F3"
+    },
+    "Fujikura|Ventus Black VeloCore+": {
+      "brand": "Fujikura",
+      "model": "Ventus Black Velocore+"
+    },
+    "Fujikura|Ventus Blue VeloCore+": {
+      "brand": "Fujikura",
+      "model": "Ventus Blue Velocore+"
+    },
+    "Fujikura|Ventus Red VeloCore+": {
+      "brand": "Fujikura",
+      "model": "Ventus Red Velocore+"
+    },
+    "Fujikura|Ventus TR Black VeloCore+": {
+      "brand": "Fujikura",
+      "model": "Ventus TR Velocore+ Black"
+    },
+    "Fujikura|Ventus TR Red VeloCore+": {
+      "brand": "Fujikura",
+      "model": "Ventus TR Velocore+ Red"
+    },
+    "Fujikura|Ventus White": {
+      "brand": "Fujikura",
+      "model": "Ventus White Velocore+"
+    },
+    "Graphite Design|Tour AD DI-6": {
+      "brand": "Graphite Design",
+      "model": "Tour AD DI"
+    },
+    "Graphite Design|Tour AD IZ-6": {
+      "brand": "Graphite Design",
+      "model": "Tour AD IZ"
+    },
+    "Graphite Design|Tour AD UB-6": {
+      "brand": "Graphite Design",
+      "model": "Tour AD UB"
+    },
+    "Mitsubishi|Diamana BB": {
+      "brand": "Mitsubishi Golf",
+      "model": "Diamana BB"
+    },
+    "Mitsubishi|Diamana PD": {
+      "brand": "Mitsubishi Golf",
+      "model": "Diamana PD"
+    },
+    "Mitsubishi|Diamana WB": {
+      "brand": "Mitsubishi Golf",
+      "model": "Diamana WB"
+    },
+    "Mitsubishi|Kai'li Blue": {
+      "brand": "Mitsubishi Golf",
+      "model": "Kai'li Blue"
+    },
+    "Mitsubishi|Kai'li White": {
+      "brand": "Mitsubishi Golf",
+      "model": "Kai'li White"
+    },
+    "Mitsubishi|TENSEI 1K Black": {
+      "brand": "Mitsubishi Golf",
+      "model": "Tensei 1K Black"
+    },
+    "Oban|Kiyoshi Black": {
+      "brand": "Oban",
+      "model": "Kiyoshi Black"
+    },
+    "Oban|Kiyoshi Purple": {
+      "brand": "Oban",
+      "model": "Kiyoshi Purple"
+    },
+    "Project X|Cypher 2.0": {
+      "brand": "Project X",
+      "model": "Cypher 2.0"
+    },
+    "Project X|Denali Frost Black": {
+      "brand": "Project X",
+      "model": "Denali Frost Black"
+    },
+    "Project X|Denali Frost Blue": {
+      "brand": "Project X",
+      "model": "Denali Frost Blue"
+    },
+    "Project X|Denali Frost Red": {
+      "brand": "Project X",
+      "model": "Denali Frost Red"
+    },
+    "Project X|EvenFlow Riptide CB": {
+      "brand": "Project X",
+      "model": "Even Flow Riptide CB"
+    },
+    "Project X|HZRDUS Black Gen 4": {
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen4"
+    },
+    "Project X|HZRDUS Black Gen 5": {
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen5"
+    },
+    "Project X|HZRDUS Silver Gen 4": {
+      "brand": "Project X",
+      "model": "HZRDUS Silver Gen4"
+    },
+    "Project X|HZRDUS Smoke Black": {
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black"
+    },
+    "Project X|HZRDUS Smoke Black RDX": {
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black RDX"
+    },
+    "Project X|HZRDUS Smoke Blue RDX": {
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Blue RDX"
+    },
+    "Project X|HZRDUS Smoke Red RDX": {
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Red RDX"
+    },
+    "Project X|TITAN Black": {
+      "brand": "Project X",
+      "model": "Titan Black"
+    },
+    "UST Mamiya|Helium NCT": {
+      "brand": "UST Mamiya",
+      "model": "Helium NCT"
+    },
+    "VA Composites|Nemesys": {
+      "brand": "VA Composites",
+      "model": "Nemesys"
+    }
+  },
+  "clubs": {
+    "callaway-apex-ti-super-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Callaway",
+      "model": "Apex Ti Super"
+    },
+    "callaway-quantum-max-d-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Callaway",
+      "model": "Quantum Max D"
+    },
+    "callaway-quantum-max-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Callaway",
+      "model": "Quantum Max"
+    },
+    "callaway-quantum-max-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Callaway",
+      "model": "Quantum Max"
+    },
+    "callaway-quantum-max-os-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Callaway",
+      "model": "Quantum Max OS"
+    },
+    "callaway-quantum-mini": {
+      "path": "/golf-clubs/drivers",
+      "brand": "Callaway",
+      "model": "Quantum Mini"
+    },
+    "callaway-quantum-td-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Callaway",
+      "model": "Quantum Triple Diamond"
+    },
+    "cobra-king-tec-utility": {
+      "path": "/golf-clubs",
+      "category": "Utility Iron",
+      "brand": "Cobra",
+      "model": "2023 KING Tec Utility"
+    },
+    "cobra-optm-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Cobra",
+      "model": "OPTM"
+    },
+    "cobra-optm-max-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Cobra",
+      "model": "OPTM MAX"
+    },
+    "cobra-optm-x-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Cobra",
+      "model": "OPTM X"
+    },
+    "ping-g440-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Ping",
+      "model": "G440"
+    },
+    "ping-g440-lst-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Ping",
+      "model": "G440 LST"
+    },
+    "ping-g440-max-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Ping",
+      "model": "G440 MAX"
+    },
+    "ping-g440-sft-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Ping",
+      "model": "G440 SFT"
+    },
+    "ping-icrossover": {
+      "path": "/golf-clubs",
+      "category": "Utility Iron",
+      "brand": "Ping",
+      "model": "iCrossover"
+    },
+    "titleist-gt2-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Titleist",
+      "model": "GT2"
+    },
+    "titleist-gt3-hybrid": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "Titleist",
+      "model": "GT3"
+    },
+    "titleist-gts2-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Titleist",
+      "model": "GTS2"
+    },
+    "titleist-gts3-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "Titleist",
+      "model": "GTS3"
+    },
+    "titleist-gts300-mini": {
+      "path": "/golf-clubs/drivers",
+      "brand": "Titleist",
+      "model": "GTS300 Mini"
+    },
+    "titleist-u505-utility": {
+      "path": "/golf-clubs",
+      "category": "Utility Iron",
+      "brand": "Titleist",
+      "model": "2025 U 505"
+    },
+    "tm-p-udi": {
+      "path": "/golf-clubs",
+      "category": "Utility Iron",
+      "brand": "TaylorMade",
+      "model": "P-UDI"
+    },
+    "tm-qi4d-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "TaylorMade",
+      "model": "Qi4D"
+    },
+    "tm-qi4d-max-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "TaylorMade",
+      "model": "Qi4D Max"
+    },
+    "tm-qi4d-rescue": {
+      "path": "/golf-clubs/hybrids",
+      "brand": "TaylorMade",
+      "model": "Qi4D Rescue"
+    },
+    "tm-qi4d-tour-fairway": {
+      "path": "/golf-clubs/fairway-woods",
+      "brand": "TaylorMade",
+      "model": "Qi4D Tour"
+    }
+  }
+}

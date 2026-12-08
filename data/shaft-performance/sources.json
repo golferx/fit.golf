@@ -1,0 +1,24 @@
+[
+  {
+    "source": "R1",
+    "reportHash": "c12ba19265b04405",
+    "date": "2026-11-05",
+    "provider": "TrackMan",
+    "conditions": {
+      "altitudeM": 36.0,
+      "temperatureC": 18.3,
+      "ball": "Premium"
+    },
+    "sessions": 25,
+    "golfers": 3,
+    "strokes": 129,
+    "kept": 95,
+    "removedByReason": {
+      "excluded-no-specs": 9,
+      "mishit": 10,
+      "no-club-data": 4,
+      "no-golfer-tag": 8,
+      "topped": 3
+    }
+  }
+]

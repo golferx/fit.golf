@@ -1,0 +1,151 @@
+{
+  "_about": "How launch-monitor session tags map to fit.golf's naming. Golfer name tags are not listed: any tag that isn't equipment vocabulary is treated as a golfer name and replaced with a number within its report (R1-G1, R1-G2 ...); no list of names is kept. Add new equipment tags here as reports arrive.",
+  "heads": {
+    "qi10ls": {
+      "brand": "TaylorMade",
+      "model": "Qi10 LS",
+      "clubType": "driver"
+    },
+    "g25": {
+      "brand": "Ping",
+      "model": "G25",
+      "clubType": "driver"
+    },
+    "kingf6": {
+      "brand": "Cobra",
+      "model": "King F6",
+      "clubType": "driver",
+      "stockShaft": {
+        "brand": "Matrix",
+        "model": "Red Tie 6Q4",
+        "note": "Cobra King F6 stock shaft (owner: stock, 2026-11-05). Named Matrix Red Tie in reviews; '60Q4 Red Tie' in used-club listings."
+      }
+    },
+    "ksig": {
+      "brand": "Kirkland Signature",
+      "model": "Adjustable Driver",
+      "clubType": "driver",
+      "stampedLoftDeg": 10.5,
+      "note": "10.5° head with a hosel from 9.5° to 11.5°; a loft tag on this head is the hosel setting. Stock shaft: EvenFlow Riptide."
+    },
+    "sim": {
+      "brand": "TaylorMade",
+      "model": "SIM",
+      "clubType": "fairway",
+      "exclude": "owner 2026-11-05: specs unknown, ignore"
+    },
+    "m2": {
+      "brand": "TaylorMade",
+      "model": "M2",
+      "clubType": "fairway",
+      "exclude": "owner 2026-11-05: specs unknown, ignore"
+    },
+    "g440 max": {
+      "brand": "Ping",
+      "model": "G440 Max",
+      "clubType": null
+    }
+  },
+  "brandWords": [
+    "ping",
+    "cobra",
+    "taylormade",
+    "callaway",
+    "titleist",
+    "mizuno",
+    "srixon",
+    "wilson",
+    "pxg"
+  ],
+  "shafts": {
+    "hzrdus gen 5": {
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 5",
+      "catalogPrefix": "hzrdus-black-gen5-",
+      "flexSystem": "projectx"
+    },
+    "hzrdus gen 4": {
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 4",
+      "catalogPrefix": "hzrdus-black-gen4-",
+      "flexSystem": "projectx"
+    },
+    "smoke blk": {
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black",
+      "catalogPrefix": "hzrdus-smoke-black-",
+      "flexSystem": "projectx",
+      "note": "HZRDUS Smoke Black (not RDX), owner-confirmed 2026-11-05. Weight untagged on some sessions."
+    },
+    "even flow riptide": {
+      "brand": "Project X",
+      "model": "EvenFlow Riptide",
+      "catalogPrefix": "project-x-evenflow-riptide-",
+      "flexSystem": "projectx"
+    },
+    "diamana": {
+      "brand": "Mitsubishi Chemical",
+      "model": "Diamana",
+      "catalogPrefix": null,
+      "confirm": "Diamana model (D+, PD, WB, BB, GT...) not tagged; owner to confirm."
+    },
+    "tour chrome": {
+      "brand": "Ping",
+      "model": "Tour 2.0 Chrome",
+      "catalogPrefix": null,
+      "note": "Ping stock shaft; the catalog lists only the driver version (ping-tour-2-0-chrome-65)."
+    }
+  },
+  "flex": {
+    "projectx": {
+      "5.5": "R",
+      "6.0": "S",
+      "6.5": "X",
+      "7.0": "TX"
+    },
+    "letters": {
+      "x": "X",
+      "s": "S",
+      "r": "R",
+      "regular": "R",
+      "stiff": "S",
+      "a": "A",
+      "senior": "A",
+      "l": "L",
+      "tx": "TX"
+    }
+  },
+  "headSettings": {
+    "rear-weight": "weight: rear"
+  },
+  "clubTypes": {
+    "Driver": "driver",
+    "3Wood": "3-wood",
+    "5Wood": "5-wood",
+    "7Wood": "7-wood",
+    "8Iron": "8-iron"
+  },
+  "overrides": {
+    "_about": "Per-report corrections, keyed by the report hash in sources.json. Golfers in _sessions use the report's own numbers (G3 is R1-G3 in report R1).",
+    "c12ba19265b04405": {
+      "diamana": {
+        "model": "Diamana 'ahina",
+        "confirm": null,
+        "note": "owner-confirmed 2026-11-05"
+      },
+      "smoke blk": {
+        "defaultWeightG": 60,
+        "note": "owner-confirmed 2026-11-10: sessions without a weight tag are the 60 g"
+      },
+      "_sessions": {
+        "S9": {
+          "golfers": [
+            "G3",
+            "G2"
+          ],
+          "note": "owner 2026-11-10: G3 and G2 both hit this session; each shot goes to whichever of them has the nearer driver club speed"
+        }
+      }
+    }
+  }
+}

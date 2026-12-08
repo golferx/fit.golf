@@ -1,0 +1,42 @@
+/* fit.golf — the owner's insights page (wiki-*) and the guides and feedback
+   pages, which are switched off in production (FEATURES). Plain tables and
+   text in the design system's language. */
+.wiki-page, .wiki-container { display: flex; flex-direction: column; gap: var(--space-18); min-width: 0; }
+.wiki-crumbs, .guide-breadcrumb { font-size: 15px; color: var(--ink-muted); }
+.wiki-h1 { margin: 0; font-size: clamp(30px, 4vw, 44px); font-weight: 700; line-height: 1.1; }
+.wiki-h2 { margin: var(--space-18) 0 0; font-size: 22px; font-weight: 700; line-height: 1.2; }
+.wiki-lead, .wiki-section-intro { margin: 0; font-size: 17px; line-height: 1.6; }
+.wiki-section-intro { color: var(--ink-muted); font-size: 15px; }
+.wiki-link { color: var(--link); text-decoration: underline; }
+.wiki-footer { border-top: 1px solid var(--rule); padding-top: var(--space-12); font-size: 15px; color: var(--ink-muted); }
+.wiki-table-scroll { overflow-x: auto; max-width: 100%; }
+.wiki-table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.wiki-table-compact { font-size: 14px; }
+.wiki-table th { text-align: left; padding: var(--space-6) var(--space-12) var(--space-6) 0; border-bottom: 1px solid var(--ink); font-weight: 600; vertical-align: bottom; }
+.wiki-table td { padding: var(--space-6) var(--space-12) var(--space-6) 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.wiki-field-label { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.wiki-dim { color: var(--ink-muted); }
+.wiki-section { display: flex; flex-direction: column; gap: var(--space-10); }
+.contrib-error { border: 1px solid var(--ink); padding: var(--space-10) var(--space-14); font-size: 15px; }
+
+.guides-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-12); }
+.guides-card { display: flex; flex-direction: column; gap: var(--space-6); padding: var(--space-18); border: 1px solid var(--ink); color: var(--ink); text-decoration: none; }
+.guides-card-title { font-size: 20px; font-weight: 700; }
+.guides-card-desc { font-size: 16px; color: var(--ink-muted); line-height: 1.5; }
+.guides-card-cta { font-size: 16px; color: var(--link); text-decoration: underline; }
+.guides-section-h2 { margin-top: var(--space-36); }
+.prose-faq h3 { margin-top: var(--space-18); font-size: 20px; }
+
+/* Guide calculators (loft, flex finder) */
+.loft-calc { border: 1px solid var(--ink); padding: var(--space-18); display: flex; flex-direction: column; gap: var(--space-16); }
+.loft-calc-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-16) 20px; }
+.loft-calc-field { display: flex; flex-direction: column; gap: var(--space-6); }
+.loft-calc-hint { font-size: 15px; color: var(--ink-muted); }
+.loft-calc-result { display: flex; flex-direction: column; gap: var(--space-6); border-top: 1px solid var(--rule); padding-top: var(--space-16); }
+.loft-calc-result-eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.loft-calc-result-value { font-size: 28px; font-weight: 700; font-family: var(--font-mono), ui-monospace, monospace; }
+.loft-calc-result-detail { font-size: 17px; line-height: 1.6; }
+.loft-calc-cta { display: flex; flex-wrap: wrap; gap: var(--space-12); align-items: center; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: var(--space-16); }
+.loft-calc-cta-sub { font-size: 15px; color: var(--ink-muted); }
+.affiliate-btn { min-height: var(--control-height); padding: 0 var(--space-22); display: inline-flex; align-items: center; background: var(--ink); color: var(--on-ink); border: 1px solid var(--ink); font-size: 17px; font-weight: 600; text-decoration: none; }
+.wiki-row-unreviewed td { font-weight: 700; }

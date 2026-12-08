@@ -1,0 +1,1528 @@
+{
+  "_meta": {
+    "version": "2.0",
+    "updated": "2026-10-19",
+    "description": "Stock (no-upcharge) driver shafts as each driver brand lists them, checked 2026-10-16; each entry cites its source. Specs come from the shaft makers where the brand publishes none. Where weight varies by flex the stiff-flex value is shown; a 'g class' weight is the brand's weight class, not grams. Fields a maker does not publish are left out. tempoFit, speed range and trajectory follow the same rules as shafts.json (docs/fitting/shaft-tool.md)."
+  },
+  "shafts": [
+    {
+      "id": "taylormade-reax-40-mid-rotation-blue",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 40 Mid Rotation Blue",
+      "line": "REAX Mid Rotation Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 44,
+      "flexOptions": [
+        "R",
+        "A",
+        "L"
+      ],
+      "torque": 6.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "taylormade-qi4d",
+        "taylormade-qi4d-max-lite"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 44 g. Stock in the TaylorMade Qi4D, Qi4D Max Lite.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-mr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "taylormade-reax-50-mid-rotation-blue",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 50 Mid Rotation Blue",
+      "line": "REAX Mid Rotation Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 53,
+      "flexOptions": [
+        "X",
+        "S",
+        "R",
+        "A"
+      ],
+      "torque": 4.4,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "compatibleHeads": [
+        "taylormade-qi4d",
+        "taylormade-qi4d-max"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 53 g. Stock in the TaylorMade Qi4D, Qi4D Max.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-mr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "taylormade-reax-60-mid-rotation-blue",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 60 Mid Rotation Blue",
+      "line": "REAX Mid Rotation Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 63,
+      "flexOptions": [
+        "X",
+        "S",
+        "R"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "taylormade-qi4d-ls"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 63 g. Stock in the TaylorMade Qi4D Ls.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-mr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "taylormade-reax-50-high-rotation-red",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 50 High Rotation Red",
+      "line": "REAX High Rotation Red",
+      "madeBy": "Mitsubishi",
+      "weightG": 59,
+      "flexOptions": [
+        "X",
+        "S",
+        "R",
+        "A"
+      ],
+      "torque": 4.6,
+      "tipStiffness": "soft",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "taylormade-qi4d",
+        "taylormade-qi4d-max"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Launch not rated by the maker; about 59 g. Stock in the TaylorMade Qi4D, Qi4D Max.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-hr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "taylormade-reax-60-high-rotation-red",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 60 High Rotation Red",
+      "line": "REAX High Rotation Red",
+      "madeBy": "Mitsubishi",
+      "weightG": 67,
+      "flexOptions": [
+        "X",
+        "S",
+        "R"
+      ],
+      "torque": 4.6,
+      "tipStiffness": "soft",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "taylormade-qi4d-ls"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Launch not rated by the maker; about 67 g. Stock in the TaylorMade Qi4D Ls.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-hr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "taylormade-reax-60-low-rotation-white",
+      "brand": "TaylorMade",
+      "oem": "TaylorMade",
+      "model": "REAX 60 Low Rotation White",
+      "line": "REAX Low Rotation White",
+      "madeBy": "Mitsubishi",
+      "weightG": 65,
+      "flexOptions": [
+        "X",
+        "S",
+        "R"
+      ],
+      "torque": 3.9,
+      "tipStiffness": "firm",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "taylormade-qi4d",
+        "taylormade-qi4d-ls",
+        "taylormade-qi4d-max"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Launch not rated by the maker; about 65 g. Stock in the TaylorMade Qi4D, Qi4D Ls, Qi4D Max.",
+      "source": "https://mitsubishigolf.com/products/taylormade-reax-shaft-lr ; https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html (live, in-app browser 2026-10-16; Wayback Jan/Apr/Aug 2026 copies)"
+    },
+    {
+      "id": "callaway-denali-frost-silver-50",
+      "brand": "Callaway",
+      "oem": "Callaway",
+      "model": "Denali Frost Silver 50",
+      "line": "Denali Frost Silver",
+      "madeBy": "Project X",
+      "weightG": 50,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "launchChar": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "compatibleHeads": [
+        "callaway-quantum-max",
+        "callaway-quantum-max-d",
+        "callaway-quantum-triple-diamond",
+        "callaway-quantum-triple-diamond-max"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch; 50 g class. Stock in the Callaway Quantum Max, Quantum Max D, Quantum Triple Diamond, Quantum Triple Diamond Max.",
+      "source": "callawaygolf.com Quantum Max / Max D / Triple Diamond product pages (weight class only; no grams published)"
+    },
+    {
+      "id": "callaway-denali-frost-silver-60",
+      "brand": "Callaway",
+      "oem": "Callaway",
+      "model": "Denali Frost Silver 60",
+      "line": "Denali Frost Silver",
+      "madeBy": "Project X",
+      "weightG": 60,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "launchChar": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "callaway-quantum-max",
+        "callaway-quantum-max-d"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch; 60 g class. Stock in the Callaway Quantum Max, Quantum Max D.",
+      "source": "callawaygolf.com Quantum Max / Max D / Triple Diamond product pages (weight class only; no grams published)"
+    },
+    {
+      "id": "callaway-vanquish-pl-40",
+      "brand": "Callaway",
+      "oem": "Callaway",
+      "model": "Vanquish PL 40",
+      "line": "Vanquish PL",
+      "madeBy": "Mitsubishi",
+      "weightG": 44.5,
+      "flexOptions": [
+        "R3",
+        "A",
+        "R"
+      ],
+      "torque": 6.7,
+      "launchChar": "mid-high",
+      "spinChar": "mid-high",
+      "kickPoint": "mid",
+      "tipStiffness": "soft",
+      "trajectory": "high-boring",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "callaway-quantum-max",
+        "callaway-quantum-max-d",
+        "callaway-quantum-max-fast"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid-high launch, mid-high spin; about 44 g. Stock in the Callaway Quantum Max, Quantum Max D, Quantum Max Fast.",
+      "source": "https://mitsubishigolf.com/products/vanquish-pl ; https://www.callawaygolf.com/golf-clubs/drivers/drivers-2026-quantum-max.html (live in-app browser 2026-10-16; Wayback Jun 2026)"
+    },
+    {
+      "id": "callaway-ventus-black-charcoal-60",
+      "brand": "Callaway",
+      "oem": "Callaway",
+      "model": "Ventus Black/Charcoal 60",
+      "line": "Ventus Black/Charcoal",
+      "madeBy": "Fujikura",
+      "weightG": 60,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "launchChar": "low-mid",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "callaway-quantum-triple-diamond",
+        "callaway-quantum-triple-diamond-max"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low-mid launch; 60 g class. Stock in the Callaway Quantum Triple Diamond, Quantum Triple Diamond Max.",
+      "source": "callawaygolf.com Quantum Triple Diamond / TD Max pages (weight class, flex and launch only; a Callaway-only build)"
+    },
+    {
+      "id": "callaway-ventus-black-charcoal-70",
+      "brand": "Callaway",
+      "oem": "Callaway",
+      "model": "Ventus Black/Charcoal 70",
+      "line": "Ventus Black/Charcoal",
+      "madeBy": "Fujikura",
+      "weightG": 70,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "launchChar": "low-mid",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "callaway-quantum-triple-diamond"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low-mid launch; 70 g class. Stock in the Callaway Quantum Triple Diamond.",
+      "source": "callawaygolf.com Quantum Triple Diamond / TD Max pages (weight class, flex and launch only; a Callaway-only build)"
+    },
+    {
+      "id": "cobra-kai-li-dark-waves-white-60",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "Kai'li Dark Waves White 60",
+      "line": "Kai'li Dark Waves White",
+      "madeBy": "Mitsubishi",
+      "weightG": 68,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "cobra-optm-x",
+        "cobra-optm-ls",
+        "cobra-optm-max-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 68 g. Stock in the Cobra Optm Ls, Optm Max K, Optm X.",
+      "source": "https://mitsubishigolf.com/products/kaili-dark-waves-white ; https://www.cobragolf.com/products/optm-x-driver"
+    },
+    {
+      "id": "cobra-kai-li-dark-waves-blue-60",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "Kai'li Dark Waves Blue 60",
+      "line": "Kai'li Dark Waves Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 66,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "high",
+      "tipStiffness": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "cobra-optm-x",
+        "cobra-optm-ls",
+        "cobra-optm-max-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 66 g. Stock in the Cobra Optm Ls, Optm Max K, Optm X.",
+      "source": "https://mitsubishigolf.com/products/kaili-dark-waves-blue ; https://www.cobragolf.com/products/optm-x-driver"
+    },
+    {
+      "id": "cobra-kai-li-dark-waves-red-50",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "Kai'li Dark Waves Red 50",
+      "line": "Kai'li Dark Waves Red",
+      "madeBy": "Mitsubishi",
+      "weightG": 56,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 6.0,
+      "launchChar": "high",
+      "spinChar": "high",
+      "kickPoint": "low",
+      "tipStiffness": "soft",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "cobra-optm-x",
+        "cobra-optm-max-k",
+        "cobra-optm-max-d"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 56 g. Stock in the Cobra Optm Max D, Optm Max K, Optm X.",
+      "source": "https://mitsubishigolf.com/products/kaili-dark-waves-red ; https://www.cobragolf.com/products/optm-x-driver"
+    },
+    {
+      "id": "cobra-mca-vanquish-40",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "MCA Vanquish 40",
+      "line": "Vanquish",
+      "madeBy": "Mitsubishi",
+      "weightG": 44.5,
+      "flexOptions": [
+        "R",
+        "A",
+        "L"
+      ],
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "cobra-optm-max-d"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, mid-high spin; about 44 g. Stock in the Cobra Optm Max D.",
+      "source": "https://www.cobragolf.com/products/optm-max-d-driver (live, read directly 2026-10-16: STOCK SHAFTS spec table) ; https://www.cobragolf.com/products/womens-optm-max-d-driver (Women's OPTM MAX-D, live)"
+    },
+    {
+      "id": "cobra-denali-frost-black-60",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "Denali Frost Black 60",
+      "line": "Denali Frost Black",
+      "madeBy": "Project X",
+      "weightG": 67,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "cobra-optm-x",
+        "cobra-optm-ls"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 67 g. Stock in the Cobra Optm Ls, Optm X.",
+      "source": "cobragolf.com OPTM X / LS product pages (S 67 g, X 68.5 g); truetemper.com/products/denali-frost-black"
+    },
+    {
+      "id": "cobra-denali-frost-blue-cb-60",
+      "brand": "Cobra",
+      "oem": "Cobra",
+      "model": "Denali Frost Blue CB 60",
+      "line": "Denali Frost Blue CB",
+      "madeBy": "Project X",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "trajectory": "mid",
+      "counterBalanced": true,
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "cobra-optm-x",
+        "cobra-optm-max-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 67 g; counterbalanced. Stock in the Cobra Optm Max K, Optm X.",
+      "source": "cobragolf.com OPTM X / MAX-K product pages (S 67 g, R 66 g); truetemper.com/products/denali-frost-blue-cb"
+    },
+    {
+      "id": "titleist-tensei-1k-white-rip-65",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K White RIP 65",
+      "line": "Tensei 1K White RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 66,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 66 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-white-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-white-rip-75",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K White RIP 75",
+      "line": "Tensei 1K White RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 75 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-white-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-white-rip-85",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K White RIP 85",
+      "line": "Tensei 1K White RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 87,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 2.8,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 87 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-white-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-rip-55",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue RIP 55",
+      "line": "Tensei 1K Blue RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 58,
+      "flexOptions": [
+        "A",
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 58 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-rip-65",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue RIP 65",
+      "line": "Tensei 1K Blue RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 67 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-rip-75",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue RIP 75",
+      "line": "Tensei 1K Blue RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 4.0,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 75 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-red-rip-45",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Red RIP 45",
+      "line": "Tensei 1K Red RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 46,
+      "flexOptions": [
+        "R3"
+      ],
+      "torque": 6.8,
+      "launchChar": "high",
+      "spinChar": "high",
+      "kickPoint": "low",
+      "tipStiffness": "soft",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 46 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-red-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-red-rip-55",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Red RIP 55",
+      "line": "Tensei 1K Red RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 54,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 5.1,
+      "launchChar": "high",
+      "spinChar": "high",
+      "kickPoint": "low",
+      "tipStiffness": "soft",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 54 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-red-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-tensei-1k-red-rip-65",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Red RIP 65",
+      "line": "Tensei 1K Red RIP",
+      "madeBy": "Mitsubishi",
+      "weightG": 64,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.1,
+      "launchChar": "high",
+      "spinChar": "high",
+      "kickPoint": "low",
+      "tipStiffness": "soft",
+      "trajectory": "towering",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 64 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-red-2026 ; https://www.titleist.com/product/gts2-driver/678C.html (live in-app browser 2026-10-16: Featured shaft spec tab, covers GTS2/3/4)"
+    },
+    {
+      "id": "titleist-titan-black-60",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "TITAN Black 60",
+      "line": "TITAN Black",
+      "madeBy": "Project X",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 67 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "titleist-titan-black-70",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "TITAN Black 70",
+      "line": "TITAN Black",
+      "madeBy": "Project X",
+      "weightG": 74,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 74 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "titleist-titan-black-80",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "TITAN Black 80",
+      "line": "TITAN Black",
+      "madeBy": "Project X",
+      "weightG": 84,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "compatibleHeads": [
+        "titleist-gts2",
+        "titleist-gts3",
+        "titleist-gts4"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 84 g. Stock in the Titleist Gts2, Gts3, Gts4.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "titleist-air-speeder-next-gen-35",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Air Speeder Next Gen 35",
+      "line": "Air Speeder Next Gen",
+      "madeBy": "Fujikura",
+      "weightG": 46,
+      "flexOptions": [
+        "R4",
+        "L"
+      ],
+      "torque": 8.0,
+      "launchChar": "high",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch; about 46 g. Stock in the Titleist Gt1.",
+      "source": "https://www.titleist.com/product/gt1-driver/672C.html (read in browser; shaft table: Model/Flex/Weight/Torque/Launch) ; https://fujikuragolf.com/woods/air-speeder/ (retail Air Speeder, for comparison)"
+    },
+    {
+      "id": "titleist-air-speeder-next-gen-40",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Air Speeder Next Gen 40",
+      "line": "Air Speeder Next Gen",
+      "madeBy": "Fujikura",
+      "weightG": 50.5,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 7.0,
+      "launchChar": "high",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch; about 50 g. Stock in the Titleist Gt1.",
+      "source": "https://www.titleist.com/product/gt1-driver/672C.html (read in browser; shaft table: Model/Flex/Weight/Torque/Launch) ; https://fujikuragolf.com/woods/air-speeder/ (retail Air Speeder, for comparison)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-55",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue 55",
+      "line": "Tensei 1K Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 59,
+      "flexOptions": [
+        "A",
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "tipStiffness": "firm",
+      "trajectory": "mid",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 59 g. Stock in the Titleist Gt1.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue ; https://www.titleist.com/product/gt1-driver/672C.html (live in-app browser 2026-10-16: Featured shaft spec tab)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-65",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue 65",
+      "line": "Tensei 1K Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "tipStiffness": "firm",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 65 g. Stock in the Titleist Gt1.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue ; https://www.titleist.com/product/gt1-driver/672C.html (live in-app browser 2026-10-16: Featured shaft spec tab)"
+    },
+    {
+      "id": "titleist-tensei-1k-blue-75",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Tensei 1K Blue 75",
+      "line": "Tensei 1K Blue",
+      "madeBy": "Mitsubishi",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "tipStiffness": "firm",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch, mid spin; about 75 g. Stock in the Titleist Gt1.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-blue ; https://www.titleist.com/product/gt1-driver/672C.html (live in-app browser 2026-10-16: Featured shaft spec tab)"
+    },
+    {
+      "id": "titleist-denali-red-40",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Denali Red 40",
+      "line": "Denali Red",
+      "madeBy": "Project X",
+      "weightG": 48,
+      "flexOptions": [
+        "L"
+      ],
+      "torque": 6.2,
+      "launchChar": "high",
+      "spinChar": "high",
+      "trajectory": "towering",
+      "counterBalanced": true,
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 48 g; counterbalanced. Stock in the Titleist Gt1.",
+      "source": "https://web.archive.org/web/20260217171118/https://www.truetemper.com/denali-red-graphite-wood-golf-shaft.html ; https://truetemper.com/products/denali-red"
+    },
+    {
+      "id": "titleist-denali-red-50",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Denali Red 50",
+      "line": "Denali Red",
+      "madeBy": "Project X",
+      "weightG": 53,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 5.0,
+      "launchChar": "high",
+      "spinChar": "high",
+      "trajectory": "towering",
+      "counterBalanced": true,
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 53 g; counterbalanced. Stock in the Titleist Gt1.",
+      "source": "https://web.archive.org/web/20260217171118/https://www.truetemper.com/denali-red-graphite-wood-golf-shaft.html ; https://truetemper.com/products/denali-red"
+    },
+    {
+      "id": "titleist-denali-red-60",
+      "brand": "Titleist",
+      "oem": "Titleist",
+      "model": "Denali Red 60",
+      "line": "Denali Red",
+      "madeBy": "Project X",
+      "weightG": 60,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.0,
+      "launchChar": "high",
+      "spinChar": "high",
+      "trajectory": "towering",
+      "counterBalanced": true,
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "titleist-gt1"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, high spin; about 60 g; counterbalanced. Stock in the Titleist Gt1.",
+      "source": "https://web.archive.org/web/20260217171118/https://www.truetemper.com/denali-red-graphite-wood-golf-shaft.html ; https://truetemper.com/products/denali-red"
+    },
+    {
+      "id": "ping-alta-cb-blue-50",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "ALTA CB Blue 50",
+      "line": "ALTA CB Blue",
+      "madeBy": "Ping",
+      "weightG": 55,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "launchChar": "mid-high",
+      "trajectory": "high-boring",
+      "counterBalanced": true,
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid-high launch; about 55 g; counterbalanced. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-tour-2-0-chrome-65",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Tour 2.0 Chrome 65",
+      "line": "Tour 2.0 Chrome",
+      "madeBy": "Ping",
+      "weightG": 61,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "launchChar": "mid",
+      "trajectory": "mid",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Mid launch; about 61 g. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-tour-2-0-black-65",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Tour 2.0 Black 65",
+      "line": "Tour 2.0 Black",
+      "madeBy": "Ping",
+      "weightG": 60,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "launchChar": "low",
+      "spinChar": "low",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 60 g. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-tensei-1k-black-65",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Tensei 1K Black 65",
+      "line": "Tensei 1K Black",
+      "madeBy": "Mitsubishi",
+      "weightG": 65,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 65 g. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-tensei-1k-black-75",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Tensei 1K Black 75",
+      "line": "Tensei 1K Black",
+      "madeBy": "Mitsubishi",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "launchChar": "low",
+      "spinChar": "low",
+      "trajectory": "penetrating",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "compatibleHeads": [
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "Low launch, low spin; about 75 g. Stock in the Ping G440 K.",
+      "source": "ping.com G440 K release 2026-01-13"
+    },
+    {
+      "id": "ping-denali-red-50",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Denali Red 50",
+      "line": "Denali Red",
+      "madeBy": "Project X",
+      "weightG": 49,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 5.0,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "trajectory": "towering",
+      "counterBalanced": true,
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, mid-high spin; about 49 g; counterbalanced. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-denali-red-60",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "Denali Red 60",
+      "line": "Denali Red",
+      "madeBy": "Project X",
+      "weightG": 56,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.0,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "trajectory": "towering",
+      "counterBalanced": true,
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-lst",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch, mid-high spin; about 56 g; counterbalanced. Stock in the Ping G440 K, G440 Lst, G440 Max, G440 Sft.",
+      "source": "ping.com G440 driver product pages (shaft tables); G440 launch release 2025-01-14"
+    },
+    {
+      "id": "ping-alta-quick-35",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "ALTA Quick 35",
+      "line": "ALTA Quick",
+      "madeBy": "Ping",
+      "weightG": 38,
+      "flexOptions": [
+        "35"
+      ],
+      "launchChar": "high",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 55,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch; about 38 g. Stock in the Ping G440 K, G440 Max, G440 Sft.",
+      "source": "ping.com G440 HL builds (Ping flexes \"35\" and \"45\")"
+    },
+    {
+      "id": "ping-alta-quick-45",
+      "brand": "Ping",
+      "oem": "Ping",
+      "model": "ALTA Quick 45",
+      "line": "ALTA Quick",
+      "madeBy": "Ping",
+      "weightG": 45,
+      "flexOptions": [
+        "45"
+      ],
+      "launchChar": "high",
+      "trajectory": "towering",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "compatibleHeads": [
+        "ping-g440-max",
+        "ping-g440-sft",
+        "ping-g440-k"
+      ],
+      "stockTier": "premium",
+      "msrp": 0,
+      "msrpNote": "Included with head",
+      "idealFor": "High launch; about 45 g. Stock in the Ping G440 K, G440 Max, G440 Sft.",
+      "source": "ping.com G440 HL builds (Ping flexes \"35\" and \"45\")"
+    }
+  ]
+}

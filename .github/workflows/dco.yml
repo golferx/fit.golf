@@ -1,0 +1,27 @@
+name: DCO
+
+on: pull_request
+
+jobs:
+  dco:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify Signed-off-by on every commit
+        run: |
+          base="${{ github.event.pull_request.base.sha }}"
+          head="${{ github.event.pull_request.head.sha }}"
+          missing=0
+          for c in $(git rev-list "$base..$head"); do
+            # skip merge commits (2+ parents)
+            if [ "$(git rev-list --parents -n1 "$c" | wc -w)" -gt 2 ]; then continue; fi
+            if ! git log -1 --format=%B "$c" | grep -qiE '^Signed-off-by: .+ <.+@.+>'; then
+              echo "::error::Commit $c is missing a 'Signed-off-by' line (DCO)."
+              echo "  Fix: git commit --amend -s   (or rebase with 'git rebase --signoff')"
+              missing=1
+            fi
+          done
+          if [ "$missing" = "0" ]; then echo "All commits are signed off ✓"; fi
+          exit $missing

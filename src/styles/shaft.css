@@ -1,0 +1,13 @@
+/* fit.golf — the shaft tool and the compare page. Everything else on these
+   screens comes from the blocks in globals.css and the intake styles in
+   forms.css. */
+
+/* The shaft ranking has eight columns: give the table room and let it scroll
+   sideways inside its own container on a phone. */
+.fit-shaft-ranking .fit-rank { min-width: 720px; }
+/* Weight, torque, launch and spin stay on one line ("low-mid", "65.5 g"). */
+.fit-shaft-ranking .fit-rank td:nth-child(n+3):nth-child(-n+6) { white-space: nowrap; }
+
+/* "What would separate the tied shafts" sits under an ink hairline, apart
+   from the engine's own output above it. */
+.fit-shaft-rule { border-top: 1px solid var(--ink); padding-top: var(--space-18); }

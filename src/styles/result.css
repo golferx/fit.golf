@@ -1,0 +1,19 @@
+/* fit.golf — dialogs (email a result, fitter forms): a bordered box over a
+   dimmed page. */
+.modal-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(20, 20, 20, 0.45); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; padding: clamp(16px, 6vh, 64px) 16px; }
+.modal-card { position: relative; width: 100%; max-width: 560px; background: var(--paper); border: 1px solid var(--ink); padding: var(--space-22); display: flex; flex-direction: column; gap: var(--space-16); }
+.modal-close { position: absolute; top: var(--space-10); right: var(--space-10); min-width: 36px; min-height: 36px; background: var(--paper); border: 1px solid var(--ink); font-family: inherit; font-size: 18px; cursor: pointer; }
+.modal-header { display: flex; flex-direction: column; gap: var(--space-6); padding-right: 44px; }
+.modal-section-eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.modal-title { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; }
+.modal-sub { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-muted); }
+.modal-section { display: flex; flex-direction: column; gap: var(--space-14); }
+.waitlist-success { border: 1px solid var(--rule); padding: var(--space-12) var(--space-16); font-size: 16px; line-height: 1.5; }
+.modal-section-title { font-size: 18px; font-weight: 700; }
+.modal-section-body { font-size: 16px; line-height: 1.5; color: var(--ink-muted); }
+.modal-tabs { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.waitlist-form { display: flex; flex-direction: column; gap: var(--space-14); }
+.waitlist-privacy { font-size: 14px; color: var(--ink-muted); line-height: 1.5; }
+.mt-4 { margin-top: var(--space-16); }
+.modal-tab { min-height: var(--toggle-height); padding: 0 var(--space-18); background: var(--paper); color: var(--ink); border: 1px solid var(--ink); font-family: inherit; font-size: 17px; cursor: pointer; }
+.modal-tab.active { background: var(--ink); color: var(--on-ink); font-weight: 600; }

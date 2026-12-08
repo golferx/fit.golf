@@ -1,0 +1,1203 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "updated": "2026-04",
+    "description": "Driver heads the fitting engine scores: current models from Callaway, Cobra, Ping, TaylorMade and Titleist. Titleist GTS2/GTS3/GTS4 replace GT2/GT3/GT4; GT1 is listed alongside them.",
+    "families": [
+      "max-forgiveness",
+      "draw-bias",
+      "versatile-distance",
+      "low-spin-control",
+      "tour-workable",
+      "lightweight-speed"
+    ],
+    "loftLogic": {
+      "_note": "Recommended loft is derived from a multi-factor scoring model. All factors are considered together — no single factor is deterministic.",
+      "factors": [
+        {
+          "factor": "swingSpeed",
+          "description": "Higher swing speeds generate more dynamic loft and spin; generally need lower static loft to keep spin in the optimal window. Slower speeds need higher loft to achieve sufficient launch and carry.",
+          "bands": {
+            "105plus": {
+              "loftBias": "subtract",
+              "typicalStart": 9
+            },
+            "97to104": {
+              "loftBias": "neutral",
+              "typicalStart": 10.5
+            },
+            "84to96": {
+              "loftBias": "add",
+              "typicalStart": 10.5
+            },
+            "under84": {
+              "loftBias": "add",
+              "typicalStart": 12
+            }
+          }
+        },
+        {
+          "factor": "attackAngle",
+          "description": "Attack angle interacts directly with dynamic loft. Positive (ascending) attack adds effective loft and reduces spin — players with strong positive attack angle can often play 0.5–1.5° less loft. Negative (descending) attack removes effective loft and raises spin — these players often need 0.5–1.5° more loft.",
+          "adjustmentDeg": {
+            "steepNeg_moreThan4down": "+1.5",
+            "slightNeg_2to4down": "+0.75",
+            "neutral_0to2": "0",
+            "slightPos_2to4up": "-0.75",
+            "strongPos_moreThan4up": "-1.5"
+          }
+        },
+        {
+          "factor": "spinRate",
+          "description": "Measured spin rate from launch monitor. High spin relative to speed band = reduce loft. Low spin relative to speed band = increase loft. Target spin by speed band below.",
+          "targetSpinBySpeed": {
+            "105plus": "2000–2400 rpm",
+            "97to104": "2300–2700 rpm",
+            "84to96": "2500–3000 rpm",
+            "under84": "2700–3300 rpm"
+          },
+          "adjustment": "For each 300rpm above target band: consider -0.5° loft. For each 300rpm below target band: consider +0.5° loft."
+        },
+        {
+          "factor": "launchAngle",
+          "description": "Ideal launch angle by speed band. If measured launch is below target, increase loft. If above, reduce loft. Work in concert with spin — a high-launch/high-spin player may not benefit from more loft.",
+          "targetLaunchBySpeed": {
+            "105plus": "8–11°",
+            "97to104": "10–13°",
+            "84to96": "12–15°",
+            "under84": "13–16°"
+          }
+        },
+        {
+          "factor": "smashFactor",
+          "description": "Smash factor (ball speed ÷ club head speed) indicates quality of contact. Low smash factor (<1.44 for faster players, <1.40 for slower) often indicates off-center contact — head selection for forgiveness should be prioritized over loft fine-tuning until contact improves. High smash (>1.49) in all speed bands indicates efficient contact and precise loft tuning will have maximum impact.",
+          "thresholds": {
+            "excellent": ">1.49",
+            "good": "1.44–1.49",
+            "belowTarget": "<1.44"
+          }
+        },
+        {
+          "factor": "handicap",
+          "description": "Handicap is a proxy for consistency. High handicappers (15+) should prioritize forgiving head families (max-forgiveness, draw-bias) where loft-tuning has less value than impact quality improvements. Mid handicappers (8–14) should use a balanced approach. Low handicappers (<8) benefit most from precise loft optimization and lower-spin tour-workable heads.",
+          "mapping": {
+            "scratch_plus": "tour-workable, low-spin-control",
+            "low_1to7": "low-spin-control, versatile-distance",
+            "mid_8to14": "versatile-distance, low-spin-control",
+            "highMid_15to20": "versatile-distance, max-forgiveness",
+            "high_21plus": "max-forgiveness, draw-bias"
+          }
+        }
+      ],
+      "loftDecisionProcess": "Step 1: Start with swing speed baseline loft. Step 2: Adjust ±loft per attack angle. Step 3: Compare measured spin to target band and adjust. Step 4: Confirm launch angle is in target range after loft selection. Step 5: If smash factor is low, flag head forgiveness as primary need before loft tuning. Step 6: Use handicap to inform head family selection — affects confidence in loft precision being the primary lever."
+    },
+    "spinInteractionNote": "Head spin character and shaft spin character combine. A low-spin head + low-spin shaft is appropriate only for players measurably above target spin bands. Pairing both low-spin components on a player at or below their target spin will cost carry distance. When spin is in range, prioritize launch optimization over further spin reduction.",
+    "drawBiasNote": "Draw-bias heads (internally or via weight position) shift the CG heel-ward, which closes the face slightly and biases ball flight right-to-left. Useful for players with a consistent fade miss or slice tendency. Do not recommend draw-bias heads to players with a neutral or draw pattern — this will amplify the miss."
+  },
+  "heads": [
+    {
+      "id": "taylormade-qi4d",
+      "imageUrl": "/heads/taylormade-qi4d.webp",
+      "brand": "TaylorMade",
+      "model": "Qi4D",
+      "family": "versatile-distance",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "TAS (Trajectory Adjustment System)",
+        "weights": "4 movable weights: 2×9g + 2×4g",
+        "configurations": [
+          "low-spin (both heavy forward)",
+          "max-forgiveness (both heavy back)",
+          "fade bias (heavy toe)",
+          "draw bias (heavy heel)"
+        ],
+        "hoselPositions": 12
+      },
+      "cgProfile": "neutral, configurable front-to-back and heel-to-toe via TAS",
+      "headSizeCC": 460,
+      "moiRating": "above-average",
+      "spinChar": "mid",
+      "launchChar": "mid",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 84,
+      "speedMaxMph": 120,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_low": "secondary",
+        "smooth_ok": "primary",
+        "smooth_high": "secondary",
+        "moderate_low": "secondary",
+        "moderate_ok": "primary",
+        "moderate_high": "secondary",
+        "aggressive_ok": "primary",
+        "aggressive_high": "secondary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7",
+        "mid_8to14",
+        "highMid_15to20"
+      ],
+      "loftRecommendationNotes": "Four-weight TAS gives fitters maximum control over spin and launch without changing physical loft. Adjust TAS first (heavy weights forward to reduce spin, back for forgiveness), then fine-tune loft. The 12° option expands reach to slower or high-attack-angle players who would otherwise need the Max.",
+      "idealFor": "The most fittable driver in the lineup — four movable weights give fitters more spin/launch control than any other Qi4D model. Suits the widest range of players from mid-handicap amateurs through competitive players. Best 'first head to try' in a TaylorMade fitting.",
+      "notFor": "Players chasing the lowest possible spin floor — the LS head's forward-only weighting suppresses spin further. Committed slicers who need built-in draw correction will prefer the Max.",
+      "techNotes": "60X Carbon Twist Face with redesigned roll radius for more consistent spin at varied vertical impact points. Aerodynamically refined shape reduces drag. REAX stock shafts designed around three swing rotation profiles (Active/Balanced/Hold). Speed Pocket redesigned for 2026."
+    },
+    {
+      "id": "taylormade-qi4d-ls",
+      "imageUrl": "/heads/taylormade-qi4d-ls.webp",
+      "brand": "TaylorMade",
+      "model": "Qi4D LS",
+      "family": "low-spin-control",
+      "loftOptions": [
+        8,
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "TAS",
+        "weights": "2 movable weights: 15g + 4g",
+        "configurations": [
+          "low-spin (heavy forward)",
+          "draw/spin balance (heavy back)"
+        ],
+        "hoselPositions": 12
+      },
+      "cgProfile": "compact pear shape, forward CG placement for lowest spin in Qi4D family",
+      "headSizeCC": 460,
+      "moiRating": "average",
+      "spinChar": "low",
+      "launchChar": "low-mid",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 2,
+      "speedMinMph": 100,
+      "speedMaxMph": 130,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_high": "secondary",
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "primary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7"
+      ],
+      "loftRecommendationNotes": "LS heads almost always benefit from a loft check: fast players with positive attack angle can play 8° or 9°; those with neutral to negative attack angle typically need 9° or 10.5° to maintain sufficient launch. Don't reduce loft just because the player is fast — measure launch angle first.",
+      "idealFor": "Faster swingers (100+ mph) generating excess spin who want the lowest spin floor in the Qi4D family. The compact shape and forward CG kills spin efficiently.",
+      "notFor": "Players under 100 mph or anyone with low spin — pairing a low-spin head with a low-spin shaft on an already-low-spin player will cost carry distance. High handicappers will find the smaller MOI punishing.",
+      "techNotes": "Forward TSS weight positions behind the face. CFD-optimized shaping maintains attached airflow for clean exit. Carbon face with redesigned roll radius."
+    },
+    {
+      "id": "taylormade-qi4d-max",
+      "imageUrl": "/heads/taylormade-qi4d-max.webp",
+      "brand": "TaylorMade",
+      "model": "Qi4D Max",
+      "family": "max-forgiveness",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "TAS",
+        "weights": "2 movable weights: 13g + 4g",
+        "configurations": [
+          "max speed (heavy forward)",
+          "max forgiveness (heavy back)"
+        ],
+        "hoselPositions": 12
+      },
+      "cgProfile": "deep rear CG, highest MOI in Qi4D family. 7075 forged aluminum collar saves weight vs titanium for more perimeter mass.",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid-high",
+      "launchChar": "mid-high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 5,
+      "speedMinMph": 72,
+      "speedMaxMph": 105,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "primary",
+        "moderate_low": "primary",
+        "moderate_ok": "secondary",
+        "smooth_high": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "First TaylorMade Max driver with adjustable weights — this is important for fitting because the 13g weight forward meaningfully lowers spin for faster players who want the Max's forgiveness without ballooning. Start with heavy weight back for most players. For anyone 95+ mph in the Max, try weight forward and 10.5° before defaulting to 9°.",
+      "idealFor": "Forgiveness-first players of all speeds who want stability and consistent distance on off-center hits. An adjustable hosel on a high-MOI head. Suits mid-to-high handicappers.",
+      "notFor": "Tour-level players or low single-digit handicaps prioritizing shot shaping — the deep CG and high MOI limit workability and the face feels less explosive than the core Qi4D head.",
+      "techNotes": "7075 forged/machined aircraft-grade aluminum collar reduces head mass to accommodate TAS weights without sacrificing MOI. Speed Pocket and Carbon Twist Face shared with core Qi4D."
+    },
+    {
+      "id": "taylormade-qi4d-max-lite",
+      "imageUrl": "/heads/taylormade-qi4d-max-lite.webp",
+      "brand": "TaylorMade",
+      "model": "Qi4D Max Lite",
+      "family": "lightweight-speed",
+      "loftOptions": [
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "TAS (lightweight spec)",
+        "weights": "2 movable weights (lighter spec than Max)",
+        "configurations": [
+          "speed (forward)",
+          "forgiveness (back)"
+        ],
+        "hoselPositions": 12
+      },
+      "cgProfile": "deep rear CG, same as Max but ultralight overall package",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 5,
+      "speedMinMph": 60,
+      "speedMaxMph": 88,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "secondary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Ultralight overall package — head, shaft, and grip are all the lightest in the Qi4D lineup. Loft optimization is secondary to shaft weight selection here; the lightweight system is the primary fitting lever. Almost always best in 10.5° or 12° for the target demographic.",
+      "idealFor": "Senior, ladies, and slow-swing-speed players who need maximum speed assistance and forgiveness. The ultralight system is designed to let the club do the work. Counterpart to the UST Helium shaft family.",
+      "notFor": "Anyone over 90 mph swing speed — the ultralight package will cause timing issues and loss of control at higher speeds.",
+      "techNotes": "Lightest head, shaft, and grip in the Qi4D lineup. Two-tone head finish. Same Max platform as Qi4D Max but with reduced overall system weight. Stock shaft is lightest REAX offering."
+    },
+    {
+      "id": "callaway-quantum-max",
+      "imageUrl": "/heads/callaway-quantum-max.webp",
+      "brand": "Callaway",
+      "model": "Quantum Max",
+      "family": "versatile-distance",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 2, "down": 1 },
+      "adjustability": {
+        "system": "OptiFit Hosel + adjustable weight",
+        "weights": "Adjustable weight system (neutral/draw/fade settings)",
+        "configurations": [
+          "neutral",
+          "draw",
+          "fade"
+        ],
+        "hoselPositions": 8,
+        "hoselNote": "Independent loft (+2°/-1°) and lie adjustability — 8 total configurations"
+      },
+      "cgProfile": "deep CG, neutral, high-stability design",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid",
+      "launchChar": "mid-high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 82,
+      "speedMaxMph": 112,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_low": "secondary",
+        "smooth_ok": "primary",
+        "moderate_low": "secondary",
+        "moderate_ok": "primary",
+        "moderate_high": "secondary",
+        "smooth_high": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "The Quantum Max is the safest starting point in a Callaway fitting for the majority of players. OptiFit hosel allows +2/-1 degree of loft adjustment — meaningfully more range than most competitors on the upside. For players needing 11.5° or 12.5°, buy the 10.5° and dial up rather than purchasing the 12°.",
+      "idealFor": "A Callaway option for mid-to-high handicappers — broad deep CG, high MOI, and Tri-Force Face deliver consistent ball speed on off-center hits.",
+      "notFor": "Better players wanting to shape shots or minimize spin — the deep CG limits shot shaping capability and can over-spin for fast, consistent ball strikers.",
+      "techNotes": "Tri-Force Face: three-material construction (ultra-thin titanium outer, Poly Mesh military-grade polymer, carbon fiber backplate). AI-optimized face mapping for consistent speed/spin across the face. 360° Carbon Chassis saves weight for CG repositioning."
+    },
+    {
+      "id": "callaway-quantum-max-d",
+      "imageUrl": "/heads/callaway-quantum-max-d.webp",
+      "brand": "Callaway",
+      "model": "Quantum Max D",
+      "family": "draw-bias",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 2, "down": 1 },
+      "adjustability": {
+        "system": "OptiFit Hosel + heel-biased weight",
+        "weights": "Heel-positioned weight for draw promotion",
+        "configurations": [
+          "draw (standard)",
+          "strong draw",
+          "neutral"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "heel-biased CG to close face at impact and promote right-to-left ball flight",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": true,
+      "forgivenessTier": 5,
+      "speedMinMph": 65,
+      "speedMaxMph": 110,
+      "msrp": 649,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "secondary",
+        "moderate_low": "primary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Draw-bias head design adds effective loft at impact due to face closure — players in Max D rarely need to select the lowest available loft. Most players fit into 10.5° or 12°. Only recommend 9° for faster swingers (95+ mph) who are specifically fighting a pronounced slice.",
+      "idealFor": "Players with a consistent fade or slice tendency who need the double benefit of draw bias AND high forgiveness. The strongest draw-biased driver in the Callaway lineup. Also effective for players who want to reduce the mental burden of a right miss.",
+      "notFor": "Players with a neutral ball flight or draw tendency — the built-in heel bias will exaggerate a draw into a hook. Never fit a draw-bias head to a player who already draws or hooks.",
+      "techNotes": "Heel-side weight positioning closes the face at impact to promote right-to-left bias. Tri-Force Face and Ai face mapping shared across Quantum family."
+    },
+    {
+      "id": "callaway-quantum-max-fast",
+      "imageUrl": "/heads/callaway-quantum-max-fast.webp",
+      "brand": "Callaway",
+      "model": "Quantum Max Fast",
+      "family": "lightweight-speed",
+      "loftOptions": [
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 2, "down": 1 },
+      "adjustability": {
+        "system": "OptiFit Hosel",
+        "weights": "Fixed rear weight",
+        "configurations": [
+          "neutral"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "shallow face, low-forward CG for high launch with lighter overall system",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 60,
+      "speedMaxMph": 88,
+      "msrp": 699,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "secondary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Speed-first design — the entire system (head + shaft) is optimized for lighter weight and higher launch. Loft selection is almost always 10.5° or 12° given the target demographic. Validate with actual launch numbers; some senior/ladies players can play 10.5° even at lower speeds if attack angle is positive.",
+      "idealFor": "Golfers seeking maximum clubhead speed through weight reduction — shallower face, lighter package, and high-MOI design make it effortless to launch the ball high without over-trying. Best Callaway option for seniors and slower-swing-speed players.",
+      "notFor": "Players over 90 mph — the lighter system will disrupt timing and cost accuracy. Also not suitable for players who already launch high and need spin control.",
+      "techNotes": "Tri-Force Face shared with Quantum family. Lighter head, shaft, and grip package similar to TaylorMade's Max Lite philosophy."
+    },
+    {
+      "id": "callaway-quantum-triple-diamond",
+      "imageUrl": "/heads/callaway-quantum-triple-diamond.webp",
+      "brand": "Callaway",
+      "model": "Quantum Triple Diamond",
+      "family": "low-spin-control",
+      "loftOptions": [
+        8,
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 2, "down": 1 },
+      "adjustability": {
+        "system": "OptiFit Hosel + 10g weight",
+        "weights": "10g adjustable for neutral or fade setup",
+        "configurations": [
+          "neutral",
+          "fade"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "450cc compact tour-inspired head, forward CG for lower spin and fade-ready weighting",
+      "headSizeCC": 450,
+      "moiRating": "average",
+      "spinChar": "low",
+      "launchChar": "low-mid",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 2,
+      "speedMinMph": 100,
+      "speedMaxMph": 130,
+      "msrp": 699,
+      "matrixFit": {
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "primary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7"
+      ],
+      "loftRecommendationNotes": "Compact 450cc head with forward CG biases toward fade — players with a draw or neutral pattern may find it harder to turn over. Almost always fit at 9° or 10.5°. 8° is only appropriate for elite speeds (110+ mph) with positive attack angle confirmed on launch monitor.",
+      "idealFor": "Better players who want the lowest possible spin from a Callaway, shot workability, and a fade-friendly head shape. Right-start fade bias makes it an excellent fit for players who already play a left-to-right pattern.",
+      "notFor": "Beginners or high handicappers — the compact 450cc head and low forgiveness will punish off-center strikes significantly. Also not for draw players, as the fade-ready weighting will work against them.",
+      "techNotes": "Compact 450cc, more forward CG than TD Max. Fade-biased per Callaway. Tri-Force Face. Weight system adjustable for neutral or fade only — no draw option in this head."
+    },
+    {
+      "id": "callaway-quantum-triple-diamond-max",
+      "imageUrl": "/heads/callaway-quantum-triple-diamond-max.webp",
+      "brand": "Callaway",
+      "model": "Quantum Triple Diamond Max",
+      "family": "low-spin-control",
+      "loftOptions": [
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 2, "down": 1 },
+      "adjustability": {
+        "system": "OptiFit Hosel + 10g weight",
+        "weights": "10g adjustable weight (neutral or fade)",
+        "configurations": [
+          "neutral",
+          "fade"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "full 460cc with forward CG placement — Tour feel in a larger, more stable head. Slightly higher spin than TD, tighter dispersion than standard Max.",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "low-mid",
+      "launchChar": "mid",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 3,
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 699,
+      "matrixFit": {
+        "smooth_high": "primary",
+        "moderate_ok": "primary",
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "secondary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7",
+        "mid_8to14"
+      ],
+      "loftRecommendationNotes": "Only available in 9° and 10.5° — if a player needs 12°, they should be in the Quantum Max instead. The OptiFit hosel allows +2/-1 so a 10.5° can play at 11.5° or 12.5°. Most skilled players will be at 9° or 10.5°.",
+      "idealFor": "The most versatile head in the 2026 Callaway lineup — delivers low-spin Triple Diamond performance in a forgiving 460cc body. The bridge between Tour performance and mid-amateur practicality.",
+      "notFor": "Pure beginners who need maximum high-launch help (Max D or Max Fast are better). Also not for fade-only players who want maximum customization — the weight only adjusts neutral/fade.",
+      "techNotes": "460cc head (vs 450cc TD) with same forward CG philosophy. APW 10g weight for neutral or fade setup. 360° Carbon Chassis. Tri-Force Face."
+    },
+    {
+      "id": "ping-g440-k",
+      "imageUrl": "/heads/ping-g440-k.webp",
+      "brand": "Ping",
+      "model": "G440 K",
+      "family": "max-forgiveness",
+      "loftOptions": [
+        7.5,
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 1.5,
+      "adjustability": {
+        "system": "Trajectory Tuning 2.0 hosel + 32g adjustable back weight",
+        "weights": "32g movable back weight (draw/neutral/fade positions)",
+        "configurations": [
+          "draw",
+          "neutral",
+          "fade"
+        ],
+        "hoselPositions": 8,
+        "hoselNote": "±1.5° loft, up to 3° lie adjustment"
+      },
+      "cgProfile": "Low, deep CG via Dual Carbonfly carbon crown and sole weight savings",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid",
+      "launchChar": "mid-high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 5,
+      "speedMinMph": 65,
+      "speedMaxMph": 110,
+      "msrp": 647,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "primary",
+        "moderate_low": "primary",
+        "moderate_ok": "secondary",
+        "smooth_high": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Ping uses ±1.5° hosel adjustment with 8 positions (smaller range than TaylorMade's 4° sleeve). The 7.5° option is specifically for elite-speed players (110+ mph) who need maximum forgiveness — this loft was added to explicitly include faster players who are normally excluded from max-forgiveness categories. For most players: 9° for 95+ mph, 10.5° for 80–95 mph, 12° for under 80 mph. Confirm with attack angle — a positive attack angle player at 95 mph can reasonably play the 9° at the +1.5° setting for effective 10.5°.",
+      "idealFor": "Outstanding for mid-to-high handicappers who want maximum stability and consistent distance without sacrificing speed. Clever spin management keeps the G440 K accessible to faster players unlike previous max-forgiveness designs.",
+      "notFor": "Tour players or low handicappers who need fine spin control and shot shaping — the very high MOI creates high gear effect on strikes away from center, which can produce unpredictable curvature for skilled players.",
+      "techNotes": "Dual Carbonfly (evolved from Carbonfly Wrap) in crown and sole saves weight for deeper/lower CG and higher MOI. T9S+ forged face for ball speed. 32g adjustable back weight (vs fixed weight on G430 Max 10K). HL build available with 28g weight and 46\" length for even slower players. 46\" standard length."
+    },
+    {
+      "id": "ping-g440-max",
+      "imageUrl": "/heads/ping-g440-max.webp",
+      "brand": "Ping",
+      "model": "G440 Max",
+      "family": "versatile-distance",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 1.5,
+      "adjustability": {
+        "system": "Trajectory Tuning 2.0 hosel + fixed rear weight",
+        "weights": "Fixed rear weight (lower CG for high launch)",
+        "configurations": [
+          "fixed rear weight for maximum launch/carry"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "deep low CG, hotter face (TS9+ face), lightest overall system with 46\" length for maximum clubhead speed",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 60,
+      "speedMaxMph": 95,
+      "msrp": 625,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "secondary",
+        "moderate_low": "primary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Max is Ping's 'most forgiving overall' within the standard G440 lineup (G440 K being the super-max). Lighter overall system with 46\" shaft — the extra length is an important fitting variable. Higher launch than G440 K makes it better for seniors and slower players. For anyone over 90 mph, the G440 K with its adjustable weight is likely a better fit.",
+      "idealFor": "Slower-speed players who need maximum launch and forgiveness in the standard G440 lineup. Hotter face and lightweight system optimize carry distance. Best Ping option for players who don't want to spend the premium on the G440 K.",
+      "notFor": "Better players chasing low spin or shot-shape control — the high-launch, high-MOI design resists workability and can add more spin than they want; the G440 LST suits them better. Committed slicers may prefer the draw-biased SFT.",
+      "techNotes": "Hotter face than G440 K. Lowest CG in standard G440 family. 46\" longer shaft for speed generation. Free Hosel and Carbonfly Wrap crown construction. Per Ping official specs."
+    },
+    {
+      "id": "ping-g440-sft",
+      "imageUrl": "/heads/ping-g440-sft.webp",
+      "brand": "Ping",
+      "model": "G440 SFT",
+      "family": "draw-bias",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 1.5,
+      "adjustability": {
+        "system": "Trajectory Tuning 2.0 hosel + two fixed draw weight positions",
+        "weights": "Two weight positions: Draw and Draw+ (23g back weight)",
+        "configurations": [
+          "draw",
+          "draw+"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "heel-biased CG for strong draw promotion. Two draw positions allow gradation of bias.",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": true,
+      "forgivenessTier": 4,
+      "speedMinMph": 60,
+      "speedMaxMph": 108,
+      "msrp": 617,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "moderate_low": "primary",
+        "smooth_ok": "secondary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Draw-biased head design closes the face at impact effectively. Most players in the SFT should be at 10.5° or 12°. The 9° option is intended for faster swingers (95+ mph) who still slice but generate too much spin at higher lofts. Validate 9° with launch data — do not assume lower loft without confirming spin and launch.",
+      "idealFor": "High-handicappers who struggle with a consistent fade or slice and need the combined benefit of draw bias and high forgiveness. Two draw settings let fitters dial in the amount of correction. Ping's most draw-promoting driver.",
+      "notFor": "Players with a neutral or draw ball flight — built-in draw bias will amplify a hook tendency. Do not fit draw-bias heads to players who don't have a consistent right miss.",
+      "techNotes": "9° loft is new addition for 2026 SFT per Ping. Dual weight positions for draw-bias gradation. Free Hosel and Carbonfly Wrap crown."
+    },
+    {
+      "id": "ping-g440-lst",
+      "imageUrl": "/heads/ping-g440-lst.webp",
+      "brand": "Ping",
+      "model": "G440 LST",
+      "family": "low-spin-control",
+      "loftOptions": [
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 1.5,
+      "adjustability": {
+        "system": "Trajectory Tuning 2.0 hosel",
+        "weights": "Fixed forward weight for low spin",
+        "configurations": [
+          "low-spin neutral"
+        ],
+        "hoselPositions": 8
+      },
+      "cgProfile": "forward CG for lowest spin in G440 family. Tungsten forward weight.",
+      "headSizeCC": 445,
+      "moiRating": "below-average",
+      "spinChar": "low",
+      "launchChar": "low",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 2,
+      "speedMinMph": 100,
+      "speedMaxMph": 130,
+      "msrp": 617,
+      "matrixFit": {
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "primary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7"
+      ],
+      "loftRecommendationNotes": "Available only in 9° and 10.5°. Players in the LST are typically experienced with low-loft drivers. As with all LS heads, always confirm positive launch angle and sufficient spin before accepting the 9° as the default — many fast swingers paradoxically perform better at 10.5° even in an LST head.",
+      "idealFor": "Tour-level and elite amateur players (100+ mph) who need the lowest spin Ping can deliver. Best for players who strike consistently on the center of the face — confirmed by high smash factor.",
+      "notFor": "Mid or high handicappers — compact head and low MOI will punish off-center contact. Not for smooth-tempo players or anyone already generating low spin.",
+      "techNotes": "Smaller 445cc head with forward tungsten weighting. Lower MOI than G440 family. Per Ping official specs."
+    },
+    {
+      "id": "cobra-optm-x",
+      "imageUrl": "/heads/cobra-optm-x.webp",
+      "brand": "Cobra",
+      "model": "OPTM X",
+      "family": "versatile-distance",
+      "loftOptions": [
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "FutureFit33 adjustable hosel",
+        "weights": "Single adjustable weight (draw/neutral/fade)",
+        "configurations": 33,
+        "hoselNote": "FutureFit33 allows independent loft (±2°) and lie adjustment — 33 unique combinations"
+      },
+      "cgProfile": "rounded profile with centralized CG. AI-optimized head shaping for lower POI (Product of Inertia).",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid",
+      "launchChar": "mid",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 85,
+      "speedMaxMph": 115,
+      "msrp": 599,
+      "matrixFit": {
+        "smooth_ok": "secondary",
+        "moderate_ok": "primary",
+        "moderate_high": "secondary",
+        "aggressive_ok": "secondary"
+      },
+      "handicapFit": [
+        "low_1to7",
+        "mid_8to14"
+      ],
+      "loftRecommendationNotes": "FutureFit33 offers 33 loft and lie combinations, so there is plenty of room to dial in the setup. Start at the stated loft and adjust from there.",
+      "idealFor": "Mid-handicappers and strong amateurs who want a versatile, adjustable driver at a lower price point than the TaylorMade and Callaway equivalents. Strong value proposition.",
+      "notFor": "Players who need maximum draw bias (OPTM Max D) or maximum forgiveness (OPTM Max K). Also: less ideal for players who struggle with off-center hits, where the Max K's higher MOI will be more forgiving.",
+      "techNotes": "POI (Product of Inertia) optimization reduces diagonal twist as well as horizontal/vertical rotation. H.O.T. Face Technology: forged face insert with 15 hot spots for higher CT and ball speed. AI-optimized head shaping centralizes CG. Multi-material carbon crown."
+    },
+    {
+      "id": "cobra-optm-ls",
+      "imageUrl": "/heads/cobra-optm-ls.webp",
+      "brand": "Cobra",
+      "model": "OPTM LS",
+      "family": "low-spin-control",
+      "loftOptions": [
+        8,
+        9,
+        10.5
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "FutureFit33 adjustable hosel",
+        "weights": "Three weight ports: Fade (toe), Accuracy (back-center), Forgiveness (rear) — adjustable",
+        "configurations": 33,
+        "hoselNote": "Three-port weighting system allows spin, shape, and stability to be independently tuned"
+      },
+      "cgProfile": "two sole weight ports visible + one rear port. Most fade-biased/low-spin configuration in OPTM family.",
+      "headSizeCC": 460,
+      "moiRating": "average",
+      "spinChar": "low",
+      "launchChar": "low-mid",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 2,
+      "speedMinMph": 100,
+      "speedMaxMph": 130,
+      "msrp": 599,
+      "matrixFit": {
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "primary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7"
+      ],
+      "loftRecommendationNotes": "Three-port weighting tunes fade, accuracy and forgiveness separately, so loft is one of several levers rather than the primary one. Address weighting before finalizing loft.",
+      "idealFor": "Fast swingers (100+ mph) who fight spin and want a low-spin option with Cobra's POI stability and value pricing.",
+      "notFor": "Mid or high handicappers — limited forgiveness on misses. Draw players — the Fade and Accuracy weight ports bias toward neutral-to-fade, which will fight a hook.",
+      "techNotes": "Toe-ward 'Fade' port, back-center 'Accuracy' port, rear 'Forgiveness' port — three independent weight positions. Carbon crown. H.O.T. Face. FutureFit33 hosel. Lie range: 55–59° for 9° model (flatter than Max D's 59–63°)."
+    },
+    {
+      "id": "cobra-optm-max-k",
+      "imageUrl": "/heads/cobra-optm-max-k.webp",
+      "brand": "Cobra",
+      "model": "OPTM Max-K",
+      "family": "max-forgiveness",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "FutureFit33 adjustable hosel + 11g fixed rear weight",
+        "weights": "11g fixed rear weight — adjustable between draw/neutral/fade via weight repositioning",
+        "configurations": 33,
+        "hoselNote": "FutureFit33 provides 33 loft/lie combinations"
+      },
+      "cgProfile": "very high MOI across three axes. Neutral CG — not fade or draw biased.",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid",
+      "launchChar": "mid",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 5,
+      "speedMinMph": 65,
+      "speedMaxMph": 105,
+      "msrp": 599,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "primary",
+        "moderate_low": "primary",
+        "moderate_ok": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Despite maximum forgiveness, the neutral CG keeps spin manageable vs deep-CG high-launch designs. Most players will fit at 10.5° or 12°. Use the FutureFit33 range to validate optimal loft.",
+      "idealFor": "Forgiveness-first players who want stability and tighter dispersion from a very high-MOI head.",
+      "notFor": "Tour players or anyone needing precise shot shaping.",
+      "techNotes": "Built for high MOI across three axes. Neutral CG. FutureFit33. H.O.T. Face."
+    },
+    {
+      "id": "cobra-optm-max-d",
+      "imageUrl": "/heads/cobra-optm-max-d.webp",
+      "brand": "Cobra",
+      "model": "OPTM Max-D",
+      "family": "draw-bias",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRangeDeg": 2,
+      "adjustability": {
+        "system": "FutureFit33 adjustable hosel + heel-biased weight",
+        "weights": "Heel-positioned weight for draw promotion",
+        "configurations": 33,
+        "hoselNote": "Most upright lie settings in OPTM family (59.0–63.0°) — designed to also help with lie angle correction"
+      },
+      "cgProfile": "heel-biased CG for draw promotion. Most upright lie angle range in OPTM family.",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": true,
+      "forgivenessTier": 4,
+      "speedMinMph": 60,
+      "speedMaxMph": 105,
+      "msrp": 599,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "moderate_low": "primary",
+        "smooth_ok": "secondary"
+      },
+      "handicapFit": [
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Most upright lie setting range in the OPTM family — this is specifically designed to help golfers who tend to hit the toe and lose shots right. Upright lie helps bring the heel down at impact, closing the face slightly. Combined with heel-biased weight, the Max-D is the most comprehensive draw-correction package. As with all draw-bias heads, use 10.5° or 12° for most golfers.",
+      "idealFor": "High-handicappers with a slice/fade miss who want draw correction AND maximum affordability. FutureFit33 adds unusually wide adjustability for a draw-bias head.",
+      "notFor": "Players without a consistent right miss. The upright lie angle combined with heel-biased weight will produce uncontrolled left shots for players with a neutral or draw pattern.",
+      "techNotes": "Most upright lie adjustability in OPTM family (59.0–63.0°). Heel-biased weight. FutureFit33. H.O.T. Face."
+    },
+    {
+      "id": "titleist-gt1",
+      "imageUrl": "/heads/titleist-gt1.webp",
+      "brand": "Titleist",
+      "model": "GT1",
+      "family": "lightweight-speed",
+      "loftOptions": [
+        9,
+        10.5,
+        12
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 1.5, "down": 0.75 },
+      "adjustability": {
+        "system": "SureFit Hosel",
+        "weights": "Fixed back weight optimised for stability and launch",
+        "configurations": 16,
+        "hoselNote": "SureFit Hosel: 16 combinations of loft and lie"
+      },
+      "cgProfile": "lightweight overall package with rear/heel CG for elevated launch and draw bias",
+      "headSizeCC": 460,
+      "moiRating": "high",
+      "spinChar": "mid-high",
+      "launchChar": "high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": true,
+      "forgivenessTier": 5,
+      "speedMinMph": 65,
+      "speedMaxMph": 95,
+      "msrp": 549,
+      "matrixFit": {
+        "smooth_low": "primary",
+        "smooth_ok": "primary",
+        "smooth_high": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "GT1 is Titleist's slowest-swing-speed driver — built for players who lose carry from insufficient launch. Most GT1 fits land in 10.5° or 12° loft. The lightweight build (head + included stock shafts) lets slower-tempo players generate more clubhead speed without sacrificing forgiveness.",
+      "idealFor": "Slower swing speeds (65-90 mph), seniors, and players who struggle to launch the ball. Built-in draw bias plus high launch profile makes GT1 the most accessible Titleist driver for high-handicap players who want premium build quality without a tour-spec head.",
+      "notFor": "Players above 95 mph — the lightweight build and high launch will produce spin and ballooning. Players who already launch high or have a hook miss; the draw bias will exaggerate it.",
+      "techNotes": "Lightweight package across head + stock shaft + grip. PMP (Polymer Matrix Composite) carbon crown. Rear/heel-biased CG for high launch + draw bias. Remains in the Titleist lineup alongside the new GTS2/GTS3/GTS4 until a GTS1 successor is released."
+    },
+    {
+      "id": "titleist-gts2",
+      "imageUrl": "/heads/titleist-gts2.webp",
+      "brand": "Titleist",
+      "model": "GTS2",
+      "family": "max-forgiveness",
+      "families": ["max-forgiveness", "versatile-distance"],
+      "loftOptions": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 1.5, "down": 0.75 },
+      "adjustability": {
+        "system": "SureFit Hosel + adjustable front-to-back weight track",
+        "weights": "Front-to-back adjustable weight (new for GTS2) plus SureFit CG weight settings",
+        "configurations": 16,
+        "hoselNote": "SureFit Hosel: 16 combinations of loft and lie; new front-to-back weight track adds spin/launch tuning"
+      },
+      "cgProfile": "large footprint, high MOI, with adjustable front-to-back CG for spin and launch tuning",
+      "headSizeCC": 460,
+      "moiRating": "very-high",
+      "spinChar": "mid",
+      "launchChar": "mid-high",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 4,
+      "speedMinMph": 75,
+      "speedMaxMph": 108,
+      "msrp": 699,
+      "matrixFit": {
+        "smooth_low": "secondary",
+        "smooth_ok": "primary",
+        "moderate_low": "secondary",
+        "moderate_ok": "primary",
+        "smooth_high": "secondary"
+      },
+      "handicapFit": [
+        "mid_8to14",
+        "highMid_15to20",
+        "high_21plus"
+      ],
+      "loftRecommendationNotes": "Titleist's SureFit Hosel provides 16 loft/lie combinations. GTS2 is the forgiveness-first Titleist option — players who want maximum stability and the largest footprint should start here. The new front-to-back weight track lets a fitter tune spin without changing static loft, useful when a player is on the boundary between GTS2 and GTS3.",
+      "idealFor": "Mid-to-high handicappers who want Titleist's premium quality and performance with maximum forgiveness. The new adjustable front-to-back weight (vs the prior GT2's fixed rear CG) widens the fittable range and lets fitters dial spin and launch independently.",
+      "notFor": "Tour players who want maximum workability — the deep CG limits shot shaping. Players already getting strong numbers with GTS3 at higher loft don't need GTS2.",
+      "techNotes": "Replaces GT2 (2024 release). Adds adjustable front-to-back weight track — the key new feature for the '2' model. PMP (Polymer Matrix Composite) carbon crown. Speed-Ring variable face thickness for off-centre ball speed. Shallow face. USGA conforming lofts: 8°, 9°, 10°, 11°."
+    },
+    {
+      "id": "titleist-gts3",
+      "imageUrl": "/heads/titleist-gts3.webp",
+      "brand": "Titleist",
+      "model": "GTS3",
+      "family": "low-spin-control",
+      "loftOptions": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 1.5, "down": 0.75 },
+      "adjustability": {
+        "system": "SureFit Hosel + heel-toe CG Track + adjustable rear weight",
+        "weights": "Heel-to-toe CG Track for shot-shape bias plus a new adjustable rear weight for front-to-back CG tuning",
+        "configurations": 16,
+        "hoselNote": "CG Track allows continuous adjustment across heel-toe axis — promotes draw at heel, fade at toe. New adjustable rear weight (vs prior GT3) tunes launch and spin independently."
+      },
+      "cgProfile": "compact, slightly forward CG with heel-to-toe Track for shot shape and adjustable rear weight for spin/launch tuning",
+      "headSizeCC": 460,
+      "moiRating": "above-average",
+      "spinChar": "mid-low",
+      "launchChar": "mid",
+      "drawBiasAvailable": true,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 3,
+      "speedMinMph": 88,
+      "speedMaxMph": 120,
+      "msrp": 699,
+      "matrixFit": {
+        "smooth_ok": "primary",
+        "smooth_high": "primary",
+        "moderate_ok": "primary",
+        "moderate_high": "primary",
+        "aggressive_ok": "secondary",
+        "aggressive_high": "secondary"
+      },
+      "handicapFit": [
+        "scratch_plus",
+        "low_1to7",
+        "mid_8to14"
+      ],
+      "loftRecommendationNotes": "GTS3 is the most versatile Titleist driver for skilled players — the heel-toe CG Track plus new adjustable rear weight combine to give the widest fitting window in the GTS lineup. Players who think they need GTS2 for forgiveness often get identical numbers in GTS3 at slightly higher loft with the rear weight back — always compare the two in fitting.",
+      "idealFor": "Low-to-mid handicap players who want the most fitting control available in a Titleist driver. The heel-toe sliding CG Track produces measurable shot shape influence, and the new adjustable rear weight (vs the prior GT3's fixed CG) covers a broader spin/launch range.",
+      "notFor": "High handicappers who need the maximum forgiveness of GTS2. Players who already hook — the draw weight setting on the CG Track will exaggerate the issue.",
+      "techNotes": "Replaces GT3 (2024 release). Inherits the heel-toe CG Track and adds an adjustable rear weight — the key new feature for the '3' model. PMP carbon crown. Speed-Ring face technology. USGA conforming lofts: 8°, 9°, 10°, 11°."
+    },
+    {
+      "id": "titleist-gts4",
+      "imageUrl": "/heads/titleist-gts4.webp",
+      "brand": "Titleist",
+      "model": "GTS4",
+      "family": "tour-workable",
+      "loftOptions": [
+        8,
+        9,
+        10
+      ],
+      "adjustable": true,
+      "adjustRange": { "up": 1.5, "down": 0.75 },
+      "adjustability": {
+        "system": "SureFit Hosel + adjustable front weight track",
+        "weights": "Front weight track (gained from GTS3's CG Track design) for tunable spin reduction",
+        "configurations": 16,
+        "hoselNote": "Newly gains the adjustable front weight track for fine CG control — previously fixed on GT4"
+      },
+      "cgProfile": "smallest, most compact Titleist driver with most forward CG. Lowest spin in the GTS family. New adjustable front weight track adds fitting flexibility.",
+      "headSizeCC": 445,
+      "moiRating": "below-average",
+      "spinChar": "low",
+      "launchChar": "low",
+      "drawBiasAvailable": false,
+      "drawBiasBuiltIn": false,
+      "forgivenessTier": 1,
+      "speedMinMph": 105,
+      "speedMaxMph": 135,
+      "msrp": 699,
+      "matrixFit": {
+        "aggressive_high": "primary",
+        "aggressive_ok": "secondary"
+      },
+      "handicapFit": [
+        "scratch_plus"
+      ],
+      "loftRecommendationNotes": "Extremely demanding head — only appropriate for elite players with a consistent, repeatable impact location confirmed by high smash factor data. Available in 8°, 9°, and 10°. For any player in this head, launch angle must be validated — GTS4's low spin and compact profile makes it easy to launch too low and lose carry.",
+      "idealFor": "Elite ball strikers (scratch or better) at 105+ mph who need the absolute minimum spin. Best fit for players with a repeatable, centered strike pattern and already-optimal launch angle. The new adjustable front weight (vs the prior GT4) lets fitters dial CG slightly back when launch is borderline-too-low.",
+      "notFor": "Anyone with a handicap above scratch or a smash factor below 1.48. The small head and forward CG are severely punishing on off-centre strikes.",
+      "techNotes": "Replaces GT4 (2024 release). Gains the adjustable front weight track — the key new feature for the '4' model — for fine spin/launch tuning. Most compact Titleist driver. 445cc. PMP crown. Speed-Ring face. USGA conforming lofts: 8°, 9°, 10°."
+    }
+  ],
+  "matrixLookup": {
+    "_note": "Returns prioritized head family list. Keys match shafts.json matrixLookup keys (tempo_spincat). Use in conjunction with shaft matrixLookup for combined recommendations. 'primary' families are shortlisted first.",
+    "smooth_low": [
+      "max-forgiveness",
+      "draw-bias",
+      "lightweight-speed"
+    ],
+    "smooth_ok": [
+      "versatile-distance",
+      "max-forgiveness",
+      "low-spin-control"
+    ],
+    "smooth_high": [
+      "low-spin-control",
+      "versatile-distance"
+    ],
+    "moderate_low": [
+      "max-forgiveness",
+      "versatile-distance",
+      "draw-bias"
+    ],
+    "moderate_ok": [
+      "versatile-distance",
+      "low-spin-control",
+      "max-forgiveness"
+    ],
+    "moderate_high": [
+      "low-spin-control",
+      "versatile-distance"
+    ],
+    "aggressive_low": [
+      "versatile-distance",
+      "low-spin-control"
+    ],
+    "aggressive_ok": [
+      "low-spin-control",
+      "versatile-distance"
+    ],
+    "aggressive_high": [
+      "low-spin-control",
+      "versatile-distance"
+    ]
+  },
+  "handicapFamilyGuide": {
+    "_note": "Secondary filter applied after tempo_spin matrix. Intersect with matrixLookup result to narrow to appropriate families per handicap band.",
+    "scratch_plus": [
+      "low-spin-control",
+      "tour-workable"
+    ],
+    "low_1to7": [
+      "low-spin-control",
+      "versatile-distance"
+    ],
+    "mid_8to14": [
+      "versatile-distance",
+      "low-spin-control",
+      "max-forgiveness"
+    ],
+    "highMid_15to20": [
+      "max-forgiveness",
+      "versatile-distance",
+      "draw-bias"
+    ],
+    "high_21plus": [
+      "max-forgiveness",
+      "draw-bias",
+      "lightweight-speed"
+    ]
+  },
+  "loftRecommendationMatrix": {
+    "_note": "Use this as a starting loft before applying attack angle and spin corrections. Values in degrees.",
+    "105plus": {
+      "attackAngle_steepNeg": 10.5,
+      "attackAngle_slightNeg": 10,
+      "attackAngle_neutral": 9,
+      "attackAngle_slightPos": 9,
+      "attackAngle_strongPos": 8
+    },
+    "97to104": {
+      "attackAngle_steepNeg": 12,
+      "attackAngle_slightNeg": 10.5,
+      "attackAngle_neutral": 10.5,
+      "attackAngle_slightPos": 9,
+      "attackAngle_strongPos": 9
+    },
+    "84to96": {
+      "attackAngle_steepNeg": 12,
+      "attackAngle_slightNeg": 12,
+      "attackAngle_neutral": 10.5,
+      "attackAngle_slightPos": 10.5,
+      "attackAngle_strongPos": 10
+    },
+    "under84": {
+      "attackAngle_steepNeg": 12,
+      "attackAngle_slightNeg": 12,
+      "attackAngle_neutral": 12,
+      "attackAngle_slightPos": 10.5,
+      "attackAngle_strongPos": 10.5
+    },
+    "spinAdjustment": "Confirm recommended loft against measured spin. If spin is >300rpm above speed-band target, reduce loft by 0.5°. If spin is >300rpm below target, increase by 0.5°. Cap adjustments at ±1.5° unless override is justified by launch angle data.",
+    "smashFactorGate": "If smash factor < 1.44, flag head family for forgiveness upgrade. Loft fine-tuning has diminished return on off-center hitters — head selection takes priority.",
+    "launchConfirmation": "After loft selection, confirm launch angle is in target band for speed. If launch is below target by >2°, increase loft by 0.5–1°. If above target by >2° AND spin is in range, reduce loft by 0.5°."
+  },
+  "combinedFittingNotes": {
+    "_note": "How to combine head and shaft recommendations for a complete driver fitting recommendation.",
+    "spinInteraction": "Head spin character and shaft spin character are additive. Avoid pairing both low-spin components unless measured spin is confirmed above target. When in target range, use the shaft to manage spin and the head to optimize forgiveness and adjustability.",
+    "drawBiasPriority": "If a player needs draw bias, select a draw-bias head first, then select a shaft that doesn't amplify spin. A draw-bias head with a soft-tip shaft (e.g. Ventus Red) may over-amplify the draw — prefer a draw-bias head with a neutral or mid-stiff tip shaft.",
+    "speedHeadShaftAlignment": "Cross-reference head speedMinMph/speedMaxMph with shaft speedMinMph/speedMaxMph. Do not recommend combinations where the player's swing speed falls outside either component's range.",
+    "loftShaftInterplay": "A higher-loft head combined with a stiffer-tip low-spin shaft can achieve a similar launch+spin window to a lower-loft head with a softer tip — fitting should evaluate both paths and compare actual launch monitor numbers before finalizing the recommendation."
+  }
+}

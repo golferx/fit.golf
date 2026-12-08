@@ -1,0 +1,16 @@
+#!/bin/sh
+# Refuse commits on main and release.
+#
+# main changes only by merging a pull request; release (production) only by
+# fast-forwarding it to a reviewed main commit. Commit on a feature branch.
+#
+# Enable once per clone:  git config core.hooksPath scripts/hooks
+# Override:               ALLOW_MAIN=1 git commit ...
+branch=$(git symbolic-ref --short HEAD 2>/dev/null)
+if { [ "$branch" = "main" ] || [ "$branch" = "release" ]; } && [ -z "$ALLOW_MAIN" ]; then
+  echo "pre-commit: refusing to commit on $branch (changes go through a pull request)." >&2
+  echo "  git switch -c <feature> origin/main   # commit there -> PR -> merge" >&2
+  echo "  (Override: ALLOW_MAIN=1 git commit ...)" >&2
+  exit 1
+fi
+exit 0

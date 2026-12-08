@@ -1,0 +1,3463 @@
+{
+  "_meta": {
+    "version": "2.0",
+    "updated": "2026-10-19",
+    "note": "Specs checked against each maker on 2026-10-16; each entry cites its source. Where weight or torque varies by flex, the stiff-flex value is shown. Fields a maker does not publish are left out. family, tempoFit, speed range and the idealFor/notFor text are derived by the same rules for every shaft (see docs/fitting/shaft-tool.md). status \"discontinued\" = no longer made new.",
+    "families": [
+      "low-low-aggressive",
+      "low-mid-control",
+      "mid-mid-versatile",
+      "high-launch-soft",
+      "lightweight-speed",
+      "premium-tour"
+    ],
+    "tempoValues": [
+      "smooth",
+      "moderate",
+      "aggressive"
+    ],
+    "spinCatValues": [
+      "low",
+      "ok",
+      "high"
+    ]
+  },
+  "shafts": [
+    {
+      "id": "fujikura-ventus-white-4",
+      "brand": "Fujikura",
+      "model": "Ventus White 4",
+      "line": "Ventus White",
+      "family": "lightweight-speed",
+      "weightG": 49.5,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 5.0,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Lightweight profile. Bend profile: tip firm, mid medium, handle soft. Bend point low.",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "msrp": 350,
+      "idealFor": "High launch, mid-high spin; about 50 g. Fits roughly 60–79 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-black-velocore-plus-5",
+      "brand": "Fujikura",
+      "model": "Ventus TR Black VeloCore+ 5",
+      "line": "Ventus TR Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 61.0,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Linear bend profile with ultra-low torque. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high. VeloCore+ with Spread Tow fabric.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 61 g. Fits roughly 80–109 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-black-velocore-plus-6",
+      "brand": "Fujikura",
+      "model": "Ventus TR Black VeloCore+ 6",
+      "line": "Ventus TR Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 69.0,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Linear bend profile with ultra-low torque. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high. VeloCore+ with Spread Tow fabric.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 69 g. Fits roughly 100–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "ventus-tr-black-7",
+      "brand": "Fujikura",
+      "model": "Ventus TR Black VeloCore+ 7",
+      "line": "Ventus TR Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 79.0,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.9,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Linear bend profile with ultra-low torque. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high. VeloCore+ with Spread Tow fabric.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 79 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-black-velocore-plus-8",
+      "brand": "Fujikura",
+      "model": "Ventus TR Black VeloCore+ 8",
+      "line": "Ventus TR Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 87.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Linear bend profile with ultra-low torque. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high. VeloCore+ with Spread Tow fabric.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 87 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-black-velocore-plus-9",
+      "brand": "Fujikura",
+      "model": "Ventus TR Black VeloCore+ 9",
+      "line": "Ventus TR Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 97.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Linear bend profile with ultra-low torque. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high. VeloCore+ with Spread Tow fabric.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 97 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-red-velocore-plus-5",
+      "brand": "Fujikura",
+      "model": "Ventus TR Red VeloCore+ 5",
+      "line": "Ventus TR Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 61.0,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 3.4,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid-high launch with low-mid spin (the press release says 'mid-to-high launch with added spin'). Spread Tow fabric in mid/handle. Bend profile: tip stiff, mid stiff, handle ultra-stiff. Bend point mid (mid-high in 7-X,…",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, low-mid spin; about 61 g. Fits roughly 80–109 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-red-velocore-plus-6",
+      "brand": "Fujikura",
+      "model": "Ventus TR Red VeloCore+ 6",
+      "line": "Ventus TR Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 69.0,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.2,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid-high launch with low-mid spin (the press release says 'mid-to-high launch with added spin'). Spread Tow fabric in mid/handle. Bend profile: tip stiff, mid stiff, handle ultra-stiff. Bend point mid (mid-high in 7-X,…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, low-mid spin; about 69 g. Fits roughly 100–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-red-velocore-plus-7",
+      "brand": "Fujikura",
+      "model": "Ventus TR Red VeloCore+ 7",
+      "line": "Ventus TR Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 79.0,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.0,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid-high launch with low-mid spin (the press release says 'mid-to-high launch with added spin'). Spread Tow fabric in mid/handle. Bend profile: tip stiff, mid stiff, handle ultra-stiff. Bend point mid (mid-high in 7-X,…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, low-mid spin; about 79 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-red-velocore-plus-8",
+      "brand": "Fujikura",
+      "model": "Ventus TR Red VeloCore+ 8",
+      "line": "Ventus TR Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 87.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.7,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "Mid-high launch with low-mid spin (the press release says 'mid-to-high launch with added spin'). Spread Tow fabric in mid/handle. Bend profile: tip stiff, mid stiff, handle ultra-stiff. Bend point mid (mid-high in 7-X,…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, low-mid spin; about 87 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-tr-red-velocore-plus-9",
+      "brand": "Fujikura",
+      "model": "Ventus TR Red VeloCore+ 9",
+      "line": "Ventus TR Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 96.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.5,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "Mid-high launch with low-mid spin (the press release says 'mid-to-high launch with added spin'). Spread Tow fabric in mid/handle. Bend profile: tip stiff, mid stiff, handle ultra-stiff. Bend point mid (mid-high in 7-X,…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, low-mid spin; about 96 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus-tr/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-black-velocore-plus-5",
+      "brand": "Fujikura",
+      "model": "Ventus Black VeloCore+ 5",
+      "line": "Ventus Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 59.5,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 60 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "ventus-black-6",
+      "brand": "Fujikura",
+      "model": "Ventus Black VeloCore+ 6",
+      "line": "Ventus Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 66.0,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 66 g. Fits roughly 90–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "ventus-black-7",
+      "brand": "Fujikura",
+      "model": "Ventus Black VeloCore+ 7",
+      "line": "Ventus Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 75.0,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 75 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-black-velocore-plus-8",
+      "brand": "Fujikura",
+      "model": "Ventus Black VeloCore+ 8",
+      "line": "Ventus Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 84.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.8,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 84 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-black-velocore-plus-9",
+      "brand": "Fujikura",
+      "model": "Ventus Black VeloCore+ 9",
+      "line": "Ventus Black VeloCore+",
+      "family": "low-low-aggressive",
+      "weightG": 93.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.8,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "high",
+      "bendProfile": "Low launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle ultra-stiff. Bend point high.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 93 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-blue-velocore-plus-5",
+      "brand": "Fujikura",
+      "model": "Ventus Blue VeloCore+ 5",
+      "line": "Ventus Blue VeloCore+",
+      "family": "mid-mid-versatile",
+      "weightG": 58.5,
+      "flexOptions": [
+        "A",
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle firm. Bend point mid (low-mid in 5-R2).",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 350,
+      "idealFor": "Mid launch, low spin; about 58 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "ventus-blue-6",
+      "brand": "Fujikura",
+      "model": "Ventus Blue VeloCore+ 6",
+      "line": "Ventus Blue VeloCore+",
+      "family": "mid-mid-versatile",
+      "weightG": 65.5,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.3,
+      "launchChar": "mid",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle firm. Bend point mid (low-mid in 5-R2).",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid launch, low spin; about 66 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-blue-velocore-plus-7",
+      "brand": "Fujikura",
+      "model": "Ventus Blue VeloCore+ 7",
+      "line": "Ventus Blue VeloCore+",
+      "family": "mid-mid-versatile",
+      "weightG": 75.5,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "mid",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle firm. Bend point mid (low-mid in 5-R2).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid launch, low spin; about 76 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-blue-velocore-plus-8",
+      "brand": "Fujikura",
+      "model": "Ventus Blue VeloCore+ 8",
+      "line": "Ventus Blue VeloCore+",
+      "family": "low-mid-control",
+      "weightG": 84.5,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.9,
+      "launchChar": "low-mid",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle firm. Bend point mid (low-mid in 5-R2).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low-mid launch, low spin; about 84 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-blue-velocore-plus-9",
+      "brand": "Fujikura",
+      "model": "Ventus Blue VeloCore+ 9",
+      "line": "Ventus Blue VeloCore+",
+      "family": "low-mid-control",
+      "weightG": 94.0,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.8,
+      "launchChar": "low-mid",
+      "spinChar": "low",
+      "tipStiffness": "extra-firm",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, low spin. Bend profile: tip ultra-stiff, mid stiff, handle firm. Bend point mid (low-mid in 5-R2).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low-mid launch, low spin; about 94 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-red-velocore-plus-5",
+      "brand": "Fujikura",
+      "model": "Ventus Red VeloCore+ 5",
+      "line": "Ventus Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 59.5,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 3.4,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Mid-high launch, mid spin; the higher-launching option of Red/Blue/Black. Bend profile: tip stiff, mid firm, handle ultra-stiff. Bend point low (low-mid in 8 and 9).",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, mid spin; about 60 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "ventus-red-6",
+      "brand": "Fujikura",
+      "model": "Ventus Red VeloCore+ 6",
+      "line": "Ventus Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 67.5,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.3,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Mid-high launch, mid spin; the higher-launching option of Red/Blue/Black. Bend profile: tip stiff, mid firm, handle ultra-stiff. Bend point low (low-mid in 8 and 9).",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, mid spin; about 68 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-red-velocore-plus-7",
+      "brand": "Fujikura",
+      "model": "Ventus Red VeloCore+ 7",
+      "line": "Ventus Red VeloCore+",
+      "family": "high-launch-soft",
+      "weightG": 77.5,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.1,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Mid-high launch, mid spin; the higher-launching option of Red/Blue/Black. Bend profile: tip stiff, mid firm, handle ultra-stiff. Bend point low (low-mid in 8 and 9).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Mid-high launch, mid spin; about 78 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-red-velocore-plus-8",
+      "brand": "Fujikura",
+      "model": "Ventus Red VeloCore+ 8",
+      "line": "Ventus Red VeloCore+",
+      "family": "mid-mid-versatile",
+      "weightG": 85.0,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Mid-high launch, mid spin; the higher-launching option of Red/Blue/Black. Bend profile: tip stiff, mid firm, handle ultra-stiff. Bend point low (low-mid in 8 and 9).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Mid launch, mid spin; about 85 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "fujikura-ventus-red-velocore-plus-9",
+      "brand": "Fujikura",
+      "model": "Ventus Red VeloCore+ 9",
+      "line": "Ventus Red VeloCore+",
+      "family": "mid-mid-versatile",
+      "weightG": 94.5,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.8,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "Mid-high launch, mid spin; the higher-launching option of Red/Blue/Black. Bend profile: tip stiff, mid firm, handle ultra-stiff. Bend point low (low-mid in 8 and 9).",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Mid launch, mid spin; about 94 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://fujikuragolf.com/woods/ventus/ ; https://fujikuragolf.com/shaft-specs/"
+    },
+    {
+      "id": "hzrdus-black-gen4-60",
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 4",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 61,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.8,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "stiff butt, x-stiff midsection, stiff tip (Dual Torsional Design)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "idealFor": "Low launch, low spin; about 61 g. Fits roughly 80–109 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.truetemper.com/products/hzrdus-g4-black ; https://www.truetemper.com/collections/project-x-legacy-products"
+    },
+    {
+      "id": "diamana-wb-63",
+      "brand": "Mitsubishi",
+      "model": "Diamana WB",
+      "family": "low-low-aggressive",
+      "weightG": 62,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "bendProfile": "maker flex-profile chart: butt FIRM, mid FIRM+, tip MED+; high kick point; 80-ton Dialead pitch fiber in butt, 46-ton angle plies",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "msrp": 400,
+      "idealFor": "Low launch, low spin; about 62 g. Fits roughly 80–109 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://mitsubishigolf.com/products/diamana-wb ; https://mitsubishigolf.com/products.json (variant prices)"
+    },
+    {
+      "id": "diamana-pd-60",
+      "brand": "Mitsubishi",
+      "model": "Diamana PD",
+      "family": "low-low-aggressive",
+      "weightG": 64,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.3,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "bendProfile": "maker: 'Active handle section with stiff middle and tip section'; flex-profile chart butt MED, mid FIRM, tip FIRM",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "msrp": 400,
+      "idealFor": "Low launch, low spin; about 64 g. Fits roughly 90–109 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://mitsubishigolf.com/products/diamana-pd ; https://mitsubishigolf.com/products.json (variant prices)"
+    },
+    {
+      "id": "kaili-white-60",
+      "brand": "Mitsubishi",
+      "model": "Kai'li White",
+      "family": "low-low-aggressive",
+      "weightG": 68,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 4.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "maker chart: butt MED+, mid FIRM, tip FIRM; taper-butt handle ('Blue feel with White performance'), MR70-reinforced firm tip",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 300,
+      "idealFor": "Low launch, low spin; about 68 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://mitsubishigolf.com/products/kaili-white ; https://mitsubishigolf.com/products.json (variant prices)"
+    },
+    {
+      "id": "hzrdus-silver-gen4-50",
+      "brand": "Project X",
+      "model": "HZRDUS Silver Gen 4",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 52,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 4.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "bendProfile": "Dual Torsional Design; 'stable yet playable profile' in lighter weights",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "idealFor": "Mid launch, mid spin; about 52 g. Fits roughly 60–89 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "http://web.archive.org/web/20260217181956/https://www.truetemper.com/hzrdus-silver-gen-4-wood-shaft.html ; https://www.truetemper.com/products.json"
+    },
+    {
+      "id": "diamana-bb-60",
+      "brand": "Mitsubishi",
+      "model": "Diamana BB 63",
+      "line": "Diamana BB",
+      "family": "mid-mid-versatile",
+      "weightG": 61,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "high",
+      "bendProfile": "maker flex-profile chart: butt MED+, mid MED+, tip MED; mid-high kick point; maker tags feel 'smooth'",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "msrp": 400,
+      "idealFor": "Mid launch, mid spin; about 61 g. Fits roughly 80–109 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://mitsubishigolf.com/products/diamana-bb ; https://mitsubishigolf.com/products.json (variant prices)"
+    },
+    {
+      "id": "rogue-white-130-70",
+      "brand": "Aldila",
+      "model": "Rogue White 130 MSI 70",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 73,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.7,
+      "launchChar": "mid",
+      "spinChar": "low",
+      "kickPoint": "mid",
+      "bendProfile": "Mid Launch, Low Spin; fills the gap between Rogue Silver (low/low) and Rogue Black (mid-high/mid); High Balance Point (thicker butt walls); 'workable, soft feeling shaft'",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch, low spin; about 73 g. Fits roughly 110–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/collections/type-woods ; https://www.aldila.com/products/rogue-white-130-msi"
+    },
+    {
+      "id": "tour-ad-ub-6",
+      "brand": "Graphite Design",
+      "model": "Tour AD UB-6",
+      "family": "low-mid-control",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.2,
+      "launchChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "mid",
+      "bendProfile": "GD resistance gauge butt to tip: 2+ / 2+ / 2+ / 3 / 4+ (1 = soft, 5 = stiff). M40X in the tip to tip-mid and T1100G in the tip raise tip-section stiffness; slow-taper design. Kick point (mid)",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Low-mid launch; about 65 g. Fits roughly 90–125 mph swings with a firm transition.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://graphitedesign.gd-inc.co.jp/tourad/tour-ad-ub/ ; https://graphitedesign.gd-inc.co.jp/manage/wp-content/uploads/2025/07/gauge_UB.png"
+    },
+    {
+      "id": "tour-ad-iz-6",
+      "brand": "Graphite Design",
+      "model": "Tour AD IZ-6",
+      "family": "high-launch-soft",
+      "weightG": 63,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.2,
+      "launchChar": "high",
+      "kickPoint": "mid",
+      "bendProfile": "GD resistance gauge butt to tip: 3 / 2+ / 2 / 2+ / 3+ (firmer butt and tip, softest in the middle). High-strength material in the tip limits energy loss; the middle section has a felt flex for easy timing. Kick point…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "idealFor": "High launch; about 63 g. Fits roughly 90–109 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://graphitedesign.gd-inc.co.jp/tourad/tour-ad-iz/ ; https://graphitedesign.gd-inc.co.jp/manage/wp-content/uploads/2025/07/gauge_IZ.png"
+    },
+    {
+      "id": "hzrdus-smoke-im10-50",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke iM10 Mid 50",
+      "line": "HZRDUS Smoke iM10 Mid",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 57,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "bendProfile": "Hexcel iM10 high-modulus carbon; 'playable mid launch/spin design'",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch, mid spin; about 57 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "http://web.archive.org/web/20210228191334/https://www.truetemper.com/products/hzrdus-smoke-im10/ ; http://web.archive.org/web/20260217184207/https://www.truetemper.com/hzrdus-smoke-im10-mid.html"
+    },
+    {
+      "id": "aldila-ascent-50",
+      "brand": "Aldila",
+      "model": "Ascent PL 50",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 55,
+      "flexOptions": [
+        "A",
+        "R"
+      ],
+      "torque": 5.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "low",
+      "bendProfile": "Mid Launch, Mid Spin lightweight shaft; FlyDrive Technology (full-length visco-elastic VEIL layer to resist ovaling)",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch, mid spin; about 55 g. Fits roughly 60–99 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/ascent-pl ; https://web.archive.org/web/2024/https://www.aldila.com/products/ascent-pl"
+    },
+    {
+      "id": "ust-helium-nanocore-5",
+      "brand": "UST Mamiya",
+      "model": "Helium NCT 5",
+      "line": "Helium NCT",
+      "family": "high-launch-soft",
+      "weightG": 56,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 6.0,
+      "launchChar": "high",
+      "counterBalanced": true,
+      "bendProfile": "High launch; Counter Balanced Design; 'Optimum Stiffness Profile' (extra carbon in key areas for stability); Nanocore Technology, 25% lower resin",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 95,
+      "idealFor": "High launch; about 56 g; counterbalanced. Fits roughly 80–95 mph swings with a smooth tempo.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://www.ustmamiya.com/product/ust-helium-nct-wood-shaft/ ; https://www.ustmamiya.com/wood-shafts/"
+    },
+    {
+      "id": "ust-helium-nanocore-4",
+      "brand": "UST Mamiya",
+      "model": "Helium NCT 4",
+      "line": "Helium NCT",
+      "family": "lightweight-speed",
+      "weightG": 45,
+      "flexOptions": [
+        "L",
+        "A",
+        "R"
+      ],
+      "torque": 6.2,
+      "launchChar": "high",
+      "counterBalanced": true,
+      "bendProfile": "High launch; Counter Balanced Design; 'Optimum Stiffness Profile'; Nanocore Technology",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 65,
+      "speedMaxMph": 85,
+      "idealFor": "High launch; about 45 g; counterbalanced. Fits roughly 65–85 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://www.ustmamiya.com/product/ust-helium-nct-wood-shaft/"
+    },
+    {
+      "id": "aldila-ascent-red-50",
+      "brand": "Aldila",
+      "model": "Ascent Red 50",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 58,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 5.5,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "kickPoint": "mid",
+      "bendProfile": "Mid Launch / Mid-Low Spin; Impact Stabilization Zone toward the tip (stiffer section + tungsten-infused prepreg); 'more active profile, more kick'",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch, low-mid spin; about 58 g. Fits roughly 80–99 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/ascent-red ; https://web.archive.org/web/2024/https://www.aldila.com/products/ascent-wood-red"
+    },
+    {
+      "id": "tour-ad-di-6",
+      "brand": "Graphite Design",
+      "model": "Tour AD DI-6",
+      "family": "mid-mid-versatile",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.3,
+      "launchChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "mid",
+      "bendProfile": "GD resistance gauge butt to tip: 2 / 2 / 2 / 2 / 4. Nanotechnology in the tip raises rigidity and minimizes head wobble at impact. Kick point (mid)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch; about 65 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://graphitedesign.gd-inc.co.jp/tourad/tour-ad-di/ ; https://graphitedesign.gd-inc.co.jp/manage/wp-content/uploads/2025/07/gauge_DI.png"
+    },
+    {
+      "id": "tensei-1k-black-65",
+      "brand": "Mitsubishi",
+      "model": "TENSEI 1K Black",
+      "family": "low-low-aggressive",
+      "weightG": 67,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "maker chart: butt MED, mid FIRM, tip FIRM+; 'Firmest tip section in 1K family'",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 450,
+      "idealFor": "Low launch, low spin; about 67 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://mitsubishigolf.com/products/tensei-1k-black ; https://mitsubishigolf.com/products.json (variant prices)"
+    },
+    {
+      "id": "rogue-silver-130-70",
+      "brand": "Aldila",
+      "model": "Rogue Silver 130 MSI 70",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 73,
+      "flexOptions": [
+        "S",
+        "TX"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "counterBalanced": true,
+      "bendProfile": "Low Launch and Low Spin; low-torque tip section with 130 MSI fiber; higher balance point; 'tapered butt / counter-balanced design'; firmer section under the grip",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 73 g; counterbalanced. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.aldila.com/products/rogue-silver-130-msi ; https://web.archive.org/web/2024/https://www.aldila.com/products/rogue-silver-130-msi"
+    },
+    {
+      "id": "project-x-evenflow-riptide-50",
+      "brand": "Project X",
+      "model": "EvenFlow Riptide CB",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 55,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.9,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "counterBalanced": true,
+      "bendProfile": "'even bend' EvenFlow profile; counterbalanced; Torsional Stability Optimization",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch, mid spin; about 55 g; counterbalanced. Fits roughly 60–99 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "http://web.archive.org/web/20200923120512/https://www.truetemper.com/products/wood-shafts-evenflow-riptide-cb/ ; http://web.archive.org/web/20260217173921/https://www.truetemper.com/evenflow-riptide-cb.html"
+    },
+    {
+      "id": "accra-tz5",
+      "brand": "Accra",
+      "model": "TZ5 65",
+      "line": "TZ5",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 70,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "Tour Z low launch/low spin profile with a slightly smoother mid section and lower balance point to promote feel; lower torque than previous Tour Z models",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 70 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://web.archive.org/web/20250206150638/https://accragolf.com/product/tz5-tz6/ ; https://web.archive.org/web/20251209010118/https://accragolf.com/product/tz-five/"
+    },
+    {
+      "id": "la-golf-dj-series-65",
+      "brand": "LA Golf",
+      "model": "DJ Series 65",
+      "line": "DJ Series",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.4,
+      "launchChar": "mid",
+      "counterBalanced": true,
+      "bendProfile": "constant tapered mandrel, high balance point, smooth feel, 'slightly counter-balanced'; stiffness T-M-B 4-5-9 for 65 S",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch; about 67 g; counterbalanced. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://web.archive.org/web/20250324071629/https://lagolf.com/collections/drives-woods/products/dj-signature-series ; https://web.archive.org/web/20230923150123/https://lagolf.com/products/dj-signature-series"
+    },
+    {
+      "id": "fujikura-motore-x-f3",
+      "brand": "Fujikura",
+      "model": "Motore X F3",
+      "family": "high-launch-soft",
+      "weightG": 59,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.6,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "firm",
+      "kickPoint": "low",
+      "bendProfile": "(Fujikura aftermarket spec, F3) TIP Stiff / MID Firm / HANDLE Medium; bend point L/M",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 225,
+      "idealFor": "Mid-high launch, mid spin; about 59 g. Fits roughly 80–99 mph swings with a smooth tempo.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://www.taylormadegolf.com/Qi4D-Driver/DW-TC441.html ; https://www.taylormadegolf.com/Qi4D-LS-Driver/DW-TC438.html"
+    },
+    {
+      "id": "mitsubishi-kai-li-blue-60",
+      "brand": "Mitsubishi",
+      "model": "Kai'li Blue 60",
+      "line": "Kai'li Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 66,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 4.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "kickPoint": "high",
+      "bendProfile": "maker chart: butt MED, mid MED, tip MED ('Consistent stiffness throughout the shaft'); taper butt",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch, mid spin; about 66 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://mitsubishigolf.com/products/kaili-blue ; https://ping.com/en-us/golf-clubs/drivers/g440-max-driver"
+    },
+    {
+      "id": "hzrdus-black-gen5-60",
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 5 60",
+      "line": "HZRDUS Black Gen 5",
+      "family": "low-low-aggressive",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "4D carbon weave for torsional stability; low launch, low spin",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 65 g. Fits roughly 90–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.truetemper.com/products/hzrdus-g5-black. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-black-gen5-70",
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 5 70",
+      "line": "HZRDUS Black Gen 5",
+      "family": "low-low-aggressive",
+      "weightG": 72,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.3,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "4D carbon weave for torsional stability; low launch, low spin",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 72 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.truetemper.com/products/hzrdus-g5-black. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-black-gen5-80",
+      "brand": "Project X",
+      "model": "HZRDUS Black Gen 5 80",
+      "line": "HZRDUS Black Gen 5",
+      "family": "low-low-aggressive",
+      "weightG": 80,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "4D carbon weave for torsional stability; low launch, low spin",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 80 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.truetemper.com/products/hzrdus-g5-black. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-black-60",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black 60",
+      "line": "HZRDUS Smoke Black",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 59,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "low launch, low spin profile for aggressive players",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Low launch, low spin; about 59 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product pages (archived 2019-2020): https://web.archive.org/web/20191206000815/https://www.truetemper.com/products/hzrdus-smoke-black/ ; now in True Temper legacy shafts. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-black-70",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black 70",
+      "line": "HZRDUS Smoke Black",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 68,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "low launch, low spin profile for aggressive players",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 68 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product pages (archived 2019-2020): https://web.archive.org/web/20191206000815/https://www.truetemper.com/products/hzrdus-smoke-black/ ; now in True Temper legacy shafts. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-black-rdx-60",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black RDX 60",
+      "line": "HZRDUS Smoke Black RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 58,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "ultra-stiff midsection with a firm tip; low launch, low spin",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Low launch, low spin; about 58 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411145427/https://www.truetemper.com/products/hzrdus-smoke-black-rdx/ ; now in True Temper legacy shafts. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-black-rdx-70",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black RDX 70",
+      "line": "HZRDUS Smoke Black RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "ultra-stiff midsection with a firm tip; low launch, low spin",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 67 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411145427/https://www.truetemper.com/products/hzrdus-smoke-black-rdx/ ; now in True Temper legacy shafts. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-black-rdx-80",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Black RDX 80",
+      "line": "HZRDUS Smoke Black RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 80,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "ultra-stiff midsection with a firm tip; low launch, low spin",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 80 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411145427/https://www.truetemper.com/products/hzrdus-smoke-black-rdx/ ; now in True Temper legacy shafts. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-blue-rdx-60",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Blue RDX 60",
+      "line": "HZRDUS Smoke Blue RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 64,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.4,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced; softer midsection for load and feel with a firm butt and tip",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "idealFor": "Low launch, low spin; about 64 g; counterbalanced. Fits roughly 90–109 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411151631/https://www.truetemper.com/products/hzrdus-smoke-blue-rdx/ ; now in True Temper legacy shafts. Launch/spin are the stiff-flex values (R is mid/mid). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-blue-rdx-70",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Blue RDX 70",
+      "line": "HZRDUS Smoke Blue RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced; softer midsection for load and feel with a firm butt and tip",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Low launch, low spin; about 75 g; counterbalanced. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411151631/https://www.truetemper.com/products/hzrdus-smoke-blue-rdx/ ; now in True Temper legacy shafts. Launch/spin are the stiff-flex values (R is mid/mid). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-blue-rdx-80",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Blue RDX 80",
+      "line": "HZRDUS Smoke Blue RDX",
+      "status": "discontinued",
+      "family": "low-low-aggressive",
+      "weightG": 88,
+      "flexOptions": [
+        "TX"
+      ],
+      "torque": 2.9,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced; softer midsection for load and feel with a firm butt and tip",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "idealFor": "Low launch, low spin; about 88 g; counterbalanced. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "True Temper product page (archived 2021): https://web.archive.org/web/20210411151631/https://www.truetemper.com/products/hzrdus-smoke-blue-rdx/ ; now in True Temper legacy shafts. Launch/spin are the stiff-flex values (R is mid/mid). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-red-rdx-50",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Red RDX 50",
+      "line": "HZRDUS Smoke Red RDX",
+      "status": "discontinued",
+      "family": "lightweight-speed",
+      "weightG": 50,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 5.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "bendProfile": "firm butt and center section with a more active tip for more launch and spin",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 89,
+      "idealFor": "Mid launch, mid spin; about 50 g. Fits roughly 60–89 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "Torque: True Temper legacy page https://www.truetemper.com/products/hzrdus-smoke-red-rdx ; weights: Fairway Jockey reproduction of the OEM table (no OEM weight table survives). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-red-rdx-60",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Red RDX 60",
+      "line": "HZRDUS Smoke Red RDX",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 60,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "bendProfile": "firm butt and center section with a more active tip for more launch and spin",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "idealFor": "Mid launch, mid spin; about 60 g. Fits roughly 80–109 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Torque: True Temper legacy page https://www.truetemper.com/products/hzrdus-smoke-red-rdx ; weights: Fairway Jockey reproduction of the OEM table (no OEM weight table survives). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "hzrdus-smoke-red-rdx-70",
+      "brand": "Project X",
+      "model": "HZRDUS Smoke Red RDX 70",
+      "line": "HZRDUS Smoke Red RDX",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 71,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "bendProfile": "firm butt and center section with a more active tip for more launch and spin",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch, mid spin; about 71 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Torque: True Temper legacy page https://www.truetemper.com/products/hzrdus-smoke-red-rdx ; weights: Fairway Jockey reproduction of the OEM table (no OEM weight table survives). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-tz6-55",
+      "brand": "Accra",
+      "model": "TZ6 55",
+      "line": "TZ6",
+      "status": "discontinued",
+      "family": "high-launch-soft",
+      "weightG": 62,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 2.7,
+      "launchChar": "mid-high",
+      "bendProfile": "active tip section with a stiff butt",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 109,
+      "idealFor": "Mid-high launch; about 62 g. Fits roughly 80–109 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "Retailer reproductions of the Accra table (GolfWorks ac0002 spec sheet, GolfBox AU); accragolf.com now redirects to True Temper, which no longer lists TZ6. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-tz6-65",
+      "brand": "Accra",
+      "model": "TZ6 65",
+      "line": "TZ6",
+      "status": "discontinued",
+      "family": "high-launch-soft",
+      "weightG": 69,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 2.4,
+      "launchChar": "mid-high",
+      "bendProfile": "active tip section with a stiff butt",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "idealFor": "Mid-high launch; about 69 g. Fits roughly 100–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "Retailer reproductions of the Accra table (GolfWorks ac0002 spec sheet, GolfBox AU); accragolf.com now redirects to True Temper, which no longer lists TZ6. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-tz6-75",
+      "brand": "Accra",
+      "model": "TZ6 75",
+      "line": "TZ6",
+      "status": "discontinued",
+      "family": "high-launch-soft",
+      "weightG": 80,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.1,
+      "launchChar": "mid-high",
+      "bendProfile": "active tip section with a stiff butt",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Mid-high launch; about 80 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "Retailer reproductions of the Accra table (GolfWorks ac0002 spec sheet, GolfBox AU); accragolf.com now redirects to True Temper, which no longer lists TZ6. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-fx3-250",
+      "brand": "Accra",
+      "model": "FX 3.0 250",
+      "line": "FX 3.0 200 Series",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 56,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 3.8,
+      "launchChar": "mid",
+      "bendProfile": "FX 3.0 200 Series (the lower-launching 300 and higher-launching 100 Series are separate lines)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch; about 56 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Retailer reproduction of the Accra FX 3.0 200 Series table (Tour Shop Fresno); no longer listed by True Temper. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-fx3-260",
+      "brand": "Accra",
+      "model": "FX 3.0 260",
+      "line": "FX 3.0 200 Series",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 63,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "bendProfile": "FX 3.0 200 Series (the lower-launching 300 and higher-launching 100 Series are separate lines)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "idealFor": "Mid launch; about 63 g. Fits roughly 90–109 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Retailer reproduction of the Accra FX 3.0 200 Series table (Tour Shop Fresno); no longer listed by True Temper. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "accra-fx3-270",
+      "brand": "Accra",
+      "model": "FX 3.0 270",
+      "line": "FX 3.0 200 Series",
+      "status": "discontinued",
+      "family": "mid-mid-versatile",
+      "weightG": 70,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "bendProfile": "FX 3.0 200 Series (the lower-launching 300 and higher-launching 100 Series are separate lines)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "idealFor": "Mid launch; about 70 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Retailer reproduction of the Accra FX 3.0 200 Series table (Tour Shop Fresno); no longer listed by True Temper. Flex M3/M4/M5 = R/S/X. Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "oban-kiyoshi-black-65",
+      "brand": "Oban",
+      "model": "Kiyoshi Black 65",
+      "line": "Kiyoshi Black",
+      "family": "low-mid-control",
+      "weightG": 70,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.3,
+      "launchChar": "low-mid",
+      "spinChar": "low",
+      "kickPoint": "high",
+      "bendProfile": "firm bend profile: extra-stiff butt raises the kick point for a lower, lower-spin flight",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "msrp": 360,
+      "idealFor": "Low-mid launch, low spin; about 70 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "Oban Composites product page https://obanshafts.com/woods/kiyoshi-black/ (as archived 2026-03-10). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "oban-kiyoshi-black-75",
+      "brand": "Oban",
+      "model": "Kiyoshi Black 75",
+      "line": "Kiyoshi Black",
+      "family": "mid-mid-versatile",
+      "weightG": 80,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.9,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "kickPoint": "high",
+      "bendProfile": "firm bend profile: extra-stiff butt raises the kick point for a lower, lower-spin flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 360,
+      "idealFor": "Mid launch, low-mid spin; about 80 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Oban Composites product page https://obanshafts.com/woods/kiyoshi-black/ (as archived 2026-03-10). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "oban-kiyoshi-purple-65",
+      "brand": "Oban",
+      "model": "Kiyoshi Purple 65",
+      "line": "Kiyoshi Purple",
+      "family": "mid-mid-versatile",
+      "weightG": 69,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "spinChar": "low",
+      "bendProfile": "medium bend profile",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 125,
+      "msrp": 360,
+      "idealFor": "Mid launch, low spin; about 69 g. Fits roughly 100–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Oban Composites product page https://obanshafts.com/woods/kiyoshi-purple/ (as archived 2026-05-10). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "oban-kiyoshi-purple-75",
+      "brand": "Oban",
+      "model": "Kiyoshi Purple 75",
+      "line": "Kiyoshi Purple",
+      "family": "high-launch-soft",
+      "weightG": 79,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.1,
+      "launchChar": "mid-high",
+      "spinChar": "low-mid",
+      "bendProfile": "medium bend profile",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 360,
+      "idealFor": "Mid-high launch, low-mid spin; about 79 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "Oban Composites product page https://obanshafts.com/woods/kiyoshi-purple/ (as archived 2026-05-10). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "va-nemesys-55",
+      "brand": "VA Composites",
+      "model": "Nemesys 55",
+      "line": "Nemesys",
+      "family": "high-launch-soft",
+      "weightG": 57,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 4.5,
+      "launchChar": "high",
+      "spinChar": "low-mid",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced, high balance point, smooth bend profile",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "High launch, low-mid spin; about 57 g; counterbalanced. Fits roughly 80–99 mph swings with a smooth tempo.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "VA Composites spec table on https://www.vashafts.com/nemwoods (VA pages disagree on launch; the per-weight table is used). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "va-nemesys-65",
+      "brand": "VA Composites",
+      "model": "Nemesys 65",
+      "line": "Nemesys",
+      "family": "high-launch-soft",
+      "weightG": 64,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.9,
+      "launchChar": "high",
+      "spinChar": "low",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced, high balance point, smooth bend profile",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 109,
+      "idealFor": "High launch, low spin; about 64 g; counterbalanced. Fits roughly 90–109 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "VA Composites spec table on https://www.vashafts.com/nemwoods (VA pages disagree on launch; the per-weight table is used). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "va-nemesys-75",
+      "brand": "VA Composites",
+      "model": "Nemesys 75",
+      "line": "Nemesys",
+      "family": "high-launch-soft",
+      "weightG": 76,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.7,
+      "launchChar": "mid-high",
+      "spinChar": "low",
+      "counterBalanced": true,
+      "bendProfile": "counterbalanced, high balance point, smooth bend profile",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "idealFor": "Mid-high launch, low spin; about 76 g; counterbalanced. Fits roughly 110–125 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "VA Composites spec table on https://www.vashafts.com/nemwoods (VA pages disagree on launch; the per-weight table is used). Weight and torque are the stiff-flex values; tempo and speed range are our fit guidance, not maker specs."
+    },
+    {
+      "id": "tpt-14-lo-power",
+      "brand": "TPT Golf",
+      "model": "14 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-low-aggressive",
+      "weightG": 85,
+      "flexOptions": [
+        "TX"
+      ],
+      "torque": 2.4,
+      "launchChar": "low",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 125,
+      "speedMaxMph": 140,
+      "msrp": 380,
+      "idealFor": "Low launch, low-mid spin; about 85 g. Fits roughly 125–140 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-15-lo-power",
+      "brand": "TPT Golf",
+      "model": "15 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-low-aggressive",
+      "weightG": 79,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.6,
+      "launchChar": "low",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 115,
+      "speedMaxMph": 124,
+      "msrp": 380,
+      "idealFor": "Low launch, low-mid spin; about 79 g. Fits roughly 115–124 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-16-lo-power",
+      "brand": "TPT Golf",
+      "model": "16 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-low-aggressive",
+      "weightG": 74,
+      "flexOptions": [
+        "S+"
+      ],
+      "torque": 2.9,
+      "launchChar": "low",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 105,
+      "speedMaxMph": 114,
+      "msrp": 380,
+      "idealFor": "Low launch, low-mid spin; about 74 g. Fits roughly 105–114 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-17-lo-power",
+      "brand": "TPT Golf",
+      "model": "17 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-low-aggressive",
+      "weightG": 68,
+      "flexOptions": [
+        "S"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 95,
+      "speedMaxMph": 104,
+      "msrp": 380,
+      "idealFor": "Low launch, low-mid spin; about 68 g. Fits roughly 95–104 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-18-lo-power",
+      "brand": "TPT Golf",
+      "model": "18 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-low-aggressive",
+      "weightG": 64,
+      "flexOptions": [
+        "R"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 85,
+      "speedMaxMph": 94,
+      "msrp": 380,
+      "idealFor": "Low launch, low-mid spin; about 64 g. Fits roughly 85–94 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-19-lo-power",
+      "brand": "TPT Golf",
+      "model": "19 LŌ Power",
+      "line": "LŌ Power",
+      "family": "low-mid-control",
+      "weightG": 58,
+      "flexOptions": [
+        "R1"
+      ],
+      "torque": 4.0,
+      "launchChar": "low-mid",
+      "spinChar": "mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 75,
+      "speedMaxMph": 84,
+      "msrp": 380,
+      "idealFor": "Low-mid launch, mid spin; about 58 g. Fits roughly 75–84 mph swings.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-14-lo-nitro",
+      "brand": "TPT Golf",
+      "model": "14 LŌ Nitro",
+      "line": "LŌ Nitro",
+      "family": "low-low-aggressive",
+      "weightG": 74,
+      "flexOptions": [
+        "TX"
+      ],
+      "torque": 2.3,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 125,
+      "speedMaxMph": 140,
+      "msrp": 650,
+      "idealFor": "Low launch, low spin; about 74 g. Fits roughly 125–140 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-15-lo-nitro",
+      "brand": "TPT Golf",
+      "model": "15 LŌ Nitro",
+      "line": "LŌ Nitro",
+      "family": "low-low-aggressive",
+      "weightG": 70,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 2.4,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 115,
+      "speedMaxMph": 124,
+      "msrp": 650,
+      "idealFor": "Low launch, low spin; about 70 g. Fits roughly 115–124 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-16-lo-nitro",
+      "brand": "TPT Golf",
+      "model": "16 LŌ Nitro",
+      "line": "LŌ Nitro",
+      "family": "low-low-aggressive",
+      "weightG": 65,
+      "flexOptions": [
+        "S+"
+      ],
+      "torque": 2.7,
+      "launchChar": "low",
+      "spinChar": "low",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 105,
+      "speedMaxMph": 114,
+      "msrp": 650,
+      "idealFor": "Low launch, low spin; about 65 g. Fits roughly 105–114 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-17-lo-nitro",
+      "brand": "TPT Golf",
+      "model": "17 LŌ Nitro",
+      "line": "LŌ Nitro",
+      "family": "low-mid-control",
+      "weightG": 60,
+      "flexOptions": [
+        "S"
+      ],
+      "torque": 3.0,
+      "launchChar": "low-mid",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 95,
+      "speedMaxMph": 104,
+      "msrp": 650,
+      "idealFor": "Low-mid launch, low-mid spin; about 60 g. Fits roughly 95–104 mph swings with a firm transition.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "tpt-18-lo-nitro",
+      "brand": "TPT Golf",
+      "model": "18 LŌ Nitro",
+      "line": "LŌ Nitro",
+      "family": "low-mid-control",
+      "weightG": 55,
+      "flexOptions": [
+        "R"
+      ],
+      "torque": 3.2,
+      "launchChar": "low-mid",
+      "spinChar": "low-mid",
+      "bendProfile": "TPT LŌ series: low flight",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 85,
+      "speedMaxMph": 94,
+      "msrp": 650,
+      "idealFor": "Low-mid launch, low-mid spin; about 55 g. Fits roughly 85–94 mph swings.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "TPT Golf spec table https://tptgolf.com/driver-shafts-specifications/ and prices https://tptgolf.com/products/tpt-driver-shaft/ . Each TPT model number is one flex at one weight; swing speed is TPT's."
+    },
+    {
+      "id": "autoflex-dream7-sf405",
+      "brand": "AutoFlex",
+      "model": "Dream7 SF405",
+      "line": "Dream7",
+      "family": "lightweight-speed",
+      "weightG": 46,
+      "flexOptions": [
+        "SF405"
+      ],
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 95,
+      "idealFor": "Profile not rated by the maker; about 46 g. Fits roughly 80–95 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "Dumina Co. (maker of autoFlex) Dream7 driver table https://www.dumina.co.kr/shafts/dream7 . Flex is the maker's model code; torque, launch, spin and price are not published."
+    },
+    {
+      "id": "autoflex-dream7-sf505",
+      "brand": "AutoFlex",
+      "model": "Dream7 SF505",
+      "line": "Dream7",
+      "family": "mid-mid-versatile",
+      "weightG": 52,
+      "flexOptions": [
+        "SF505"
+      ],
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 100,
+      "speedMaxMph": 110,
+      "idealFor": "Profile not rated by the maker; about 52 g. Fits roughly 100–110 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Dumina Co. (maker of autoFlex) Dream7 driver table https://www.dumina.co.kr/shafts/dream7 . Flex is the maker's model code; torque, launch, spin and price are not published."
+    },
+    {
+      "id": "autoflex-dream7-sf505x",
+      "brand": "AutoFlex",
+      "model": "Dream7 SF505X",
+      "line": "Dream7",
+      "family": "mid-mid-versatile",
+      "weightG": 57,
+      "flexOptions": [
+        "SF505X"
+      ],
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 105,
+      "speedMaxMph": 115,
+      "idealFor": "Profile not rated by the maker; about 57 g. Fits roughly 105–115 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "Dumina Co. (maker of autoFlex) Dream7 driver table https://www.dumina.co.kr/shafts/dream7 . Flex is the maker's model code; torque, launch, spin and price are not published."
+    },
+    {
+      "id": "projectx-titan-black-60",
+      "brand": "Project X",
+      "model": "TITAN Black 60",
+      "line": "TITAN Black",
+      "family": "low-low-aggressive",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Advanced EI curve: more elastic handle that firms progressively through the mid and tip. Synex multi-axial carbon in handle-to-mid for hoop stiffness. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 67 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "projectx-titan-black-70",
+      "brand": "Project X",
+      "model": "TITAN Black 70",
+      "line": "TITAN Black",
+      "family": "low-low-aggressive",
+      "weightG": 74,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Advanced EI curve: more elastic handle that firms progressively through the mid and tip. Synex multi-axial carbon in handle-to-mid for hoop stiffness. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 74 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "projectx-titan-black-80",
+      "brand": "Project X",
+      "model": "TITAN Black 80",
+      "line": "TITAN Black",
+      "family": "low-low-aggressive",
+      "weightG": 84,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Advanced EI curve: more elastic handle that firms progressively through the mid and tip. Synex multi-axial carbon in handle-to-mid for hoop stiffness. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 84 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-black ; https://truetemper.com/collections/titan/products.json"
+    },
+    {
+      "id": "projectx-titan-yellow-60",
+      "brand": "Project X",
+      "model": "TITAN Yellow 60",
+      "line": "TITAN Yellow",
+      "family": "low-low-aggressive",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.0,
+      "launchChar": "low",
+      "spinChar": "low",
+      "counterBalanced": true,
+      "bendProfile": "Counterbalanced, low launch, low spin. Responsive handle feel with a stable tip; Synex outer-layer reinforcement; tailored EI curve. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 67 g; counterbalanced. Fits roughly 90–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-yellow ; https://web.archive.org/web/20260709173120/https://golfwrx.com/780864/spotted-project-x-titan-green-shaft-seen-at-john-deere/"
+    },
+    {
+      "id": "projectx-titan-yellow-70",
+      "brand": "Project X",
+      "model": "TITAN Yellow 70",
+      "line": "TITAN Yellow",
+      "family": "low-low-aggressive",
+      "weightG": 74,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 2.9,
+      "launchChar": "low",
+      "spinChar": "low",
+      "counterBalanced": true,
+      "bendProfile": "Counterbalanced, low launch, low spin. Responsive handle feel with a stable tip; Synex outer-layer reinforcement; tailored EI curve. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 74 g; counterbalanced. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-yellow ; https://web.archive.org/web/20260709173120/https://golfwrx.com/780864/spotted-project-x-titan-green-shaft-seen-at-john-deere/"
+    },
+    {
+      "id": "projectx-titan-yellow-80",
+      "brand": "Project X",
+      "model": "TITAN Yellow 80",
+      "line": "TITAN Yellow",
+      "family": "low-low-aggressive",
+      "weightG": 81,
+      "flexOptions": [
+        "TX"
+      ],
+      "torque": 2.4,
+      "launchChar": "low",
+      "spinChar": "low",
+      "counterBalanced": true,
+      "bendProfile": "Counterbalanced, low launch, low spin. Responsive handle feel with a stable tip; Synex outer-layer reinforcement; tailored EI curve. Maker tempo rating: Fast.",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 350,
+      "idealFor": "Low launch, low spin; about 81 g; counterbalanced. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/titan-yellow ; https://web.archive.org/web/20260709173120/https://golfwrx.com/780864/spotted-project-x-titan-green-shaft-seen-at-john-deere/"
+    },
+    {
+      "id": "projectx-denali-frost-black-60",
+      "brand": "Project X",
+      "model": "Denali Frost Black 60",
+      "line": "Denali Frost Black",
+      "family": "low-low-aggressive",
+      "weightG": 66,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Second-generation Denali with Focused Rotational Stability Technology (FROST): high-modulus fibre in the tip. Stiff handle that softens toward the tip, a little stiffer overall than Frost Blue…",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 66 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/denali-frost-black ; https://web.archive.org/web/20251002131026/https://www.golfwrx.com/767432/spotted-new-project-x-denali-frost-shafts/"
+    },
+    {
+      "id": "projectx-denali-frost-black-70",
+      "brand": "Project X",
+      "model": "Denali Frost Black 70",
+      "line": "Denali Frost Black",
+      "family": "low-low-aggressive",
+      "weightG": 73,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.2,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Second-generation Denali with Focused Rotational Stability Technology (FROST): high-modulus fibre in the tip. Stiff handle that softens toward the tip, a little stiffer overall than Frost Blue…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 73 g. Fits roughly 110–125 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/denali-frost-black ; https://web.archive.org/web/20251002131026/https://www.golfwrx.com/767432/spotted-new-project-x-denali-frost-shafts/"
+    },
+    {
+      "id": "projectx-denali-frost-black-80",
+      "brand": "Project X",
+      "model": "Denali Frost Black 80",
+      "line": "Denali Frost Black",
+      "family": "low-low-aggressive",
+      "weightG": 86,
+      "flexOptions": [
+        "TX"
+      ],
+      "torque": 2.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "tipStiffness": "firm",
+      "bendProfile": "Low launch, low spin. Second-generation Denali with Focused Rotational Stability Technology (FROST): high-modulus fibre in the tip. Stiff handle that softens toward the tip, a little stiffer overall than Frost Blue…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "msrp": 225,
+      "idealFor": "Low launch, low spin; about 86 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://truetemper.com/products/denali-frost-black ; https://web.archive.org/web/20251002131026/https://www.golfwrx.com/767432/spotted-new-project-x-denali-frost-shafts/"
+    },
+    {
+      "id": "projectx-denali-frost-blue-50",
+      "brand": "Project X",
+      "model": "Denali Frost Blue 50",
+      "line": "Denali Frost Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 59,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "bendProfile": "Mid launch, mid spin. Second-generation Denali (FROST): high-modulus fibre in the mid section. Stiff handle that softens toward the tip (GolfWRX). Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 225,
+      "idealFor": "Mid launch, mid spin; about 59 g. Fits roughly 80–99 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://truetemper.com/products/denali-frost-blue ; https://web.archive.org/web/20260217173517/https://www.truetemper.com/denali-frost-blue-graphite-wood-shaft.html"
+    },
+    {
+      "id": "projectx-denali-frost-blue-60",
+      "brand": "Project X",
+      "model": "Denali Frost Blue 60",
+      "line": "Denali Frost Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "bendProfile": "Mid launch, mid spin. Second-generation Denali (FROST): high-modulus fibre in the mid section. Stiff handle that softens toward the tip (GolfWRX). Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Mid launch, mid spin; about 65 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://truetemper.com/products/denali-frost-blue ; https://web.archive.org/web/20260217173517/https://www.truetemper.com/denali-frost-blue-graphite-wood-shaft.html"
+    },
+    {
+      "id": "projectx-denali-frost-blue-70",
+      "brand": "Project X",
+      "model": "Denali Frost Blue 70",
+      "line": "Denali Frost Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 75,
+      "flexOptions": [
+        "S",
+        "X",
+        "TX"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "bendProfile": "Mid launch, mid spin. Second-generation Denali (FROST): high-modulus fibre in the mid section. Stiff handle that softens toward the tip (GolfWRX). Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Mid launch, mid spin; about 75 g. Fits roughly 110–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://truetemper.com/products/denali-frost-blue ; https://web.archive.org/web/20260217173517/https://www.truetemper.com/denali-frost-blue-graphite-wood-shaft.html"
+    },
+    {
+      "id": "projectx-denali-frost-red-40",
+      "brand": "Project X",
+      "model": "Denali Frost Red 40",
+      "line": "Denali Frost Red",
+      "family": "lightweight-speed",
+      "weightG": 48,
+      "flexOptions": [
+        "L"
+      ],
+      "torque": 5.4,
+      "launchChar": "high",
+      "spinChar": "high",
+      "tipStiffness": "soft",
+      "bendProfile": "High launch, high spin, light weights (40-60 g). Second-generation Denali (FROST): high-modulus fibre placed in the handle section. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "msrp": 225,
+      "idealFor": "High launch, high spin; about 48 g. Fits roughly 60–79 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://truetemper.com/products/denali-frost-red"
+    },
+    {
+      "id": "projectx-denali-frost-red-50",
+      "brand": "Project X",
+      "model": "Denali Frost Red 50",
+      "line": "Denali Frost Red",
+      "family": "high-launch-soft",
+      "weightG": 55,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.9,
+      "launchChar": "high",
+      "spinChar": "high",
+      "tipStiffness": "soft",
+      "bendProfile": "High launch, high spin, light weights (40-60 g). Second-generation Denali (FROST): high-modulus fibre placed in the handle section. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 99,
+      "msrp": 225,
+      "idealFor": "High launch, high spin; about 55 g. Fits roughly 60–99 mph swings with a smooth tempo.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://truetemper.com/products/denali-frost-red"
+    },
+    {
+      "id": "projectx-denali-frost-red-60",
+      "brand": "Project X",
+      "model": "Denali Frost Red 60",
+      "line": "Denali Frost Red",
+      "family": "high-launch-soft",
+      "weightG": 65,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 3.8,
+      "launchChar": "high",
+      "spinChar": "high",
+      "tipStiffness": "soft",
+      "bendProfile": "High launch, high spin, light weights (40-60 g). Second-generation Denali (FROST): high-modulus fibre placed in the handle section. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "High launch, high spin; about 65 g. Fits roughly 90–125 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://truetemper.com/products/denali-frost-red"
+    },
+    {
+      "id": "projectx-denali-frost-blue-cb-60",
+      "brand": "Project X",
+      "model": "Denali Frost Blue CB 60",
+      "line": "Denali Frost Blue CB",
+      "family": "mid-mid-versatile",
+      "weightG": 68,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "tipStiffness": "mid",
+      "counterBalanced": true,
+      "bendProfile": "Counterbalanced version of Frost Blue: mid launch, mid spin, high-modulus fibre in the mid section. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 90,
+      "speedMaxMph": 125,
+      "msrp": 225,
+      "idealFor": "Mid launch, mid spin; about 68 g; counterbalanced. Fits roughly 90–125 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://truetemper.com/products/denali-frost-blue-cb ; https://www.cobragolf.com/products/optm-x-driver"
+    },
+    {
+      "id": "projectx-cypher-2-0-40",
+      "brand": "Project X",
+      "model": "Cypher 2.0 40",
+      "line": "Cypher 2.0",
+      "family": "lightweight-speed",
+      "weightG": 48,
+      "flexOptions": [
+        "L",
+        "A",
+        "R"
+      ],
+      "torque": 7.1,
+      "launchChar": "high",
+      "spinChar": "high",
+      "bendProfile": "Ultralightweight, higher launch and higher spin; weave 5% lighter than the original Cypher. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "msrp": 225,
+      "idealFor": "High launch, high spin; about 48 g. Fits roughly 60–79 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://truetemper.com/products/cypher-20 ; https://truetemper.com/collections/cypher/products.json"
+    },
+    {
+      "id": "projectx-cypher-2-0-50",
+      "brand": "Project X",
+      "model": "Cypher 2.0 50",
+      "line": "Cypher 2.0",
+      "family": "high-launch-soft",
+      "weightG": 57,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.2,
+      "launchChar": "high",
+      "spinChar": "high",
+      "bendProfile": "Ultralightweight, higher launch and higher spin; weave 5% lighter than the original Cypher. Maker tempo rating: Deliberate.",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "msrp": 225,
+      "idealFor": "High launch, high spin; about 57 g. Fits roughly 80–99 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://truetemper.com/products/cypher-20 ; https://truetemper.com/collections/cypher/products.json"
+    },
+    {
+      "id": "aldila-rogue-infinity-white-50",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ White 50",
+      "line": "ROGUE ∞ White",
+      "family": "low-mid-control",
+      "weightG": 53,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 4.6,
+      "launchChar": "low-mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "Low+ launch, low+ spin, left start-line bias (minimal toe-down deflection), firm feel; Dual Torque Core (pitch-fibre torque core + high-modulus carbon angle plies); bend profile butt MED / mid FIRM / tip FIRM; high kick…",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low-mid launch, low-mid spin; about 53 g. Fits roughly 91–105 mph swings with a smooth tempo.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-white ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_White_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-white-60",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ White 60",
+      "line": "ROGUE ∞ White",
+      "family": "low-mid-control",
+      "weightG": 61,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.5,
+      "launchChar": "low-mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "Low+ launch, low+ spin, left start-line bias (minimal toe-down deflection), firm feel; Dual Torque Core (pitch-fibre torque core + high-modulus carbon angle plies); bend profile butt MED / mid FIRM / tip FIRM; high kick…",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low-mid launch, low-mid spin; about 61 g. Fits roughly 91–105 mph swings.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-white ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_White_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-white-70",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ White 70",
+      "line": "ROGUE ∞ White",
+      "family": "low-mid-control",
+      "weightG": 70,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.2,
+      "launchChar": "low-mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "bendProfile": "Low+ launch, low+ spin, left start-line bias (minimal toe-down deflection), firm feel; Dual Torque Core (pitch-fibre torque core + high-modulus carbon angle plies); bend profile butt MED / mid FIRM / tip FIRM; high kick…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low-mid launch, low-mid spin; about 70 g. Fits roughly 91–105 mph swings with a firm transition.",
+      "notFor": "Players who need more launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-white ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_White_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-cb-50",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ CB 50",
+      "line": "ROGUE ∞ CB",
+      "family": "mid-mid-versatile",
+      "weightG": 61,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "counterBalanced": true,
+      "bendProfile": "Mid launch, low+ spin, left start-line bias, smooth feel; extreme counterbalance (mass shifted toward the hands); Dual Torque Core; bend profile butt MED / mid MED+ / tip FIRM; high kick point; larger butt (0.640-0.650…",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Mid launch, low-mid spin; about 61 g; counterbalanced. Fits roughly 91–105 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-cb ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_CB_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-cb-60",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ CB 60",
+      "line": "ROGUE ∞ CB",
+      "family": "mid-mid-versatile",
+      "weightG": 65,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.9,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "counterBalanced": true,
+      "bendProfile": "Mid launch, low+ spin, left start-line bias, smooth feel; extreme counterbalance (mass shifted toward the hands); Dual Torque Core; bend profile butt MED / mid MED+ / tip FIRM; high kick point; larger butt (0.640-0.650…",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Mid launch, low-mid spin; about 65 g; counterbalanced. Fits roughly 91–105 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-cb ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_CB_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-cb-70",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ CB 70",
+      "line": "ROGUE ∞ CB",
+      "family": "mid-mid-versatile",
+      "weightG": 74,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 3.1,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "counterBalanced": true,
+      "bendProfile": "Mid launch, low+ spin, left start-line bias, smooth feel; extreme counterbalance (mass shifted toward the hands); Dual Torque Core; bend profile butt MED / mid MED+ / tip FIRM; high kick point; larger butt (0.640-0.650…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Mid launch, low-mid spin; about 74 g; counterbalanced. Fits roughly 91–105 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-cb ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_CB_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-cb-80",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ CB 80",
+      "line": "ROGUE ∞ CB",
+      "family": "mid-mid-versatile",
+      "weightG": 85,
+      "flexOptions": [
+        "X"
+      ],
+      "torque": 3.2,
+      "launchChar": "mid",
+      "spinChar": "low-mid",
+      "tipStiffness": "firm",
+      "kickPoint": "high",
+      "counterBalanced": true,
+      "bendProfile": "Mid launch, low+ spin, left start-line bias, smooth feel; extreme counterbalance (mass shifted toward the hands); Dual Torque Core; bend profile butt MED / mid MED+ / tip FIRM; high kick point; larger butt (0.640-0.650…",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "idealFor": "Mid launch, low-mid spin; about 85 g; counterbalanced. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-cb ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_CB_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-blue-50",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Blue 50",
+      "line": "ROGUE ∞ Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 54,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 5.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, mid spin, neutral start line, smooth feel; not counterbalanced; Dual Torque Core; bend profile butt FIRM / mid SOFT+ / tip MED+; mid kick point (70: mid/low)",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "Mid launch, mid spin; about 54 g. Fits roughly 81–90 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-blue ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Blue_Sell_Sheet-v2.1_8ed10f10-757f-4002-bd6f-d71159899bd1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-blue-60",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Blue 60",
+      "line": "ROGUE ∞ Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 64,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 4.2,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, mid spin, neutral start line, smooth feel; not counterbalanced; Dual Torque Core; bend profile butt FIRM / mid SOFT+ / tip MED+; mid kick point (70: mid/low)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "Mid launch, mid spin; about 64 g. Fits roughly 81–90 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-blue ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Blue_Sell_Sheet-v2.1_8ed10f10-757f-4002-bd6f-d71159899bd1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-blue-70",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Blue 70",
+      "line": "ROGUE ∞ Blue",
+      "family": "mid-mid-versatile",
+      "weightG": 71,
+      "flexOptions": [
+        "S"
+      ],
+      "torque": 3.7,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "bendProfile": "Mid launch, mid spin, neutral start line, smooth feel; not counterbalanced; Dual Torque Core; bend profile butt FIRM / mid SOFT+ / tip MED+; mid kick point (70: mid/low)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "Mid launch, mid spin; about 71 g. Fits roughly 81–90 mph swings.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/rogue-blue ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Blue_Sell_Sheet-v2.1_8ed10f10-757f-4002-bd6f-d71159899bd1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-red-40",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Red 40",
+      "line": "ROGUE ∞ Red",
+      "family": "lightweight-speed",
+      "weightG": 47,
+      "flexOptions": [
+        "A"
+      ],
+      "torque": 7.0,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "soft",
+      "kickPoint": "low",
+      "bendProfile": "Mid+ launch, mid spin, right start-line bias (more toe-down deflection), smooth loading feel; Dual Torque Core; bend profile butt MED+ / mid MED+ / tip SOFT+; low kick point; light weights",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "Mid-high launch, mid spin; about 47 g. Fits roughly 81–90 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://www.aldila.com/products/rogue-red ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Red_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-red-50",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Red 50",
+      "line": "ROGUE ∞ Red",
+      "family": "lightweight-speed",
+      "weightG": 48,
+      "flexOptions": [
+        "R"
+      ],
+      "torque": 5.8,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "soft",
+      "kickPoint": "low",
+      "bendProfile": "Mid+ launch, mid spin, right start-line bias (more toe-down deflection), smooth loading feel; Dual Torque Core; bend profile butt MED+ / mid MED+ / tip SOFT+; low kick point; light weights",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "Mid-high launch, mid spin; about 48 g. Fits roughly 81–90 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://www.aldila.com/products/rogue-red ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Red_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-rogue-infinity-red-60",
+      "brand": "Aldila",
+      "model": "ROGUE ∞ Red 60",
+      "line": "ROGUE ∞ Red",
+      "family": "high-launch-soft",
+      "weightG": 56,
+      "flexOptions": [
+        "S"
+      ],
+      "torque": 4.8,
+      "launchChar": "mid-high",
+      "spinChar": "mid",
+      "tipStiffness": "soft",
+      "kickPoint": "low",
+      "bendProfile": "Mid+ launch, mid spin, right start-line bias (more toe-down deflection), smooth loading feel; Dual Torque Core; bend profile butt MED+ / mid MED+ / tip SOFT+; low kick point; light weights",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Mid-high launch, mid spin; about 56 g. Fits roughly 91–105 mph swings with a smooth tempo.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://www.aldila.com/products/rogue-red ; https://www.aldila.com/cdn/shop/files/MCA-ALD_ALDILA_Rogue_Red_Sell_Sheet-v2.1.pdf"
+    },
+    {
+      "id": "aldila-nv-green-55",
+      "brand": "Aldila",
+      "model": "NV Green 55",
+      "line": "NV Green",
+      "family": "low-low-aggressive",
+      "weightG": 59,
+      "flexOptions": [
+        "A",
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 4.5,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "mid",
+      "bendProfile": "Low launch, low spin, left start line, firm feel; constant taper; NexGen Micro Laminate Technology; bend profile butt FIRM / mid MED+ / tip MED+; kick point mid/high. 2023 cosmetic refresh of the 2003 NV; same structure",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low launch, low spin; about 59 g. Fits roughly 91–105 mph swings with a smooth tempo.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.aldila.com/products/nv ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_ALDILA_NV_GREEN_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nv-green-65",
+      "brand": "Aldila",
+      "model": "NV Green 65",
+      "line": "NV Green",
+      "family": "low-low-aggressive",
+      "weightG": 67,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.6,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "mid",
+      "bendProfile": "Low launch, low spin, left start line, firm feel; constant taper; NexGen Micro Laminate Technology; bend profile butt FIRM / mid MED+ / tip MED+; kick point mid/high. 2023 cosmetic refresh of the 2003 NV; same structure",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low launch, low spin; about 67 g. Fits roughly 91–105 mph swings.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.aldila.com/products/nv ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_ALDILA_NV_GREEN_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nv-green-75",
+      "brand": "Aldila",
+      "model": "NV Green 75",
+      "line": "NV Green",
+      "family": "low-low-aggressive",
+      "weightG": 79,
+      "flexOptions": [
+        "R",
+        "S",
+        "X"
+      ],
+      "torque": 3.1,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "mid",
+      "bendProfile": "Low launch, low spin, left start line, firm feel; constant taper; NexGen Micro Laminate Technology; bend profile butt FIRM / mid MED+ / tip MED+; kick point mid/high. 2023 cosmetic refresh of the 2003 NV; same structure",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "Low launch, low spin; about 79 g. Fits roughly 91–105 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.aldila.com/products/nv ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_ALDILA_NV_GREEN_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nv-green-85",
+      "brand": "Aldila",
+      "model": "NV Green 85",
+      "line": "NV Green",
+      "family": "low-low-aggressive",
+      "weightG": 86,
+      "flexOptions": [
+        "S",
+        "X"
+      ],
+      "torque": 2.8,
+      "launchChar": "low",
+      "spinChar": "low",
+      "kickPoint": "mid",
+      "bendProfile": "Low launch, low spin, left start line, firm feel; constant taper; NexGen Micro Laminate Technology; bend profile butt FIRM / mid MED+ / tip MED+; kick point mid/high. 2023 cosmetic refresh of the 2003 NV; same structure",
+      "tempoFit": [
+        "moderate",
+        "aggressive"
+      ],
+      "speedMinMph": 110,
+      "speedMaxMph": 130,
+      "idealFor": "Low launch, low spin; about 86 g. Fits roughly 110–130 mph swings with a firm transition.",
+      "notFor": "Slower or smooth swings that need help getting the ball up.",
+      "source": "https://www.aldila.com/products/nv ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_ALDILA_NV_GREEN_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nv-pink-55",
+      "brand": "Aldila",
+      "model": "NV Pink 55",
+      "line": "NV Pink",
+      "family": "mid-mid-versatile",
+      "weightG": 57,
+      "flexOptions": [
+        "L"
+      ],
+      "torque": 4.5,
+      "launchChar": "mid",
+      "spinChar": "mid",
+      "kickPoint": "mid",
+      "bendProfile": "Women's/light model of NV; product page grid: mid launch, mid spin, right start line, smooth; bend profile butt MED / mid MED+ / tip MED; kick point mid/high",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 80,
+      "speedMaxMph": 99,
+      "idealFor": "Mid launch, mid spin; about 57 g. Fits roughly 80–99 mph swings with a smooth tempo.",
+      "notFor": "Players who need a big change in launch or spin.",
+      "source": "https://www.aldila.com/products/nv%C2%AE-pink ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_ALDILA_NV_GREEN_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nvs-orange-45",
+      "brand": "Aldila",
+      "model": "NVS Orange 45",
+      "line": "NVS Orange",
+      "family": "lightweight-speed",
+      "weightG": 49,
+      "flexOptions": [
+        "A",
+        "R"
+      ],
+      "torque": 6.2,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "tipStiffness": "soft",
+      "kickPoint": "mid",
+      "bendProfile": "High launch, mid+ spin (spec sheet: 'high launch, mid/high spin'), right start line, smooth; constant taper; NexGen MLT; bend profile butt FIRM / mid MED / tip SOFT+; kick point mid (45 A: mid/low)",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 81,
+      "speedMaxMph": 90,
+      "idealFor": "High launch, mid-high spin; about 49 g. Fits roughly 81–90 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://www.aldila.com/products/nvs ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_NVS_ORANGE_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nvs-orange-55",
+      "brand": "Aldila",
+      "model": "NVS Orange 55",
+      "line": "NVS Orange",
+      "family": "high-launch-soft",
+      "weightG": 59,
+      "flexOptions": [
+        "A",
+        "R",
+        "S"
+      ],
+      "torque": 4.4,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "tipStiffness": "soft",
+      "kickPoint": "mid",
+      "bendProfile": "High launch, mid+ spin (spec sheet: 'high launch, mid/high spin'), right start line, smooth; constant taper; NexGen MLT; bend profile butt FIRM / mid MED / tip SOFT+; kick point mid (45 A: mid/low)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "High launch, mid-high spin; about 59 g. Fits roughly 91–105 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://www.aldila.com/products/nvs ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_NVS_ORANGE_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nvs-orange-65",
+      "brand": "Aldila",
+      "model": "NVS Orange 65",
+      "line": "NVS Orange",
+      "family": "high-launch-soft",
+      "weightG": 69,
+      "flexOptions": [
+        "R",
+        "S"
+      ],
+      "torque": 3.6,
+      "launchChar": "high",
+      "spinChar": "mid-high",
+      "tipStiffness": "soft",
+      "kickPoint": "mid",
+      "bendProfile": "High launch, mid+ spin (spec sheet: 'high launch, mid/high spin'), right start line, smooth; constant taper; NexGen MLT; bend profile butt FIRM / mid MED / tip SOFT+; kick point mid (45 A: mid/low)",
+      "tempoFit": [
+        "moderate"
+      ],
+      "speedMinMph": 91,
+      "speedMaxMph": 105,
+      "idealFor": "High launch, mid-high spin; about 69 g. Fits roughly 91–105 mph swings.",
+      "notFor": "Fast, aggressive swings that already launch high or spin too much.",
+      "source": "https://www.aldila.com/products/nvs ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_NVS_ORANGE_PINK_WOOD_SPEC_SHEET.pdf"
+    },
+    {
+      "id": "aldila-nvs-pink-45",
+      "brand": "Aldila",
+      "model": "NVS Pink 45",
+      "line": "NVS Pink",
+      "family": "lightweight-speed",
+      "weightG": 46,
+      "flexOptions": [
+        "L"
+      ],
+      "torque": 6.2,
+      "launchChar": "high",
+      "spinChar": "high",
+      "tipStiffness": "soft",
+      "kickPoint": "mid",
+      "bendProfile": "Women's/light model of NVS; high launch, high spin, right start line, smooth; bend profile butt MED / mid MED+ / tip SOFT; kick point mid/low",
+      "tempoFit": [
+        "smooth",
+        "moderate"
+      ],
+      "speedMinMph": 60,
+      "speedMaxMph": 79,
+      "idealFor": "High launch, high spin; about 46 g. Fits roughly 60–79 mph swings with a smooth tempo.",
+      "notFor": "Fast or aggressive swings that can overload a light shaft.",
+      "source": "https://www.aldila.com/products/nvs-pink ; https://www.aldila.com/cdn/shop/files/MCA-ALD_FINAL_NVS_ORANGE_PINK_WOOD_SPEC_SHEET.pdf"
+    }
+  ]
+}
