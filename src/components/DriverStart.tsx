@@ -14,7 +14,7 @@ export default function DriverStart({ onPick }: { onPick: (entry: DriverEntry) =
       <p className="fit-text fit-muted">Measured numbers give the most precise fit. Use the averages from your driver session.</p>
       <div className="fit-choices">
         <button type="button" className="fit-choice" onClick={() => onPick('report')}>
-          <b>Upload a launch-monitor report</b> <span className="fit-choice-aside">(PDF or screenshot)</span>
+          <b>Upload a launch-monitor report</b> <span className="fit-choice-aside">(PDF, screenshot or Foresight CSV)</span>
         </button>
         <button type="button" className="fit-choice" onClick={() => onPick('link')}>
           <b>Paste a TrackMan report link</b>

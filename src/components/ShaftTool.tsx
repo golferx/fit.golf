@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import LmLinkInput from '@/components/LmLinkInput';
+import { CSV_ACCEPT, isCsvFile, LmImportResult, useLmImport } from '@/components/LmImport';
 import ConsentCheckbox from '@/components/ConsentCheckbox';
 import { useGrint, GrintConnect, GrintConnected, GrintLoading } from '@/components/GrintSource';
 import { Answer, AnswerCell, Disclosure } from '@/components/blocks/Answer';
@@ -228,8 +229,13 @@ export default function ShaftTool({ onBack }: Props = {}) {
   }
 
   async function handlePdf(file: File) {
+    if (isCsvFile(file)) {
+      setUploadMsg(null);
+      await csv.run({ file });
+      return;
+    }
     if (file.type !== 'application/pdf') {
-      setUploadMsg('The report has to be a PDF file.');
+      setUploadMsg('Upload a PDF or a Foresight CSV.');
       return;
     }
     if (file.size > 3 * 1024 * 1024) {
@@ -293,6 +299,9 @@ export default function ShaftTool({ onBack }: Props = {}) {
   // Consent gate — parity with the driver/bag/upload flows. Anonymised fitting
   // contribution is default-on, so every intake must obtain acceptance up front.
   const [consent, setConsent] = useState(false);
+  // A Foresight CSV can hold several clubs, so it goes through the same import
+  // and session picker as a TrackMan link instead of the PDF reader.
+  const csv = useLmImport({ onApply: applyLm, tool: 'shaft', consent });
   const speedOk = speed !== '' && parseFloat(speed) >= 50 && parseFloat(speed) <= 140;
   const canSubmit = speedOk && consent;
 
@@ -415,7 +424,7 @@ export default function ShaftTool({ onBack }: Props = {}) {
             )}
             <label
               className="u-source"
-              aria-busy={uploading}
+              aria-busy={uploading || csv.busy}
               tabIndex={0}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
@@ -425,24 +434,26 @@ export default function ShaftTool({ onBack }: Props = {}) {
               }}
             >
               <input
-                ref={fileRef} type="file" accept=".pdf" style={{ display: 'none' }}
-                disabled={uploading}
+                ref={fileRef} type="file" accept={`.pdf,${CSV_ACCEPT}`} style={{ display: 'none' }}
+                disabled={uploading || csv.busy}
                 onChange={(e) => {
                   const f = e.target.files?.[0];
+                  e.target.value = '';
                   if (f) handlePdf(f);
                 }}
               />
-              {uploading ? (
+              {uploading || csv.busy ? (
                 <span>Reading your report…</span>
               ) : (
                 <span className="u-source-txt">
                   <strong>Upload a launch-monitor report</strong>
-                  <span className="u-source-sub">PDF from TrackMan, GCQuad, FlightScope and others</span>
+                  <span className="u-source-sub">PDF from TrackMan, GCQuad, FlightScope and others, or a CSV from the Foresight app</span>
                 </span>
               )}
             </label>
           </div>
           {uploadMsg && <div className="u-msg" role="status">{uploadMsg}</div>}
+          {(csv.msg || csv.sessions) && <div className="lm-link"><LmImportResult lm={csv} /></div>}
           <LmLinkInput onApply={applyLm} tool="shaft" consent={consent} />
 
           <section className="u-group">

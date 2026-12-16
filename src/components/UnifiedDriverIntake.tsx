@@ -5,6 +5,7 @@ import ConsentCheckbox from '@/components/ConsentCheckbox';
 import CurrentSetup from '@/components/CurrentSetup';
 import PreferenceQuestions from '@/components/PreferenceQuestions';
 import LmLinkInput from '@/components/LmLinkInput';
+import { CSV_ACCEPT, isCsvFile, LmImportResult, useLmImport } from '@/components/LmImport';
 import { useGrint, GrintConnect, GrintConnected, GrintLoading } from '@/components/GrintSource';
 import { track } from '@/lib/analytics';
 import { answered, draftValues, field, restoreDraft, saveDraft } from '@/lib/formDraft';
@@ -207,9 +208,14 @@ export default function UnifiedDriverIntake({ entry, onProfile, onBack, error }:
     setPdfFilled(fillFromProfile(p));
   }
 
+  // A Foresight CSV can hold several clubs, so it goes through the same import
+  // and session picker as a TrackMan link instead of the PDF reader.
+  const csv = useLmImport({ onApply: applyLm, tool: 'driver', consent });
+
   const UPLOAD_TYPES = ['application/pdf', 'image/png', 'image/jpeg', 'image/webp'];
   async function handlePdf(file: File) {
-    if (!UPLOAD_TYPES.includes(file.type)) { setUploadMsg('Upload a PDF or a screenshot (PNG, JPEG, or WebP) of your report.'); return; }
+    if (isCsvFile(file)) { setUploadMsg(null); await csv.run({ file }); return; }
+    if (!UPLOAD_TYPES.includes(file.type)) { setUploadMsg('Upload a PDF, a screenshot (PNG, JPEG, or WebP) or a Foresight CSV.'); return; }
     const isImg = file.type !== 'application/pdf';
     const maxMb = isImg ? 5 : 3;
     if (file.size > maxMb * 1024 * 1024) { setUploadMsg(isImg ? 'Image is too large — keep it under 5 MB.' : 'PDF is too large — export a text-based report.'); return; }
@@ -302,16 +308,16 @@ export default function UnifiedDriverIntake({ entry, onProfile, onBack, error }:
       <div className="u-sources">
         {entry === 'report' && (
           <label className={`u-source${pdfFilled !== null ? ' is-on' : ''}`}>
-            <input ref={fileRef} type="file" accept="application/pdf,image/png,image/jpeg,image/webp" style={{ display: 'none' }} disabled={uploading}
-              onChange={(e) => { const f = e.target.files?.[0]; if (f) handlePdf(f); }} />
-            {uploading ? (
+            <input ref={fileRef} type="file" accept={`application/pdf,image/png,image/jpeg,image/webp,${CSV_ACCEPT}`} style={{ display: 'none' }} disabled={uploading || csv.busy}
+              onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) handlePdf(f); }} />
+            {uploading || csv.busy ? (
               <span>Reading your report …</span>
             ) : pdfFilled !== null ? (
               <span>Report read · {pdfFilled} numbers filled in below</span>
             ) : (
               <span className="u-source-txt">
                 <strong>Choose your launch-monitor report</strong>
-                <span className="u-source-sub">A PDF or a screenshot, from any launch monitor</span>
+                <span className="u-source-sub">A PDF or a screenshot from any launch monitor, or a CSV from the Foresight app</span>
               </span>
             )}
           </label>
@@ -335,6 +341,7 @@ export default function UnifiedDriverIntake({ entry, onProfile, onBack, error }:
         )}
       </div>
       {uploadMsg && <div className="u-msg">{uploadMsg}</div>}
+      {(csv.msg || csv.sessions) && <div className="lm-link"><LmImportResult lm={csv} /></div>}
       {entry === 'link' && <LmLinkInput onApply={applyLm} tool="driver" consent={consent} />}
 
       {/* Your swing */}

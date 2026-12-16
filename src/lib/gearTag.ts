@@ -38,7 +38,11 @@ function catalogNames(): string[] {
   return out;
 }
 
-const VOCAB = new Set<string>([...FITTING_WORDS, ...catalogNames().flatMap(words)]);
+// Names with an apostrophe also count without it: golfers type "kaili".
+const VOCAB = new Set<string>([
+  ...FITTING_WORDS,
+  ...catalogNames().flatMap((n) => [...words(n), ...words(n.replace(/['’‘]/g, ''))]),
+]);
 
 /** Numbers, lofts and club shorthand (9, 10.5°, -1, +1.5, 3w, 4h, 17°), and
  *  model codes that mix letters and digits (Qi10, TSR3, 6X). Names almost

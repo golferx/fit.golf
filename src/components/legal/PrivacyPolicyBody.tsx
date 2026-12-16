@@ -11,7 +11,7 @@ export default function PrivacyPolicyBody() {
   return (
     <>
       <h1>Privacy Policy</h1>
-      <p className="prose-updated">Last updated: December 1, 2026</p>
+      <p className="prose-updated">Last updated: December 16, 2026</p>
 
       <p>
         This Privacy Policy applies to <strong>fit.golf</strong>, the free golf club fitting
@@ -24,15 +24,17 @@ export default function PrivacyPolicyBody() {
       <ul>
         <li>
           <strong>Swing and fitting data:</strong> Metrics you provide by uploading a
-          launch-monitor report (a PDF, or a PNG, JPEG or WebP screenshot; the shaft tool accepts
-          PDFs only), by pasting a shared launch-monitor report link (currently TrackMan; our
+          launch-monitor report (a PDF, a PNG, JPEG or WebP screenshot, or a CSV file from the
+          Foresight app; the shaft tool accepts PDF and CSV files only), by pasting a shared launch-monitor report link (currently TrackMan; our
           server fetches the report from TrackMan), by typing numbers in, or by answering the
           guided questionnaire (swing speed, ball speed, spin, launch and attack angle, descent
           angle and apex height, typical miss, goals, handicap, and similar). This includes any
           clubs you tell us you currently play (such as your driver, loft, shaft and top-of-bag
-          clubs) and any brand or shaft preferences. Uploaded files are sent to our AI provider (Anthropic) to read the numbers
+          clubs) and any brand or shaft preferences. Uploaded PDFs and screenshots are sent to our AI provider (Anthropic) to read the numbers
           and are not stored by us. Anything else printed on the report, such as a player name,
-          is sent to Anthropic with the file, but we do not keep it.
+          is sent to Anthropic with the file, but we do not keep it. Foresight CSV files are read by
+          our own server, not by an AI provider. We do not store the file, or the name, dates and
+          times in it.
         </li>
         <li>
           <strong>Zip code:</strong> Required when you submit a driver or top-of-bag fitting. We
@@ -141,18 +143,19 @@ export default function PrivacyPolicyBody() {
 
       <h2>Measured Fitting Data &amp; Model Learning</h2>
       <p>
-        To improve our recommendations, when you import a launch-monitor report link that compares
-        two or more sessions (currently TrackMan) and pick a session, we copy each session&rsquo;s
+        To improve our recommendations, when you import a launch-monitor report that compares
+        two or more sessions (a TrackMan link or a Foresight CSV file) and pick a session, we copy each session&rsquo;s
         averages into a separate model-learning dataset. For each session we copy the equipment
         label from the report, the club type and shot count, and average club speed, ball speed,
         smash factor, spin, launch angle, attack angle, descent angle, apex height, carry and total
         distance, plus your handedness, the launch-monitor provider, and the date and time we received it. These
         records contain <strong>no name, email, account, session ID or IP address</strong>.
-        Equipment labels are taken from your report&rsquo;s session tags, keeping only equipment
-        words (brands, models, lofts and club types), so a name typed into a tag is not kept. While
-        you pick a session, we hold what TrackMan returned for up to an hour so it can be added once
+        Equipment labels are taken from your report&rsquo;s session tags or club notes, keeping only
+        equipment words (brands, models, lofts and club types), so a name typed into one is not kept.
+        Shots in a Foresight file that look like misreads or mishits are left out of the averages.
+        While you pick a session, we hold the sessions we read for up to an hour so it can be added once
         you accept; after that it is deleted. We pool this data across golfers to make our models
-        better for everyone. Numbers you upload as a file, type in, or import from a single-session link
+        better for everyone. Numbers you upload as a PDF or screenshot, type in, or import from a report with one session
         are used for your fitting and kept in your fitting session record (see What We Collect),
         but are not added to this dataset.
       </p>
@@ -315,8 +318,8 @@ export default function PrivacyPolicyBody() {
           GitHub cannot read it.
         </li>
         <li>
-          <strong>AI processing</strong> &mdash; Anthropic. If you upload a launch-monitor report,
-          we send the file to Anthropic to read your swing metrics, and anything else printed on
+          <strong>AI processing</strong> &mdash; Anthropic. If you upload a launch-monitor report
+          as a PDF or screenshot, we send the file to Anthropic to read your swing metrics, and anything else printed on
           it, such as a player name, is sent with it. For driver and top-of-bag fittings we also
           send your swing and fitting details (speed and launch-monitor numbers, handicap, goals and
           preferences, and your current clubs, plus round statistics from TheGrint in our

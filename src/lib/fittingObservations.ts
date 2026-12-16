@@ -58,7 +58,7 @@ export interface ObservedHead {
   sd?: ShotDispersion;
 }
 
-export type ObservationSource = 'owner' | 'user-link' | 'user-pdf';
+export type ObservationSource = 'owner' | 'user-link' | 'user-csv' | 'user-pdf';
 
 /** An anonymised measured fitting. No player identity by construction. */
 export interface FittingObservation {
@@ -207,6 +207,7 @@ export async function getAllObservations(): Promise<FittingObservation[]> {
 const SOURCE_WEIGHT: Record<ObservationSource, number> = {
   owner: 1,
   'user-link': 1,
+  'user-csv': 1,
   'user-pdf': 0.4,
 };
 
@@ -352,7 +353,9 @@ export function aggregateLearning(obsRaw: FittingObservation[], fullAt = 20): Le
         launch: winner.avg.launchAngle - tgt.launch,
         descent,
         w,
-        band: speedBandOf(winner.avg.clubSpeed || 0),
+        // No club speed (a monitor without club markers): counted for the
+        // class, but not filed under any speed band.
+        band: winner.avg.clubSpeed > 0 ? speedBandOf(winner.avg.clubSpeed) : '',
       });
     }
   }
