@@ -10,7 +10,8 @@ import { SITE_URL, SITE_DESCRIPTION } from '@/lib/siteMeta';
 const MODES: Mode[] = ['driver', 'bag'];
 const ENTRIES: DriverEntry[] = ['report', 'link', 'manual', 'questions'];
 
-export default function Page({ searchParams }: { searchParams: { mode?: string; entry?: string } }) {
+export default async function Page(props: { searchParams: Promise<{ mode?: string; entry?: string }> }) {
+  const searchParams = await props.searchParams;
   if (searchParams.mode === 'shaft') redirect('/shafts');
   const m = searchParams.mode as Mode | undefined;
   const initialMode: Mode = m && MODES.includes(m) ? m : 'choose';

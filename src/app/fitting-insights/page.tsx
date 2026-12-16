@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const SPEEDS = [140, 150, 160, 170];
 
 export default async function FittingInsightsPage() {
-  const isOwner = isOwnerRequest();
+  const isOwner = await isOwnerRequest();
 
   return (
     <div className="wiki-page">

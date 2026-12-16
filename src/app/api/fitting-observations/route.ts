@@ -106,7 +106,7 @@ export async function POST(req: NextRequest) {
   let provider: string | undefined;
   let storedAs: ObservationSource = source;
   if (source === 'owner') {
-    if (!isOwnerRequest()) return bad('Owner sign-in required.', 401);
+    if (!(await isOwnerRequest())) return bad('Owner sign-in required.', 401);
     rawHeads = Array.isArray(body.heads) ? body.heads : [];
     provider = typeof body.provider === 'string' ? body.provider.slice(0, 40) : undefined;
   } else {

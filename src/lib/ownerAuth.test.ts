@@ -3,6 +3,8 @@
  *
  *   npx tsx src/lib/ownerAuth.test.ts
  */
+import { execFileSync } from 'child_process';
+import { readFileSync } from 'fs';
 import { isOwnerKey, issueOwnerToken, isOwnerToken, OWNER_SESSION_DAYS } from './ownerAuth';
 
 let passed = 0;
@@ -43,6 +45,16 @@ assert(!isOwnerToken('', now) && !isOwnerToken('nodot', now) && !isOwnerToken(un
 
 process.env.OWNER_KEY = 'z'.repeat(40);
 assert(!isOwnerToken(token, now), 'changing OWNER_KEY signs every browser out');
+
+console.log('\n[every caller waits for the owner check]');
+{
+  // An unawaited promise counts as true, so `if (!isOwnerRequest())` would let
+  // everyone in, and the type checker doesn't flag it.
+  const files = execFileSync('git', ['ls-files', 'src'], { encoding: 'utf8' }).split('\n').filter((f) => /\.tsx?$/.test(f) && !f.includes('ownerAuth'));
+  const calls = files.flatMap((f) => [...readFileSync(f, 'utf8').matchAll(/(await\s+)?isOwnerRequest\(\)/g)].map((m) => ({ f, waits: !!m[1] })));
+  assert(calls.length >= 3, `found the callers (${calls.length})`);
+  for (const c of calls) assert(c.waits, `${c.f} awaits isOwnerRequest()`);
+}
 
 console.log(`\n${passed} passed, ${failed} failed`);
 if (failed > 0) process.exit(1);

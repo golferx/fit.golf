@@ -34,9 +34,6 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Dependency audit (production, high and above)
-        # Report-only for now: the remaining high/critical advisories are fixed only in
-        # Next.js 15.5+. Remove continue-on-error once that upgrade lands.
-        continue-on-error: true
         run: npm audit --omit=dev --audit-level=high
       - name: Lint
         run: npm run lint

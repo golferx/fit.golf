@@ -33,7 +33,7 @@ Your numbers set a launch, spin and descent window. Every driver and shaft is sc
 
 ```
 src/
-├── middleware.ts                           # region notice (HTTP 451) where fit.golf isn't offered
+├── proxy.ts                                # region notice (HTTP 451) where fit.golf isn't offered
 ├── app/
 │   ├── page.tsx, layout.tsx, globals.css   # fitting tool (driver / bag / shaft flows)
 │   ├── method/                             # how a fit is made, with the code for each step
@@ -59,7 +59,7 @@ scripts/                                    # git hooks, demo, learning-backup d
 
 ## Tech stack
 
-- **Next.js 14** (App Router) + **TypeScript**
+- **Next.js 16** (App Router) + **TypeScript**
 - **Anthropic Claude** — PDF extraction + AI rationale (server-side only)
 - **Vercel** hosting; **Upstash Redis (Vercel KV)** for sessions and the learning log
 - **PostHog** + Vercel Analytics (cookieless)
