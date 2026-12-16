@@ -14,6 +14,7 @@
  */
 
 import { clubClassFromTrackman } from './clubModels';
+import { dropBadShots } from './shotFilter';
 
 const MS_TO_MPH = 2.2369362921;
 const M_TO_YDS = 1.0936132983;
@@ -42,7 +43,7 @@ export interface LMSession {
   label: string; // cleaned tag, e.g. "Low-spin driver rehit"
   club?: string; // generic club type, e.g. "Driver"
   n: number; // shots averaged
-  /** Misreads and mishits left out of the average (files only; see shotFilter). */
+  /** Misreads and mishits left out of the average (see shotFilter). */
   leftOut?: number;
   avg: LMShot;
 }
@@ -85,6 +86,7 @@ function avg(nums: number[]): number | undefined {
   return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : undefined;
 }
 const r1 = (n?: number) => (n === undefined ? undefined : Math.round(n * 10) / 10);
+const r2 = (n?: number) => (n === undefined ? undefined : Math.round(n * 100) / 100);
 const rN = (n?: number) => (n === undefined ? undefined : Math.round(n));
 
 // ─── TrackMan ───────────────────────────────────────────────────────────────
@@ -111,7 +113,7 @@ interface TmMeasurement {
   MaxHeight?: number;    // metres — apex
   HangTime?: number;     // seconds
 }
-interface TmStrokeGroup {
+export interface TmStrokeGroup {
   Club?: string;
   Tags?: string[];
   Date?: string;
@@ -135,6 +137,63 @@ function looksLikeTmReport(d: unknown): d is TmReport {
     Array.isArray((d as TmReport).StrokeGroups) &&
     (d as TmReport).StrokeGroups!.length > 0
   );
+}
+
+/** One TrackMan shot in our units. TrackMan sends metres and m/s. */
+function tmShot(m: TmMeasurement): LMShot {
+  const v = (k: keyof TmMeasurement, scale = 1) => {
+    const x = m[k];
+    return typeof x === 'number' && Number.isFinite(x) ? x * scale : undefined;
+  };
+  return {
+    clubSpeedMph: v('ClubSpeed', MS_TO_MPH),
+    ballSpeedMph: v('BallSpeed', MS_TO_MPH),
+    smashFactor: v('SmashFactor'),
+    carryYds: v('Carry', M_TO_YDS),
+    totalYds: v('Total', M_TO_YDS),
+    spinRpm: v('SpinRate'),
+    launchDeg: v('LaunchAngle'),
+    attackDeg: v('AttackAngle'),
+    clubPathDeg: v('ClubPath'),
+    faceAngleDeg: v('FaceAngle'),
+    landingAngleDeg: v('LandingAngle'),
+    apexFt: v('MaxHeight', M_TO_FT),
+    hangTimeSec: v('HangTime'),
+  };
+}
+
+/** TrackMan's stroke groups as sessions, each averaged without its misreads and
+ *  mishits. A group with no usable shot is dropped. */
+export function trackmanSessions(groups: TmStrokeGroup[]): LMSession[] {
+  return groups
+    .map((g): LMSession | null => {
+      const shots = (g.Strokes ?? []).flatMap((s) => (s.Measurement ? [tmShot(s.Measurement)] : []));
+      const { kept, leftOut } = dropBadShots(shots, clubClassFromTrackman(g.Club));
+      if (kept.length === 0) return null;
+      const mean = (k: keyof LMShot) => avg(kept.map((s) => s[k]).filter((v): v is number => v !== undefined));
+      return {
+        label: cleanTag(g),
+        club: g.Club,
+        n: kept.length,
+        leftOut,
+        avg: {
+          clubSpeedMph: r1(mean('clubSpeedMph')) || undefined,
+          ballSpeedMph: r1(mean('ballSpeedMph')) || undefined,
+          smashFactor: r2(mean('smashFactor')),
+          carryYds: r1(mean('carryYds')) || undefined,
+          totalYds: r1(mean('totalYds')) || undefined,
+          spinRpm: rN(mean('spinRpm')),
+          launchDeg: r1(mean('launchDeg')),
+          attackDeg: r1(mean('attackDeg')),
+          clubPathDeg: r1(mean('clubPathDeg')),
+          faceAngleDeg: r1(mean('faceAngleDeg')),
+          landingAngleDeg: r1(mean('landingAngleDeg')),
+          apexFt: r1(mean('apexFt')) || undefined,
+          hangTimeSec: r1(mean('hangTimeSec')),
+        },
+      };
+    })
+    .filter((s): s is LMSession => s !== null);
 }
 
 async function parseTrackman(url: URL): Promise<LMReport> {
@@ -182,34 +241,7 @@ async function parseTrackman(url: URL): Promise<LMReport> {
     throw new LmError('That does not look like a launch-monitor report.', 'not-lm');
   }
 
-  const sessions: LMSession[] = (data.StrokeGroups ?? [])
-    .map((g): LMSession | null => {
-      const ms = (g.Strokes ?? []).map((s) => s.Measurement).filter(Boolean) as TmMeasurement[];
-      if (ms.length === 0) return null;
-      const pick = (k: keyof TmMeasurement) => ms.map((m) => m[k]).filter((v): v is number => typeof v === 'number');
-      return {
-        label: cleanTag(g),
-        club: g.Club,
-        n: ms.length,
-        avg: {
-          clubSpeedMph: r1((avg(pick('ClubSpeed')) ?? NaN) * MS_TO_MPH) || undefined,
-          ballSpeedMph: r1((avg(pick('BallSpeed')) ?? NaN) * MS_TO_MPH) || undefined,
-          smashFactor: r1(avg(pick('SmashFactor'))),
-          carryYds: r1((avg(pick('Carry')) ?? NaN) * M_TO_YDS) || undefined,
-          totalYds: r1((avg(pick('Total')) ?? NaN) * M_TO_YDS) || undefined,
-          spinRpm: rN(avg(pick('SpinRate'))),
-          launchDeg: r1(avg(pick('LaunchAngle'))),
-          attackDeg: r1(avg(pick('AttackAngle'))),
-          clubPathDeg: r1(avg(pick('ClubPath'))),
-          faceAngleDeg: r1(avg(pick('FaceAngle'))),
-          landingAngleDeg: r1(avg(pick('LandingAngle'))),
-          apexFt: r1((avg(pick('MaxHeight')) ?? NaN) * M_TO_FT) || undefined,
-          hangTimeSec: r1(avg(pick('HangTime'))),
-        },
-      };
-    })
-    .filter((s): s is LMSession => s !== null);
-
+  const sessions = trackmanSessions(data.StrokeGroups ?? []);
   if (sessions.length === 0) throw new LmError('That report has no readable shot data.', 'empty');
   return { provider: 'trackman', providerLabel: 'TrackMan', sessions };
 }

@@ -152,7 +152,7 @@ export default function PrivacyPolicyBody() {
         records contain <strong>no name, email, account, session ID or IP address</strong>.
         Equipment labels are taken from your report&rsquo;s session tags or club notes, keeping only
         equipment words (brands, models, lofts and club types), so a name typed into one is not kept.
-        Shots in a Foresight file that look like misreads or mishits are left out of the averages.
+        Shots that look like misreads or mishits are left out of the averages.
         While you pick a session, we hold the sessions we read for up to an hour so it can be added once
         you accept; after that it is deleted. We pool this data across golfers to make our models
         better for everyone. Numbers you upload as a PDF or screenshot, type in, or import from a report with one session
