@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Anthropic from '@anthropic-ai/sdk';
+import { AI_EFFORT, AI_MAX_TOKENS, AI_MODEL } from '@/lib/aiModel';
 import {
   fitTopSlot,
   fitSecondarySlots,
@@ -198,8 +199,9 @@ export async function POST(req: NextRequest) {
         const { systemPrompt, userMessage } = buildBagRationalePrompt({ result });
         const client = getClient();
         const aiResponse = await client.messages.create({
-          model: 'claude-sonnet-4-5',
-          max_tokens: 800,
+          model: AI_MODEL,
+          max_tokens: AI_MAX_TOKENS,
+          output_config: AI_EFFORT,
           system: [
             {
               type: 'text',
