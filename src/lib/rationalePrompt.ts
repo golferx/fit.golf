@@ -54,6 +54,43 @@ export function isCurrentDriverRecommended(profile: SwingProfile, rec: Recommend
   return rec.topHeads.some((h) => h.id === profile.currentDriverId);
 }
 
+/**
+ * Everything the golfer gave us, one line each. Numbers and answers are listed
+ * together wherever they came from (report, link, CSV or typed in), so the
+ * write-up never says a number is missing when the golfer entered it.
+ */
+export function describeProfile(p: SwingProfile): string {
+  // 999 is the report reader's "not on the report".
+  const num = (v: number | null | undefined, unit: string) => (v == null || v === 999 ? undefined : `${v}${unit}`);
+  const line = (label: string, v: string | undefined) => `- ${label}: ${v || 'not provided'}`;
+  const ifGiven = (label: string, v: string | undefined) => (v ? [line(label, v)] : []);
+
+  // Picking an answer ("slightly up") also sets a degree value, so say which it is.
+  const attack = p.attackAngleDesc
+    ? `${p.attackAngleDesc} (the player's own description, not measured)`
+    : num(p.attackAngleDeg, '°');
+
+  return [
+    'Numbers:',
+    line('Club speed', `${p.clubSpeedMph} mph${p.speedDerived ? ' (estimated, not measured)' : ''}`),
+    line('Attack angle', attack),
+    line('Launch angle', num(p.launchAngleDeg, '°') ?? p.launchChar),
+    line('Backspin', num(p.backspinRpm, ' rpm') ?? p.spinChar),
+    ...ifGiven('Ball speed', num(p.ballSpeedMph, ' mph')),
+    ...ifGiven('Smash factor', num(p.smashFactor, '')),
+    ...ifGiven('Landing angle', num(p.landingAngleDeg, '°')),
+    ...ifGiven('Peak height', num(p.apexHeightFt, ' ft')),
+    ...ifGiven('Sidespin', p.sidespinRpm ? `${p.sidespinRpm} rpm ${p.sidespinDir ?? ''}`.trim() : undefined),
+    ...ifGiven('Club path', num(p.clubPathDeg, '°')),
+    ...ifGiven('Face angle', num(p.faceAngleDeg, '°')),
+    'Answers:',
+    line('Handicap', p.handicap),
+    line('Usual miss', p.missTendency),
+    line('Tempo', p.tempo),
+    line('Goal', p.goal),
+  ].join('\n');
+}
+
 export function buildRationalePrompt(
   profile: SwingProfile,
   rec: Recommendation,
@@ -62,28 +99,6 @@ export function buildRationalePrompt(
   const currentSetup = describeCurrentSetup(profile);
   const hasCurrent = currentSetup !== 'not provided';
   const currentDriverIsRecommended = isCurrentDriverRecommended(profile, rec);
-
-  const dataDesc =
-    profile.source === 'pdf'
-      ? `PDF launch monitor data:
-- Club speed: ${profile.clubSpeedMph} mph
-- Ball speed: ${profile.ballSpeedMph ?? 'not available'} mph
-- Smash factor: ${profile.smashFactor ?? 'not available'}
-- Launch angle: ${profile.launchAngleDeg ?? 'not available'}°
-- Backspin: ${profile.backspinRpm ?? 'not available'} rpm
-- Sidespin: ${profile.sidespinRpm ?? 'not available'} rpm ${profile.sidespinDir ?? ''}
-- Attack angle: ${profile.attackAngleDeg ?? 'not available'}°
-- Club path: ${profile.clubPathDeg === 999 ? 'not available' : (profile.clubPathDeg ?? 'not available') + '°'}
-- Face angle: ${profile.faceAngleDeg === 999 ? 'not available' : (profile.faceAngleDeg ?? 'not available') + '°'}`
-      : `Self-reported profile:
-- Swing speed: ${profile.clubSpeedMph} mph
-- Handicap: ${profile.handicap ?? 'not provided'}
-- Ball flight: ${profile.missTendency ?? 'not provided'}
-- Launch character: ${profile.launchChar ?? 'not provided'}
-- Spin character: ${profile.spinChar ?? 'not provided'}
-- Attack angle: ${profile.attackAngleDesc ?? 'not provided'}
-- Tempo: ${profile.tempo ?? 'not provided'}
-- Goal: ${profile.goal ?? 'not provided'}`;
 
   const heads = rec.topHeads
     .slice(0, 3)
@@ -171,7 +186,7 @@ ${
       : '';
 
   const userMessage = `PLAYER PROFILE:
-${dataDesc}${currentBlock}${grintBlock}${brandPrefBlock}${shaftPrefBlock}
+${describeProfile(profile)}${currentBlock}${grintBlock}${brandPrefBlock}${shaftPrefBlock}
 
 RECOMMENDED HEADS (ranked by algorithm):
 ${heads}
