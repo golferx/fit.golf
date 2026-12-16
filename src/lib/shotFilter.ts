@@ -5,7 +5,8 @@
  * The rules and limits are the ones the public shaft-performance dataset uses
  * (scripts/shaft-performance/build.py), applied within one session:
  *
- *   1. No ball speed, carry or launch: the monitor didn't read the shot.
+ *   1. No ball speed, carry or launch: the monitor didn't read the shot. A
+ *      number the whole session lacks isn't held against any one shot.
  *   2. Driver or fairway wood launched under 3°: topped.
  *   3. Club speed more than 8% from the session's median: not a full swing.
  *   4. Smash factor more than 0.07 below the session's median: a mishit.
@@ -38,10 +39,12 @@ function median(xs: number[]): number {
 /** The shots worth averaging, and how many were left out. */
 export function dropBadShots(shots: LMShot[], clubClass: ClubClass): { kept: LMShot[]; leftOut: number } {
   const flat = clubClass === 'driver' || clubClass === 'fairway-wood';
+  // A report can be set up without carry or launch; its shots are still good.
+  const expected = (['ballSpeedMph', 'carryYds', 'launchDeg'] as const).filter((k) => shots.some((s) => isNum(s[k])));
   let kept = shots.filter(
     (s) =>
-      isNum(s.ballSpeedMph) && s.ballSpeedMph > 0 && isNum(s.carryYds) && s.carryYds > 0 && isNum(s.launchDeg) &&
-      !(flat && s.launchDeg < TOPPED_LAUNCH_DEG)
+      expected.every((k) => isNum(s[k]) && (k === 'launchDeg' || (s[k] as number) > 0)) &&
+      !(flat && isNum(s.launchDeg) && s.launchDeg < TOPPED_LAUNCH_DEG)
   );
 
   const againstMedian = (key: 'clubSpeedMph' | 'smashFactor', ok: (v: number, m: number) => boolean) => {
