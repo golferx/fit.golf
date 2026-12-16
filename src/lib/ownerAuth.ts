@@ -53,7 +53,8 @@ export function isOwnerToken(token: string | undefined, now = Date.now()): boole
   return safeEqual(signature, sign(key, issuedAt));
 }
 
-/** True when the current request carries a valid owner cookie. */
-export function isOwnerRequest(): boolean {
-  return isOwnerToken(cookies().get(OWNER_COOKIE)?.value);
+/** True when the current request carries a valid owner cookie. Always await it:
+ *  an unawaited promise counts as true and would let anyone in. */
+export async function isOwnerRequest(): Promise<boolean> {
+  return isOwnerToken((await cookies()).get(OWNER_COOKIE)?.value);
 }

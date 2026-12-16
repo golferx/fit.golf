@@ -28,7 +28,7 @@ export async function POST(req: NextRequest) {
   if (!checkRateLimit(`fit-analyze:${ip}`, 20, 60_000)) {
     return NextResponse.json({ error: 'Too many requests.' }, { status: 429 });
   }
-  if (!isOwnerRequest()) {
+  if (!(await isOwnerRequest())) {
     return NextResponse.json({ error: 'Owner sign-in required.' }, { status: 401 });
   }
 

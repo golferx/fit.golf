@@ -2,11 +2,11 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { isRegionBlocked, REGION_BLOCK_HTML } from '@/lib/regionBlock';
 
 /**
- * Runs on Vercel's edge before any page or API route. Visitors from where
+ * Runs before any page or API route. Visitors from where
  * fit.golf isn't offered yet (src/lib/regionBlock.ts) get a short notice,
  * HTTP 451, and none of the site.
  */
-export function middleware(req: NextRequest) {
+export function proxy(req: NextRequest) {
   if (!isRegionBlocked(req.headers.get('x-vercel-ip-country'), req.nextUrl.pathname)) {
     return NextResponse.next();
   }
