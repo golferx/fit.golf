@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import Anthropic from '@anthropic-ai/sdk';
 import { classifySpin, getSpeedBand, TYPICAL_SMASH } from '@/lib/fittingEngine';
 import { checkRateLimit, getClientIp } from '@/lib/rateLimit';
+import { AI_EFFORT, AI_MAX_TOKENS, AI_MODEL } from '@/lib/aiModel';
 import type { SwingProfile } from '@/lib/types';
 
 // App Router route segment config — replaces Pages Router api.bodyParser
@@ -94,8 +95,9 @@ export async function POST(req: NextRequest) {
 
     const client = getClient();
     const response = await client.messages.create({
-      model: 'claude-sonnet-4-5',
-      max_tokens: 1024,
+      model: AI_MODEL,
+      max_tokens: AI_MAX_TOKENS,
+      output_config: AI_EFFORT,
       system: [
         {
           type: 'text',
