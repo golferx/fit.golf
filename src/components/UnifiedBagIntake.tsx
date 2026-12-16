@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import ConsentCheckbox from '@/components/ConsentCheckbox';
 import LmLinkInput from '@/components/LmLinkInput';
+import { CSV_ACCEPT, isCsvFile, LmImportResult, useLmImport } from '@/components/LmImport';
 import { useGrint, GrintConnect, GrintConnected, GrintLoading } from '@/components/GrintSource';
 import { track } from '@/lib/analytics';
 import { answered, draftValues, field, restoreDraft, saveDraft } from '@/lib/formDraft';
@@ -193,9 +194,14 @@ export default function UnifiedBagIntake({ onProfile, error }: Props) {
     setPdfFilled(n);
   }
 
+  // A Foresight CSV can hold several clubs, so it goes through the same import
+  // and session picker as a TrackMan link instead of the PDF reader.
+  const csv = useLmImport({ onApply: applyLm, tool: 'bag', consent });
+
   const UPLOAD_TYPES = ['application/pdf', 'image/png', 'image/jpeg', 'image/webp'];
   async function handlePdf(file: File) {
-    if (!UPLOAD_TYPES.includes(file.type)) { setUploadMsg('Upload a PDF or a screenshot (PNG, JPEG or WebP) of your report.'); return; }
+    if (isCsvFile(file)) { setUploadMsg(null); await csv.run({ file }); return; }
+    if (!UPLOAD_TYPES.includes(file.type)) { setUploadMsg('Upload a PDF, a screenshot (PNG, JPEG or WebP) or a Foresight CSV.'); return; }
     const isImg = file.type !== 'application/pdf';
     const maxMb = isImg ? 5 : 3;
     if (file.size > maxMb * 1024 * 1024) { setUploadMsg(isImg ? 'The image is over 5 MB. Upload a smaller one.' : 'The PDF is over 3 MB. Export a text-based report.'); return; }
@@ -317,17 +323,18 @@ export default function UnifiedBagIntake({ onProfile, error }: Props) {
           />
         )}
         <label className={`u-source${pdfFilled !== null ? ' is-on' : ''}`}>
-          <input ref={fileRef} type="file" accept="application/pdf,image/png,image/jpeg,image/webp" hidden disabled={uploading}
-            onChange={(e) => { const f = e.target.files?.[0]; if (f) handlePdf(f); }} />
-          {uploading ? <span>Reading your report…</span> : pdfFilled !== null ? <span>Report read · {pdfFilled} filled</span> : (
+          <input ref={fileRef} type="file" accept={`application/pdf,image/png,image/jpeg,image/webp,${CSV_ACCEPT}`} hidden disabled={uploading || csv.busy}
+            onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) handlePdf(f); }} />
+          {uploading || csv.busy ? <span>Reading your report…</span> : pdfFilled !== null ? <span>Report read · {pdfFilled} filled</span> : (
             <span className="u-source-txt">
               <strong>Upload a launch-monitor report</strong>
-              <span className="u-source-sub">PDF or screenshot from any launch monitor. Fills in club speed, and attack angle and spin when the report has them</span>
+              <span className="u-source-sub">PDF or screenshot from any launch monitor, or a CSV from the Foresight app. Fills in club speed, and attack angle and spin when the report has them</span>
             </span>
           )}
         </label>
       </div>
       {uploadMsg && <div className="u-msg" role="status">{uploadMsg}</div>}
+      {(csv.msg || csv.sessions) && <div className="lm-link"><LmImportResult lm={csv} /></div>}
       <LmLinkInput onApply={applyLm} tool="bag" consent={consent} />
 
       {/* Your swing */}

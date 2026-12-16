@@ -15,7 +15,7 @@ export const runtime = 'nodejs';
  *
  *   POST /api/fitting-observations
  *   owner:     { source: 'owner', provider?, hand?, heads: [{ tag, spinClass?, n, avg }] }
- *   user link: { source: 'user-link', consent: true, importId }
+ *   user import: { source: 'user-link', consent: true, importId }
  *
  * CONSENT (privacy gate): a user-sourced fitting is stored ONLY with an explicit
  * consent:true. Owner-sourced fittings require an owner session instead. Either
@@ -24,17 +24,18 @@ export const runtime = 'nodejs';
  * fitting compares ≥2 heads, so we require that.
  *
  * User contributions carry no numbers of their own: they name an import that
- * /api/lm-import read from the provider and held server-side, and the record is
- * built from that copy, once. Numbers posted by a browser never reach the
- * learning model, because they could be made up.
+ * /api/lm-import read (a TrackMan link, or a Foresight file) and held
+ * server-side, and the record is built from that copy, once. A file could have
+ * been edited before it was uploaded; that is accepted, and its records are
+ * marked 'user-csv' so they can be told apart.
  */
 
 function bad(error: string, status = 400) {
   return NextResponse.json({ error }, { status });
 }
 
-// 'user-pdf' exists in the log's types but nothing produces it yet, so the
-// public route doesn't accept it.
+// What a request may say it is. 'user-csv' is set here, from the import itself,
+// and nothing produces 'user-pdf' yet.
 const SOURCES: ObservationSource[] = ['owner', 'user-link'];
 const SPIN_CLASSES = new Set<SpinClass>(['low', 'mid', 'max', 'mini', 'unknown']);
 const CLUB_CLASSES = new Set<ClubClass>(['driver', 'fairway-wood', 'hybrid', 'iron', 'unknown']);
@@ -103,6 +104,7 @@ export async function POST(req: NextRequest) {
   // Authorisation / consent gate, and where the numbers come from.
   let rawHeads: unknown[];
   let provider: string | undefined;
+  let storedAs: ObservationSource = source;
   if (source === 'owner') {
     if (!isOwnerRequest()) return bad('Owner sign-in required.', 401);
     rawHeads = Array.isArray(body.heads) ? body.heads : [];
@@ -121,6 +123,7 @@ export async function POST(req: NextRequest) {
     if (!imp || !Array.isArray(imp.sessions)) return bad('That import has expired. Paste the link again.', 410);
     rawHeads = observedHeadsFromLmSessions(imp.sessions);
     provider = typeof imp.provider === 'string' ? imp.provider.slice(0, 40) : undefined;
+    if (provider === 'foresight') storedAs = 'user-csv';
   }
 
   if (rawHeads.length > 30) return bad('Too many sessions in one fitting.');
@@ -129,7 +132,7 @@ export async function POST(req: NextRequest) {
 
   const hand = body.hand === 'RH' || body.hand === 'LH' ? body.hand : undefined;
 
-  const stored = await appendObservation({ source, provider, hand, heads });
+  const stored = await appendObservation({ source: storedAs, provider, hand, heads });
   if (!stored) return bad('Could not save right now — please try again later.', 503);
   return NextResponse.json({ ok: true, seq: stored.seq, heads: heads.length });
 }

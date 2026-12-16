@@ -11,7 +11,7 @@ export default function TermsBody() {
   return (
     <>
       <h1>Terms of Service</h1>
-      <p className="prose-updated">Last updated: December 8, 2026</p>
+      <p className="prose-updated">Last updated: December 16, 2026</p>
 
       <p>
         These Terms of Service govern <strong>fit.golf</strong>, the free golf club fitting
@@ -78,15 +78,15 @@ export default function TermsBody() {
 
       <h2>Fitting Data &amp; Model Learning</h2>
       <p>
-        The tools are free. In exchange, when you import a launch-monitor report link that contains
-        two or more sessions (currently TrackMan) and pick a session, each session&rsquo;s equipment
+        The tools are free. In exchange, when you import a launch-monitor report that contains
+        two or more sessions (a TrackMan link or a Foresight CSV file) and pick a session, each session&rsquo;s equipment
         label and average measurements (club and ball speed, smash factor, spin, launch and attack
         angle, descent angle, apex height, carry and total) are copied, without any name, email,
         account or session ID, into a pooled dataset that we use to adjust the spin, launch and
         descent targets of our driver recommendations for all golfers. Equipment labels come from
-        your report&rsquo;s session tags, keeping only equipment words (brands, models, lofts and
-        club types), so a name typed into a tag is not kept. This happens only after you accept these Terms and the Privacy
-        Policy. Numbers you upload as a file, type in, or import from a single-session link are used
+        your report&rsquo;s session tags or club notes, keeping only equipment words (brands, models, lofts and
+        club types), so a name typed into one is not kept. This happens only after you accept these Terms and the Privacy
+        Policy. Numbers you upload as a PDF or screenshot, type in, or import from a report with one session are used
         for your fitting but are not added to this dataset; they are kept in your fitting session
         record for 90 days, as described in the Privacy Policy. Every completed fitting is also
         counted, without any identifier, in pooled &ldquo;golfers like you&rdquo; statistics.

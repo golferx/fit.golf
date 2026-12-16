@@ -41,7 +41,9 @@ export interface LMShot {
 export interface LMSession {
   label: string; // cleaned tag, e.g. "Low-spin driver rehit"
   club?: string; // generic club type, e.g. "Driver"
-  n: number; // shot count
+  n: number; // shots averaged
+  /** Misreads and mishits left out of the average (files only; see shotFilter). */
+  leftOut?: number;
   avg: LMShot;
 }
 
@@ -65,7 +67,7 @@ export interface LMPrefill {
   faceAngleDeg: number | null;
   landingAngleDeg: number | null;
   apexFt: number | null;
-  source: 'lm-link';
+  source: 'lm-link' | 'lm-file';
   provider: string;
   sessionLabel: string;
 }
@@ -275,7 +277,7 @@ export function sessionToPrefill(s: LMSession, report: LMReport): LMPrefill {
     faceAngleDeg: a.faceAngleDeg ?? null,
     landingAngleDeg: a.landingAngleDeg ?? null,
     apexFt: a.apexFt ?? null,
-    source: 'lm-link',
+    source: report.provider === 'foresight' ? 'lm-file' : 'lm-link',
     provider: report.provider,
     sessionLabel: s.label,
   };
@@ -307,6 +309,19 @@ export function observedHeadsFromLmSessions(sessions: LMSession[]): Record<strin
       apexFt: s.avg.apexFt,
     },
   }));
+}
+
+/**
+ * The sessions of an imported file that can teach the model anything. A driver
+ * target depends on club speed and attack angle, and a monitor only reads those
+ * with club markers on the head, so a driver session without them is used for
+ * the golfer's own fitting and nothing else.
+ */
+export function learnableSessions(sessions: LMSession[]): LMSession[] {
+  return sessions.filter(
+    (s) =>
+      clubClassFromTrackman(s.club) !== 'driver' || (s.avg.clubSpeedMph !== undefined && s.avg.attackDeg !== undefined)
+  );
 }
 
 /** Where a multi-session import waits (1 hour) for the user's consent. */
